@@ -1,0 +1,12 @@
+CHECK_CODE;CHK_TYPE;SEVERITY;BLOCKING;DOC_SCOPE;DESCR;CONC1;CONC2;CONC3
+XML_WELLFORMED;XML;E;X;*;XML ben formato;;;
+SCHEMA_REF;XML;E;X;*;schemaRef coerente;;;
+CONTEXT;XML;E;X;*;Contesti N/N-1;;;
+CALC_LINK;CALC;E;X;*;Quadratura calculation linkbase;;;
+SP_BALANCE;EQUAL;E;X;RENDBIL;Totale attivo = totale passivo;TotaleAttivo;TotalePassivo;
+CE_SP_RESULT;EQUAL;E;X;RENDBIL;Utile CE = utile SP;UtilePerditaEsercizio;PatrimonioNettoUtilePerditaEsercizio;
+PREVBUD_BAL;ZERO;E;X;PREVBUD;Pareggio budget se richiesto;DifferenzaValoreCostiProduzione;;
+UNMAPPED;UNMAPPED;E;X;*;Conto con saldo senza mapping;;;
+RF_CASH;CASH;E;X;RENDBIL;Inizio + variazione = fine liquidita;DisponibilitaLiquideInizioEsercizioTotaleDisponibilitaLiquideInizioEsercizio;IncrementoDecrementoDisponibilitaLiquide;TotaleDisponibilitaLiquide
+B10D_HIST;NONZERO;W;;RENDBIL;Scostamento B.10.d vs storico B.12;CostiProduzioneAmmortamentiSvalutazioniSvalutazioniCreditiCompresiAttivoCircolanteDisponibilitaLiquide;;
+ADJ_PRESENT;ADJUST;W;;*;Rettifiche manuali presenti;;;

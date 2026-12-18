@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_TRAN" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TSTC>
+    <TCODE>ZBDAP_XBRL</TCODE>
+    <PGMNA>ZBDAP_XBRL_GUI</PGMNA>
+    <DYPNO>1000</DYPNO>
+   </TSTC>
+   <TSTCC>
+    <TCODE>ZBDAP_XBRL</TCODE>
+   </TSTCC>
+   <TSTCT>
+    <TCODE>ZBDAP_XBRL</TCODE>
+    <SPRSL>I</SPRSL>
+    <TTEXT>BDAP XBRL Generation</TTEXT>
+   </TSTCT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

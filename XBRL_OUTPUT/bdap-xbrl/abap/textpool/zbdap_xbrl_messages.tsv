@@ -1,0 +1,10 @@
+001	Nessun dato ACDOCP trovato	Keine ACDOCP-Daten gefunden
+002	Configurazione ente non trovata	Buchungskreis-Konfiguration nicht gefunden
+003	Controlli bloccanti non superati	Sperrende Prüfungen fehlgeschlagen
+004	Errore di persistenza	Persistenzfehler
+005	Elaborazione non trovata	Verarbeitung nicht gefunden
+006	Elaborazione bloccata da altro utente	Verarbeitung durch anderen Benutzer gesperrt
+007	Motivazione rettifica obbligatoria	Begründung der Korrektur erforderlich
+008	Generazione ZIP non riuscita	ZIP-Erzeugung fehlgeschlagen
+010	File generato: &1	Datei erzeugt: &1
+011	Bozza salvata: &1	Entwurf gespeichert: &1

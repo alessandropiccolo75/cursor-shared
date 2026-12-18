@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZBDAP_XBRL</ARBGB>
+    <MASTERLANG>I</MASTERLANG>
+    <STEXT>BDAP XBRL Messages</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Nessun dato sorgente trovato</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Configurazione ente non trovata</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Controlli bloccanti non superati</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Errore di persistenza</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Elaborazione non trovata</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Elaborazione bloccata da altro utente</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Motivazione rettifica obbligatoria</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Generazione ZIP non riuscita</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Customizing mancante o incompleto</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>File generato: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Bozza salvata: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Tipo documento non trovato</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Rettifica ammessa solo su foglia</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Elaborazione gia finalizzata</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Keine Quelldaten gefunden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Buchungskreis-Konfiguration nicht gefunden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Sperrende Pruefungen fehlgeschlagen</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Persistenzfehler</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Verarbeitung nicht gefunden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Verarbeitung durch anderen Benutzer gesperrt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Begruendung der Korrektur erforderlich</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>ZIP-Erzeugung fehlgeschlagen</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Customizing fehlt oder unvollstaendig</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Datei erzeugt: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Entwurf gespeichert: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Belegart nicht gefunden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Korrektur nur auf Blatt erlaubt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>D</SPRSL>
+     <ARBGB>ZBDAP_XBRL</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Verarbeitung bereits finalisiert</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

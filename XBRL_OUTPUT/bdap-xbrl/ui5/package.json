@@ -1,0 +1,13 @@
+{
+  "name": "bdap-xbrl-ui5",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SAPUI5 Freestyle Wizard BDAP/XBRL",
+  "scripts": {
+    "start": "ui5 serve --open index.html",
+    "build": "ui5 build --clean-dest"
+  },
+  "devDependencies": {
+    "@ui5/cli": "^4.0.0"
+  }
+}

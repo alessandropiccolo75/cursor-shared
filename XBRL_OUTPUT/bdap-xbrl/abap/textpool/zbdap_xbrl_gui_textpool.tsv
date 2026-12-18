@@ -1,0 +1,10 @@
+B001	Selezione elaborazione BDAP/XBRL	Auswahl BDAP/XBRL-Verarbeitung
+B002	Parametri documento	Belegparameter
+P_BUKRS	Società	Buchungskreis
+P_GJAHR	Esercizio	Haushaltsjahr
+P_DTYPE	Tipo documento	Belegart
+P_CAT	Categorie pianificazione	Planungskategorien
+P_WBS	Posizione WBS	PSP-Element
+P_RF	Metodo rendiconto	Cashflow-Methode
+P_SIM	Solo simulazione	Nur Simulation
+P_RUN	ID elaborazione	Verarbeitungs-ID

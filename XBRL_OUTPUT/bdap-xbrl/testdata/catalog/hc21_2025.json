@@ -1,0 +1,3152 @@
+[
+ {
+  "row": 2,
+  "pos": "AA",
+  "text": "### ATTIVITA' ###",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 3,
+  "pos": "AA",
+  "text": ".",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 4,
+  "pos": "AA-B",
+  "text": "* IMMOBILIZZAZIONI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 5,
+  "pos": "AA-B",
+  "text": ".",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 6,
+  "pos": "BI",
+  "text": "** IMMOBILIZZAZIONI IMMATERIALI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 7,
+  "pos": "BI-3",
+  "text": "*** Diritti di brevetto industri. e opere ing",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 8,
+  "pos": "BI-3",
+  "text": "P120000850 Acquisto software",
+  "n": "2596.16",
+  "n1": "2596.16"
+ },
+ {
+  "row": 9,
+  "pos": "BI-3",
+  "text": "P220004400 Fondo ammortamento software",
+  "n": "-2596.16",
+  "n1": "-2596.15"
+ },
+ {
+  "row": 10,
+  "pos": "BI-3",
+  "text": ">>> Totale Diritti di brevetto industri. e op",
+  "n": "0",
+  "n1": "0.01"
+ },
+ {
+  "row": 11,
+  "pos": "BI-7",
+  "text": "*** Altre",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 12,
+  "pos": "BI-7",
+  "text": "P120001500 Manutenzione straordinaria su altri beni di terzi",
+  "n": "281676.15",
+  "n1": "281676.15"
+ },
+ {
+  "row": 13,
+  "pos": "BI-7",
+  "text": "P220004700 Fondo ammortamento di altri beni immateriali diver",
+  "n": "-29575.98",
+  "n1": "-21125.70"
+ },
+ {
+  "row": 14,
+  "pos": "BI-7",
+  "text": ">>> Totale Altre",
+  "n": "252100.17",
+  "n1": "260550.45"
+ },
+ {
+  "row": 15,
+  "pos": "BI",
+  "text": ">> TOTALE IMMOBILIZZAZIONI IMMATERIALI",
+  "n": "252100.17",
+  "n1": "260550.46"
+ },
+ {
+  "row": 16,
+  "pos": "BI",
+  "text": "=========================================",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 17,
+  "pos": "BI",
+  "text": ".",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 18,
+  "pos": "BII",
+  "text": "** IMMOBILIZZAZIONI MATERIALI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 19,
+  "pos": "BII-3",
+  "text": "*** Attrezzature industriali e comm",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 20,
+  "pos": "BII-3",
+  "text": "P120002600 Mobili e arredi per ufficio",
+  "n": "395657.18",
+  "n1": "395657.18"
+ },
+ {
+  "row": 21,
+  "pos": "BII-3",
+  "text": "P120002700 Mobili e arredi per alloggi e pertinenze",
+  "n": "87517.97",
+  "n1": "87517.97"
+ },
+ {
+  "row": 22,
+  "pos": "BII-3",
+  "text": "P120002800 Mobili e arredi n.a.c.",
+  "n": "755484.40",
+  "n1": "678515.14"
+ },
+ {
+  "row": 23,
+  "pos": "BII-3",
+  "text": "P120002900 Macchinari",
+  "n": "5489763.96",
+  "n1": "5476038.10"
+ },
+ {
+  "row": 24,
+  "pos": "BII-3",
+  "text": "P120003000 Impianti",
+  "n": "2728239.28",
+  "n1": "1700901.24"
+ },
+ {
+  "row": 25,
+  "pos": "BII-3",
+  "text": "P120003100 Attrezzature scientifiche",
+  "n": "12450665.51",
+  "n1": "10887263.13"
+ },
+ {
+  "row": 26,
+  "pos": "BII-3",
+  "text": "P120003200 Attrezzature sanitarie",
+  "n": "7045.08",
+  "n1": "7045.08"
+ },
+ {
+  "row": 27,
+  "pos": "BII-3",
+  "text": "P120003300 Attrezzature n.a.c.",
+  "n": "1876928.49",
+  "n1": "1829131.94"
+ },
+ {
+  "row": 28,
+  "pos": "BII-3",
+  "text": "P120003400 Macchine per ufficio",
+  "n": "40527.11",
+  "n1": "40527.11"
+ },
+ {
+  "row": 29,
+  "pos": "BII-3",
+  "text": "P120003500 Server",
+  "n": "732.00",
+  "n1": "0"
+ },
+ {
+  "row": 30,
+  "pos": "BII-3",
+  "text": "P120003600 Hardware",
+  "n": "598849.71",
+  "n1": "552047.20"
+ },
+ {
+  "row": 31,
+  "pos": "BII-3",
+  "text": "P120003700 Periferiche",
+  "n": "124259.41",
+  "n1": "116485.21"
+ },
+ {
+  "row": 32,
+  "pos": "BII-3",
+  "text": "P120003800 Apparati di telecomunicazione",
+  "n": "4961.00",
+  "n1": "4961.00"
+ },
+ {
+  "row": 33,
+  "pos": "BII-3",
+  "text": "P120003810 Tablet e dispositivi di telefonia fissa e mobile",
+  "n": "50974.69",
+  "n1": "50974.69"
+ },
+ {
+  "row": 34,
+  "pos": "BII-3",
+  "text": "P120003900 Hardware n.a.c.",
+  "n": "391288.60",
+  "n1": "385237.40"
+ },
+ {
+  "row": 35,
+  "pos": "BII-3",
+  "text": "P220000600 Fondo ammortamento mobili e arredi per ufficio",
+  "n": "-329252.53",
+  "n1": "-321007.80"
+ },
+ {
+  "row": 36,
+  "pos": "BII-3",
+  "text": "P220000700 Fondo ammortamento mobili e arredi per alloggi e p",
+  "n": "-86863.75",
+  "n1": "-86744.80"
+ },
+ {
+  "row": 37,
+  "pos": "BII-3",
+  "text": "P220000800 Fondo ammortamento mobili e arredi n.a.c.",
+  "n": "-562601.79",
+  "n1": "-540030.99"
+ },
+ {
+  "row": 38,
+  "pos": "BII-3",
+  "text": "P220000810 Fondo ammortamento tablet e dispositvi di telefoni",
+  "n": "-47440.69",
+  "n1": "-43423.80"
+ },
+ {
+  "row": 39,
+  "pos": "BII-3",
+  "text": "P220000900 Fondo ammortamento macchinari",
+  "n": "-4968274.05",
+  "n1": "-4938528.60"
+ },
+ {
+  "row": 40,
+  "pos": "BII-3",
+  "text": "P220001000 Fondo ammortamento impianti",
+  "n": "-409260.43",
+  "n1": "-301392.17"
+ },
+ {
+  "row": 41,
+  "pos": "BII-3",
+  "text": "P220001100 Fondo ammortamento attrezzature scientifiche",
+  "n": "-6263985.78",
+  "n1": "-5923866.33"
+ },
+ {
+  "row": 42,
+  "pos": "BII-3",
+  "text": "P220001200 Fondo ammortamento attrezzature sanitarie",
+  "n": "-7045.08",
+  "n1": "-7045.08"
+ },
+ {
+  "row": 43,
+  "pos": "BII-3",
+  "text": "P220001300 Fondo ammortamento attrezzature n.a.c.",
+  "n": "-868320.31",
+  "n1": "-805101.39"
+ },
+ {
+  "row": 44,
+  "pos": "BII-3",
+  "text": "P220001400 Fondo ammortamento macchine per ufficio",
+  "n": "-36283.88",
+  "n1": "-34626.58"
+ },
+ {
+  "row": 45,
+  "pos": "BII-3",
+  "text": "P220001500 Fondo ammortamento server",
+  "n": "-45.76",
+  "n1": "0"
+ },
+ {
+  "row": 46,
+  "pos": "BII-3",
+  "text": "P220001600 Fondo ammortamento hardware",
+  "n": "-382120.35",
+  "n1": "-262524.35"
+ },
+ {
+  "row": 47,
+  "pos": "BII-3",
+  "text": "P220001700 Fondo ammortamento periferiche",
+  "n": "-113665.14",
+  "n1": "-110504.12"
+ },
+ {
+  "row": 48,
+  "pos": "BII-3",
+  "text": "P220001800 Fondo ammortamento apparati di telecomunicazione",
+  "n": "-4961.00",
+  "n1": "-4961.00"
+ },
+ {
+  "row": 49,
+  "pos": "BII-3",
+  "text": "P220001900 Fondo ammortamento hardware n.a.c.",
+  "n": "-320443.17",
+  "n1": "-258835.15"
+ },
+ {
+  "row": 50,
+  "pos": "BII-3",
+  "text": ">>> Totale Attrezzature industriali",
+  "n": "10602330.68",
+  "n1": "8573710.23"
+ },
+ {
+  "row": 51,
+  "pos": "BII-4",
+  "text": "*** Altri beni",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 52,
+  "pos": "BII-4",
+  "text": "P120002200 Mezzi di trasporto stradali",
+  "n": "749404.31",
+  "n1": "544430.89"
+ },
+ {
+  "row": 53,
+  "pos": "BII-4",
+  "text": "P120002500 Mezzi di trasporto ad uso civile, di sicurezza e o",
+  "n": "266125.36",
+  "n1": "266125.36"
+ },
+ {
+  "row": 54,
+  "pos": "BII-4",
+  "text": "P120004100 Armi n.a.c.",
+  "n": "895.80",
+  "n1": "895.80"
+ },
+ {
+  "row": 55,
+  "pos": "BII-4",
+  "text": "P120006700 Oggetti di valore",
+  "n": "7320.00",
+  "n1": "7320.00"
+ },
+ {
+  "row": 56,
+  "pos": "BII-4",
+  "text": "P120007000 Altri beni materiali diversi",
+  "n": "146852.56",
+  "n1": "143253.56"
+ },
+ {
+  "row": 57,
+  "pos": "BII-4",
+  "text": "P220000200 Fondo ammortamento mezzi di trasporto stradale",
+  "n": "-386129.11",
+  "n1": "-362186.74"
+ },
+ {
+  "row": 58,
+  "pos": "BII-4",
+  "text": "P220000500 Fondo ammortamento altri mezzi di trasporto ad uso",
+  "n": "-246572.84",
+  "n1": "-229937.81"
+ },
+ {
+  "row": 59,
+  "pos": "BII-4",
+  "text": "P220002100 Fondo ammortamento armi n.a.c.",
+  "n": "-895.80",
+  "n1": "-895.80"
+ },
+ {
+  "row": 60,
+  "pos": "BII-4",
+  "text": "P220004200 Fondo ammortamento di altri beni materiali diversi",
+  "n": "-86462.71",
+  "n1": "-64445.97"
+ },
+ {
+  "row": 61,
+  "pos": "BII-4",
+  "text": ">>> Totale Altri ben",
+  "n": "450537.57",
+  "n1": "304559.29"
+ },
+ {
+  "row": 62,
+  "pos": "BII",
+  "text": ">> IMMOBILIZZAZIONI MATERIALI",
+  "n": "11052868.25",
+  "n1": "8878269.52"
+ },
+ {
+  "row": 63,
+  "pos": "BII",
+  "text": "=========================================",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 64,
+  "pos": "BIII",
+  "text": "** IMMOBILIZZAZIONI FINANZIARIE",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 65,
+  "pos": "BIII-1",
+  "text": "*** Partecipazioni",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 66,
+  "pos": "BIII-1DBIS",
+  "text": "**** Altre Imprese",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 67,
+  "pos": "BIII-1DBIS",
+  "text": "P120013100 Partecipazioni in altre imprese non incluse in Amm",
+  "n": "700.00",
+  "n1": "700.00"
+ },
+ {
+  "row": 68,
+  "pos": "BIII-1DBIS",
+  "text": ">>>> Totale Part. in Altre imprese",
+  "n": "700.00",
+  "n1": "700.00"
+ },
+ {
+  "row": 69,
+  "pos": "BIII-1",
+  "text": ">>> Totale Partecipazioni",
+  "n": "700.00",
+  "n1": "700.00"
+ },
+ {
+  "row": 70,
+  "pos": "BIII",
+  "text": ">> TOTALE IMMOBILIZZAZIONI FINANZIARIE",
+  "n": "700.00",
+  "n1": "700.00"
+ },
+ {
+  "row": 71,
+  "pos": "BIII",
+  "text": "=========================================",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 72,
+  "pos": "AA-B",
+  "text": "> TOTALE IMMOBILIZZAZIONI",
+  "n": "11305668.42",
+  "n1": "9139519.98"
+ },
+ {
+  "row": 73,
+  "pos": "AA-B",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 74,
+  "pos": "AA-C",
+  "text": "* ATTIVO CIRCOLANTE",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 75,
+  "pos": "CI",
+  "text": "** RIMANENZE",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 76,
+  "pos": "CI-1",
+  "text": "*** Materie prime, sussidiarie e d",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 77,
+  "pos": "CI-1",
+  "text": "P130000000 Rimanenze di materie prime, sussidiarie e di consu",
+  "n": "587354.18",
+  "n1": "518535.67"
+ },
+ {
+  "row": 78,
+  "pos": "CI-1",
+  "text": ">>> Totale Materie prime, sussidia",
+  "n": "587354.18",
+  "n1": "518535.67"
+ },
+ {
+  "row": 79,
+  "pos": "CI-2",
+  "text": "*** Prodotti in corso di lavorazio",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 80,
+  "pos": "CI-2",
+  "text": "P130000100 Rimanenze di semilavorati",
+  "n": "337524.75",
+  "n1": "353321.92"
+ },
+ {
+  "row": 81,
+  "pos": "CI-2",
+  "text": ">>> Totale Prodotti in corso di la",
+  "n": "337524.75",
+  "n1": "353321.92"
+ },
+ {
+  "row": 82,
+  "pos": "CI-3",
+  "text": "*** Lavori in corso su ordina",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 83,
+  "pos": "CI-3",
+  "text": "P130000200 Lavori in corso su ordinazione",
+  "n": "11166460.03",
+  "n1": "8097875.93"
+ },
+ {
+  "row": 84,
+  "pos": "CI-3",
+  "text": ">>> Totale Lavori in corso su",
+  "n": "11166460.03",
+  "n1": "8097875.93"
+ },
+ {
+  "row": 85,
+  "pos": "CI-4",
+  "text": "*** Prodotti finiti e mer",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 86,
+  "pos": "CI-4",
+  "text": "P130000300 Rimanenze di prodotti finiti",
+  "n": "428769.25",
+  "n1": "335253.56"
+ },
+ {
+  "row": 87,
+  "pos": "CI-4",
+  "text": ">>> Totale Prodotti finit",
+  "n": "428769.25",
+  "n1": "335253.56"
+ },
+ {
+  "row": 88,
+  "pos": "CI",
+  "text": ">> TOTALE RIMANENZE",
+  "n": "12520108.21",
+  "n1": "9304987.08"
+ },
+ {
+  "row": 89,
+  "pos": "CI",
+  "text": "=========================================",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 90,
+  "pos": "CII",
+  "text": "** CREDITI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 91,
+  "pos": "CII-1",
+  "text": "*** Crediti verso clienti",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 92,
+  "pos": "CII-1",
+  "text": "P130009700 Crediti derivanti dalla vendita di servizi",
+  "n": "275437.83",
+  "n1": "335141.30"
+ },
+ {
+  "row": 93,
+  "pos": "CII-1",
+  "text": "P130060900 Fatture da emettere",
+  "n": "58630.50",
+  "n1": "125825.82"
+ },
+ {
+  "row": 94,
+  "pos": "CII-1",
+  "text": "P130060950 Note di credito da ricevere",
+  "n": "1180.00",
+  "n1": "0"
+ },
+ {
+  "row": 95,
+  "pos": "CII-1",
+  "text": "P220004800 Fondo svalutazione crediti",
+  "n": "-25354.43",
+  "n1": "-24181.54"
+ },
+ {
+  "row": 96,
+  "pos": "CII-1",
+  "text": ">>> Totale Crediti verso clien",
+  "n": "309893.90",
+  "n1": "436785.58"
+ },
+ {
+  "row": 97,
+  "pos": "CII-5BIS",
+  "text": "*** Crediti tributari",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 98,
+  "pos": "CII-5BIS",
+  "text": "P130007100 Altre imposte in conto capitale n.a.c.",
+  "n": "3026.66",
+  "n1": "3026.66"
+ },
+ {
+  "row": 99,
+  "pos": "CII-5BIS",
+  "text": ">>> Totale Crediti tributari",
+  "n": "3026.66",
+  "n1": "3026.66"
+ },
+ {
+  "row": 100,
+  "pos": "CII-5QUAT",
+  "text": "*** Crediti verso Altri",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 101,
+  "pos": "CII-5QUAT",
+  "text": "P130022300 Crediti per Trasferimenti correnti dall'Unione Eur",
+  "n": "190000.00",
+  "n1": "0"
+ },
+ {
+  "row": 102,
+  "pos": "CII-5QUAT",
+  "text": ">>> Totale Crediti verso altri",
+  "n": "190000.00",
+  "n1": "0"
+ },
+ {
+  "row": 103,
+  "pos": "CII-6",
+  "text": "**** Crediti verso amministrazioni",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 104,
+  "pos": "CII-6",
+  "text": "P130017600 Crediti per Trasferimenti correnti da Ministeri",
+  "n": "7353.55",
+  "n1": "7353.55"
+ },
+ {
+  "row": 105,
+  "pos": "CII-6",
+  "text": "P130019105 CREDITI PER TRASFERIMENTI CORRENTI DALLA PROVINCIA",
+  "n": "1118896.01",
+  "n1": "108693.75"
+ },
+ {
+  "row": 106,
+  "pos": "CII-6",
+  "text": "P130019800 Crediti per Trasferimenti correnti da Università",
+  "n": "0",
+  "n1": "13009.34"
+ },
+ {
+  "row": 107,
+  "pos": "CII-6",
+  "text": "P130020900 Crediti per Trasferimenti correnti da Fondazioni e",
+  "n": "0",
+  "n1": "30883.51"
+ },
+ {
+  "row": 108,
+  "pos": "CII-6",
+  "text": ">>>> Totale Crediti verso amministr",
+  "n": "1126249.56",
+  "n1": "159940.15"
+ },
+ {
+  "row": 109,
+  "pos": "CII-7",
+  "text": "*** Altri crediti",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 110,
+  "pos": "CII-7",
+  "text": "P130060000 Depositi cauzionali presso terzi",
+  "n": "53092.58",
+  "n1": "53078.58"
+ },
+ {
+  "row": 111,
+  "pos": "CII-7",
+  "text": "P130060210 Crediti verso INAIL",
+  "n": "112.98",
+  "n1": "0"
+ },
+ {
+  "row": 112,
+  "pos": "CII-7",
+  "text": "P130060299 Altri crediti diversi",
+  "n": "32924.29",
+  "n1": "31243.73"
+ },
+ {
+  "row": 113,
+  "pos": "CII-7",
+  "text": ">>> Totale Altri crediti",
+  "n": "86129.85",
+  "n1": "84322.31"
+ },
+ {
+  "row": 114,
+  "pos": "CII",
+  "text": ">> TOTALE CREDITI",
+  "n": "1715299.97",
+  "n1": "684074.70"
+ },
+ {
+  "row": 115,
+  "pos": "CII",
+  "text": "=========================================",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 116,
+  "pos": "CIV",
+  "text": "** DISPONIBILITA' LIQUIDE",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 117,
+  "pos": "CIV-1",
+  "text": "*** Depositi bancari e postali",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 118,
+  "pos": "CIV-1",
+  "text": "P130061300 Istituto tesoriere/cassiere",
+  "n": "19953379.24",
+  "n1": "17828072.76"
+ },
+ {
+  "row": 119,
+  "pos": "CIV-1",
+  "text": "P130061700 Depositi bancari",
+  "n": "312895.12",
+  "n1": "0"
+ },
+ {
+  "row": 120,
+  "pos": "CIV-1",
+  "text": ">>> Totale Depositi bancari e postali",
+  "n": "20266274.36",
+  "n1": "17828072.76"
+ },
+ {
+  "row": 121,
+  "pos": "CIV-3",
+  "text": "*** Denaro e valori in cassa",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 122,
+  "pos": "CIV-3",
+  "text": "P130062000 Denaro e valori in cassa",
+  "n": "0",
+  "n1": "486809.48"
+ },
+ {
+  "row": 123,
+  "pos": "CIV-3",
+  "text": "P130062010 Marche da bollo e bollo virtuale",
+  "n": "2320.00",
+  "n1": "2896.00"
+ },
+ {
+  "row": 124,
+  "pos": "CIV-3",
+  "text": ">>> Totale Denaro e valori in cassa",
+  "n": "2320.00",
+  "n1": "489705.48"
+ },
+ {
+  "row": 125,
+  "pos": "CIV",
+  "text": ">> TOTALE DISPONIBILITA' LIQUIDE",
+  "n": "20268594.36",
+  "n1": "18317778.24"
+ },
+ {
+  "row": 126,
+  "pos": "CIV",
+  "text": "=========================================",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 127,
+  "pos": "CIV",
+  "text": ".",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 128,
+  "pos": "AA-C",
+  "text": "> TOTALE ATTIVO CIRCOLANTE",
+  "n": "34504002.54",
+  "n1": "28306840.02"
+ },
+ {
+  "row": 129,
+  "pos": "AA-C",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 130,
+  "pos": "AA-D",
+  "text": "* RATEI E RISCONTI ATTIVI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 131,
+  "pos": "AA-D",
+  "text": "P140000100 Risconti attivi",
+  "n": "138172.14",
+  "n1": "67260.29"
+ },
+ {
+  "row": 132,
+  "pos": "AA-D",
+  "text": "> TOTALE RATEI E RISCONTI ATTIVI",
+  "n": "138172.14",
+  "n1": "67260.29"
+ },
+ {
+  "row": 133,
+  "pos": "AA-D",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 134,
+  "pos": "AA-D",
+  "text": ".",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 135,
+  "pos": "AA",
+  "text": "TOTALE ATTIVITÀ",
+  "n": "45947843.10",
+  "n1": "37513620.29"
+ },
+ {
+  "row": 136,
+  "pos": "AA",
+  "text": "---------------------------------",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 137,
+  "pos": "AA",
+  "text": ".",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 138,
+  "pos": "PP",
+  "text": "### PASSIVITA' ###",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 139,
+  "pos": "PP",
+  "text": ".",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 140,
+  "pos": "PP-A",
+  "text": "* PATRIMONIO NETTO",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 141,
+  "pos": "A-I",
+  "text": "** Capitale",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 142,
+  "pos": "A-I",
+  "text": "P210000100 Fondo di dotazione",
+  "n": "-462534.62",
+  "n1": "-462534.62"
+ },
+ {
+  "row": 143,
+  "pos": "A-I",
+  "text": ">> Totale Capitale",
+  "n": "-462534.62",
+  "n1": "-462534.62"
+ },
+ {
+  "row": 144,
+  "pos": "A-VII",
+  "text": "P210002000 Risultati economici positivi/negativi portati a nu",
+  "n": "-3387588.98",
+  "n1": "-3740268.48"
+ },
+ {
+  "row": 145,
+  "pos": "A-VII",
+  "text": "",
+  "n": "-3387588.98",
+  "n1": "-3740268.48"
+ },
+ {
+  "row": 146,
+  "pos": "A-IX",
+  "text": "** Utile (Perdita) dell'esercizio",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 147,
+  "pos": "A-IX",
+  "text": "P210001600 Risultato economico dell'esercizio",
+  "n": "0",
+  "n1": "-352679.50"
+ },
+ {
+  "row": 148,
+  "pos": "A-IX",
+  "text": ">> Totale Utile (Perdita) dell'esercizio",
+  "n": "0",
+  "n1": "-352679.50"
+ },
+ {
+  "row": 149,
+  "pos": "PP-A",
+  "text": "> TOTALE PATRIMONIO NETTO",
+  "n": "-3850123.60",
+  "n1": "-4555482.60"
+ },
+ {
+  "row": 150,
+  "pos": "PP-A",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 151,
+  "pos": "PP-B",
+  "text": "* FONDI PER RISCHI E ONERI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 152,
+  "pos": "B-1",
+  "text": "** Fondi per trattamento di quiescenza e",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 153,
+  "pos": "B-1",
+  "text": "obblighi simili",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 154,
+  "pos": "B-1",
+  "text": "P220000000 Fondi per trattamento di quiescenza",
+  "n": "-3476.64",
+  "n1": "-3374.39"
+ },
+ {
+  "row": 155,
+  "pos": "B-1",
+  "text": ">> Totale Fondi per trattamento di quiescenza",
+  "n": "-3476.64",
+  "n1": "-3374.39"
+ },
+ {
+  "row": 156,
+  "pos": "B-1",
+  "text": " e obblighi simili",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 157,
+  "pos": "PP-B",
+  "text": "> TOTALE FONDI PER RISCHI E ONERI",
+  "n": "-3476.64",
+  "n1": "-3374.39"
+ },
+ {
+  "row": 158,
+  "pos": "PP-B",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 159,
+  "pos": "PP-C",
+  "text": "* TFR di lavoro subordinato",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 160,
+  "pos": "PP-C",
+  "text": "P230000000 Fondo per trattamento fine rapporto",
+  "n": "-22095.14",
+  "n1": "-21679.30"
+ },
+ {
+  "row": 161,
+  "pos": "PP-C",
+  "text": "> TOTALE TFR DI LAVORO SUBORDINATO",
+  "n": "-22095.14",
+  "n1": "-21679.30"
+ },
+ {
+  "row": 162,
+  "pos": "PP-C",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 163,
+  "pos": "PP-D",
+  "text": "* DEBITI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 164,
+  "pos": "D-6",
+  "text": "** Acconti",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 165,
+  "pos": "D-6",
+  "text": "P240058000 Acconti ricevuti",
+  "n": "-904542.29",
+  "n1": "-446106.25"
+ },
+ {
+  "row": 166,
+  "pos": "D-6",
+  "text": ">> Totale Acconti",
+  "n": "-904542.29",
+  "n1": "-446106.25"
+ },
+ {
+  "row": 167,
+  "pos": "D-7",
+  "text": "** Debiti verso fornitori",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 168,
+  "pos": "D-7",
+  "text": "P240021700 Debiti verso fornitori",
+  "n": "-236482.39",
+  "n1": "-213219.62"
+ },
+ {
+  "row": 169,
+  "pos": "D-7",
+  "text": "P240067000 Fatture da ricevere",
+  "n": "-462913.96",
+  "n1": "-258639.41"
+ },
+ {
+  "row": 170,
+  "pos": "D-7",
+  "text": "P240067010 Note di credito da emettere",
+  "n": "-7100.78",
+  "n1": "-7451.03"
+ },
+ {
+  "row": 171,
+  "pos": "D-7",
+  "text": ">> Totale Debiti verso fornitori",
+  "n": "-706497.13",
+  "n1": "-479310.06"
+ },
+ {
+  "row": 172,
+  "pos": "D-12",
+  "text": "** Debiti tributari",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 173,
+  "pos": "D-12",
+  "text": "P240023000 Imposta di bollo",
+  "n": "-90.00",
+  "n1": "-80.00"
+ },
+ {
+  "row": 174,
+  "pos": "D-12",
+  "text": "P240023800 Altre imposte sostitutive n.a.c.",
+  "n": "-18.84",
+  "n1": "-119.07"
+ },
+ {
+  "row": 175,
+  "pos": "D-12",
+  "text": "P240058100 Imposta regionale sulle attività produttive (IRAP)",
+  "n": "-117469.28",
+  "n1": "-57396.69"
+ },
+ {
+  "row": 176,
+  "pos": "D-12",
+  "text": "P240059000 Imposte sul reddito delle società (ex IRPEG)",
+  "n": "-10984.00",
+  "n1": "-4235.00"
+ },
+ {
+  "row": 177,
+  "pos": "D-12",
+  "text": "P240060300 Ritenute erariali su redditi da lavoro dipendente",
+  "n": "-353410.16",
+  "n1": "-139586.49"
+ },
+ {
+  "row": 178,
+  "pos": "D-12",
+  "text": "P240060400 Ritenute erariali su redditi da lavoro autonomo pe",
+  "n": "-3158.42",
+  "n1": "-5286.10"
+ },
+ {
+  "row": 179,
+  "pos": "D-12",
+  "text": "P240060900 Erario c/IVA",
+  "n": "-214935.34",
+  "n1": "-205580.39"
+ },
+ {
+  "row": 180,
+  "pos": "D-12",
+  "text": ">> Totale Debiti tributari",
+  "n": "-700066.04",
+  "n1": "-412283.74"
+ },
+ {
+  "row": 181,
+  "pos": "D-13",
+  "text": "** Debiti vs istituti di previdenza e si",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 182,
+  "pos": "D-13",
+  "text": "za sociale",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 183,
+  "pos": "D-13",
+  "text": "P240061000 Contributi obbligatori per il personale",
+  "n": "-545943.00",
+  "n1": "-249957.13"
+ },
+ {
+  "row": 184,
+  "pos": "D-13",
+  "text": "P240061010 Contributi INPS Scau",
+  "n": "-31179.39",
+  "n1": "-22166.32"
+ },
+ {
+  "row": 185,
+  "pos": "D-13",
+  "text": "P240061020 Contributi EBAN",
+  "n": "-1162.65",
+  "n1": "-1194.95"
+ },
+ {
+  "row": 186,
+  "pos": "D-13",
+  "text": "P240061030 Contributi ENPAIA",
+  "n": "-159303.81",
+  "n1": "-78355.44"
+ },
+ {
+  "row": 187,
+  "pos": "D-13",
+  "text": "P240061040 Contributi FIA",
+  "n": "-9118.08",
+  "n1": "-9596.87"
+ },
+ {
+  "row": 188,
+  "pos": "D-13",
+  "text": "P240061050 Quota accantonamento TFR Fondo Tesorereia INPS",
+  "n": "-0.06",
+  "n1": "0"
+ },
+ {
+  "row": 189,
+  "pos": "D-13",
+  "text": "P240061060 Debiti verso Inail",
+  "n": "0",
+  "n1": "-309.48"
+ },
+ {
+  "row": 190,
+  "pos": "D-13",
+  "text": "P240061100 Contributi previdenza complementare",
+  "n": "-33297.40",
+  "n1": "-20415.31"
+ },
+ {
+  "row": 191,
+  "pos": "D-13",
+  "text": "P240061300 Altri contributi sociali effettivi n.a.c.",
+  "n": "-14741.24",
+  "n1": "0"
+ },
+ {
+  "row": 192,
+  "pos": "D-13",
+  "text": "P240061310 Debito Enasarco",
+  "n": "925.96",
+  "n1": "847.51"
+ },
+ {
+  "row": 193,
+  "pos": "D-13",
+  "text": "P240061330 DEBITI VERSO FONDO SANIPRO",
+  "n": "239.53",
+  "n1": "-84.80"
+ },
+ {
+  "row": 194,
+  "pos": "D-13",
+  "text": "P240061340 DEBITI VERSO AGRIFONDO",
+  "n": "-1852.48",
+  "n1": "-794.15"
+ },
+ {
+  "row": 195,
+  "pos": "D-13",
+  "text": ">> Totale Debiti vs istituti di previden",
+  "n": "-795432.62",
+  "n1": "-382026.94"
+ },
+ {
+  "row": 196,
+  "pos": "D-13",
+  "text": "sicurezza sociale",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 197,
+  "pos": "D-14",
+  "text": "** Altri Debiti",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 198,
+  "pos": "D-14C",
+  "text": "** Verso il personale",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 199,
+  "pos": "D-14C",
+  "text": "P240061900 Debiti per stipendi al personale a tempo indetermi",
+  "n": "-330956.94",
+  "n1": "-144432.06"
+ },
+ {
+  "row": 200,
+  "pos": "D-14C",
+  "text": "P240062300 Debiti per stipendi al personale a tempo determina",
+  "n": "-326598.18",
+  "n1": "-147709.08"
+ },
+ {
+  "row": 201,
+  "pos": "D-14C",
+  "text": "P240063400 Altri debiti verso il personale dipendente",
+  "n": "-389055.45",
+  "n1": "-1273409.07"
+ },
+ {
+  "row": 202,
+  "pos": "D-14C",
+  "text": ">> Totale Debiti verso il personale",
+  "n": "-1046610.57",
+  "n1": "-1565550.21"
+ },
+ {
+  "row": 203,
+  "pos": "D-14D",
+  "text": "** Debiti diversi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 204,
+  "pos": "D-14D",
+  "text": "P240064900 Debiti verso collaboratori occasionali, continuati",
+  "n": "-1646.02",
+  "n1": "-4623.80"
+ },
+ {
+  "row": 205,
+  "pos": "D-14D",
+  "text": "P240066400 Altre ritenute diverse dalle ritenute erariali e p",
+  "n": "-1302.05",
+  "n1": "92.60"
+ },
+ {
+  "row": 206,
+  "pos": "D-14D",
+  "text": "P240066900 Altri debiti n.a.c.",
+  "n": "-1076.22",
+  "n1": "-1257.15"
+ },
+ {
+  "row": 207,
+  "pos": "D-14D",
+  "text": "P240066950 Depositi cauzionali",
+  "n": "-25031.56",
+  "n1": "-16351.39"
+ },
+ {
+  "row": 208,
+  "pos": "D-14D",
+  "text": ">> Totale Debiti diversi",
+  "n": "-29055.85",
+  "n1": "-22139.74"
+ },
+ {
+  "row": 209,
+  "pos": "D-14",
+  "text": ">> Totale Altri debiti",
+  "n": "-1075666.42",
+  "n1": "-1587689.95"
+ },
+ {
+  "row": 210,
+  "pos": "PP-D",
+  "text": "> TOTALE DEBITI",
+  "n": "-4182204.50",
+  "n1": "-3307416.94"
+ },
+ {
+  "row": 211,
+  "pos": "PP-D",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 212,
+  "pos": "PP-E",
+  "text": "* RATEI E RISCONTI PASSIVI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 213,
+  "pos": "E-1",
+  "text": "** Ratei Passivi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 214,
+  "pos": "E-1",
+  "text": "P250000200 Ratei di debito su altri costi",
+  "n": "-1977.19",
+  "n1": "-2509.90"
+ },
+ {
+  "row": 215,
+  "pos": "E-1",
+  "text": ">> Totale Ratei Passivi",
+  "n": "-1977.19",
+  "n1": "-2509.90"
+ },
+ {
+  "row": 216,
+  "pos": "E-2",
+  "text": "** Risconti Passivi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 217,
+  "pos": "E-2",
+  "text": "P250000400 Risconti per progetti in corso",
+  "n": "-20504842.92",
+  "n1": "-15386808.54"
+ },
+ {
+  "row": 218,
+  "pos": "E-2",
+  "text": "P250000500 Altri risconti passivi",
+  "n": "-138172.74",
+  "n1": "-154946.54"
+ },
+ {
+  "row": 219,
+  "pos": "E-2",
+  "text": ">> Totale Risconti Passivi",
+  "n": "-20643015.66",
+  "n1": "-15541755.08"
+ },
+ {
+  "row": 220,
+  "pos": "E-3",
+  "text": "** Contributi agli investimenti",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 221,
+  "pos": "E-3",
+  "text": "P250002000 Contributi agli investimenti da Regioni e province",
+  "n": "-5039090.84",
+  "n1": "-4811321.94"
+ },
+ {
+  "row": 222,
+  "pos": "E-3",
+  "text": "P250002010 Contributi investimenti per la sterilizzazione dei",
+  "n": "-11238099.00",
+  "n1": "-9071950.56"
+ },
+ {
+  "row": 223,
+  "pos": "E-3",
+  "text": "P250002040 CONTRIBUTI AGLI INVESTIMENTI STATO",
+  "n": "-2297.47",
+  "n1": "-2297.47"
+ },
+ {
+  "row": 224,
+  "pos": "E-3",
+  "text": "P250004900 Contributi agli investimenti dall'Unione Europea",
+  "n": "-356712.45",
+  "n1": "-349474.57"
+ },
+ {
+  "row": 225,
+  "pos": "E-3",
+  "text": ">> Totale Contributi agli investimenti",
+  "n": "-16636199.76",
+  "n1": "-14235044.54"
+ },
+ {
+  "row": 226,
+  "pos": "PP-E",
+  "text": "> TOTALE RATEI E RISCONTI PASSIVI",
+  "n": "-37281192.61",
+  "n1": "-29779309.52"
+ },
+ {
+  "row": 227,
+  "pos": "PP-E",
+  "text": "++++++++++++++++++++++++++++++++++++++++++++",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 228,
+  "pos": "PP",
+  "text": "TOTALE PASSIVITA'",
+  "n": "-45339092.49",
+  "n1": "-37667262.75"
+ },
+ {
+  "row": 229,
+  "pos": "PP",
+  "text": "-------------------------------------",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 230,
+  "pos": "CE",
+  "text": "### CONTO ECONOMICO ###",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 231,
+  "pos": "CE-A",
+  "text": "* VALORE DELLA PRODUZIONE",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 232,
+  "pos": "A-1",
+  "text": "*** Ricavi per vendita di beni",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 233,
+  "pos": "A-1A",
+  "text": "*** Ricavi per vendita di beni",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 234,
+  "pos": "A-1A",
+  "text": "E120000000 Ricavi dalla vendita di beni di consumo",
+  "n": "-811239.72",
+  "n1": "-922908.22"
+ },
+ {
+  "row": 235,
+  "pos": "A-1A",
+  "text": ">>> Totale ricavi vendita di beni",
+  "n": "-811239.72",
+  "n1": "-922908.22"
+ },
+ {
+  "row": 236,
+  "pos": "A-1B",
+  "text": "*** Ricavi per vendita di servizi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 237,
+  "pos": "A-1B",
+  "text": "E120001200 Ricavi da mense",
+  "n": "-32851.19",
+  "n1": "-32439.86"
+ },
+ {
+  "row": 238,
+  "pos": "A-1B",
+  "text": "E120003100 Consulenze",
+  "n": "-153096.75",
+  "n1": "-1214369.31"
+ },
+ {
+  "row": 239,
+  "pos": "A-1B",
+  "text": "E120004000 Ricavi da servizi n.a.c.",
+  "n": "-576829.70",
+  "n1": "-615880.14"
+ },
+ {
+  "row": 240,
+  "pos": "A-1B",
+  "text": ">>> Totale ricavi vendita di servizi",
+  "n": "-762777.64",
+  "n1": "-1862689.31"
+ },
+ {
+  "row": 241,
+  "pos": "A-1D",
+  "text": "*** Ricavi per affitti e noleggi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 242,
+  "pos": "A-1D",
+  "text": "E120004500 Locazioni di altri beni immobili",
+  "n": "-22760.00",
+  "n1": "-14156.00"
+ },
+ {
+  "row": 243,
+  "pos": "A-1D",
+  "text": ">>> Totale ricavi affitti e noleggi",
+  "n": "-22760.00",
+  "n1": "-14156.00"
+ },
+ {
+  "row": 244,
+  "pos": "A-1",
+  "text": ">>> Totale ricavi vendita di b",
+  "n": "-1596777.36",
+  "n1": "-2799753.53"
+ },
+ {
+  "row": 245,
+  "pos": "A-3",
+  "text": "** Variazioni dei lavori in corso su ordin.",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 246,
+  "pos": "A-3",
+  "text": "E160000000 Variazioni dei lavori in corso su ordinazione",
+  "n": "-3068584.10",
+  "n1": "-839474.11"
+ },
+ {
+  "row": 247,
+  "pos": "A-3",
+  "text": ">> Totale Variaz.dei lavori in corso su ordin",
+  "n": "-3068584.10",
+  "n1": "-839474.11"
+ },
+ {
+  "row": 248,
+  "pos": "A-5",
+  "text": "** Altri ricavi e proventi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 249,
+  "pos": "A-5A",
+  "text": "*** Proventi da Tributi e Fondi perequativi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 250,
+  "pos": "A-5A",
+  "text": "E110010700 Imposta di bollo riscossa a seguito dell'attività",
+  "n": "-2.00",
+  "n1": "-10.00"
+ },
+ {
+  "row": 251,
+  "pos": "A-5A",
+  "text": ">>> Totale Proventi da Tributi e Fondi pere",
+  "n": "-2.00",
+  "n1": "-10.00"
+ },
+ {
+  "row": 252,
+  "pos": "A-5B",
+  "text": "*** Proventi da trasferimenti e contrib",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 253,
+  "pos": "A-5B",
+  "text": "E130000000 Trasferimenti correnti da Ministeri",
+  "n": "-323.06",
+  "n1": "-459.71"
+ },
+ {
+  "row": 254,
+  "pos": "A-5B",
+  "text": "E130001510 TRASFERIMENTI CORRENTI DALLA PROVINCIA AUTONOMA DI",
+  "n": "-12030292.51",
+  "n1": "-10329009.17"
+ },
+ {
+  "row": 255,
+  "pos": "A-5B",
+  "text": "E130002200 Trasferimenti correnti da Università",
+  "n": "-29533.54",
+  "n1": "0"
+ },
+ {
+  "row": 256,
+  "pos": "A-5B",
+  "text": "E130003400 Trasferimenti correnti da altre Amministrazioni Lo",
+  "n": "-129212.75",
+  "n1": "-382817.57"
+ },
+ {
+  "row": 257,
+  "pos": "A-5B",
+  "text": "E130005070 Altri trasferimenti correnti dall'Unione Europea",
+  "n": "-110176.74",
+  "n1": "-36956.79"
+ },
+ {
+  "row": 258,
+  "pos": "A-5B",
+  "text": "E130006600 Contributi agli investimenti da altre Amministrazi",
+  "n": "0",
+  "n1": "-208.34"
+ },
+ {
+  "row": 259,
+  "pos": "A-5B",
+  "text": "E130015700 Quota annuale di contributi agli investimenti da R",
+  "n": "-904178.18",
+  "n1": "-818991.41"
+ },
+ {
+  "row": 260,
+  "pos": "A-5B",
+  "text": ">>> Totale Proventi da trasferimenti e",
+  "n": "-13203716.78",
+  "n1": "-11568442.99"
+ },
+ {
+  "row": 261,
+  "pos": "A-5C",
+  "text": "*** Altri proventi diversi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 262,
+  "pos": "A-5C",
+  "text": "E140002300 Entrate da rimborsi, recuperi e restituzioni di so",
+  "n": "0",
+  "n1": "-64.00"
+ },
+ {
+  "row": 263,
+  "pos": "A-5C",
+  "text": "E140002700 Altri proventi n.a.c.",
+  "n": "-885.13",
+  "n1": "-1375.25"
+ },
+ {
+  "row": 264,
+  "pos": "A-5C",
+  "text": "E140002720 ARROTONDAMENTI ATTIVI",
+  "n": "0.04",
+  "n1": "-0.21"
+ },
+ {
+  "row": 265,
+  "pos": "A-5C",
+  "text": ">>> Totale Altri proventi diversi",
+  "n": "-885.09",
+  "n1": "-1439.46"
+ },
+ {
+  "row": 266,
+  "pos": "A-5D",
+  "text": "*** Proventi straordinari",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 267,
+  "pos": "A-5D",
+  "text": "E520017300 Altre sopravvenienze attive",
+  "n": "-126321.88",
+  "n1": "-52655.71"
+ },
+ {
+  "row": 268,
+  "pos": "A-5D",
+  "text": "E520017400 Plusvalenze da alienazione di Mezzi di trasporto s",
+  "n": "0",
+  "n1": "-3524.59"
+ },
+ {
+  "row": 269,
+  "pos": "A-5D",
+  "text": "E520018100 Plusvalenza da alienazione di Macchinari",
+  "n": "-1250.00",
+  "n1": "-4701.00"
+ },
+ {
+  "row": 270,
+  "pos": "A-5D",
+  "text": "E520018300 Plusvalenza da alienazione di attrezzature scienti",
+  "n": "0",
+  "n1": "-3000.00"
+ },
+ {
+  "row": 271,
+  "pos": "A-5D",
+  "text": ">>> Totale Proventi straordinari",
+  "n": "-127571.88",
+  "n1": "-63881.30"
+ },
+ {
+  "row": 272,
+  "pos": "A-5",
+  "text": ">> Totale Altri ricavi e proventi",
+  "n": "-13332175.75",
+  "n1": "-11633773.75"
+ },
+ {
+  "row": 273,
+  "pos": "CE-A",
+  "text": "> TOTALE VALORE DELLA PRODUZIONE",
+  "n": "-17997537.21",
+  "n1": "-15273001.39"
+ },
+ {
+  "row": 274,
+  "pos": "CE-A",
+  "text": "=========================================",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 275,
+  "pos": "CE-B",
+  "text": "* COSTI DELLA PRODUZIONE",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 276,
+  "pos": "B-6",
+  "text": "** Materie prime, sussid., di consumo, merci",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 277,
+  "pos": "B-6",
+  "text": "E210000000 Giornali e riviste",
+  "n": "21666.28",
+  "n1": "16231.09"
+ },
+ {
+  "row": 278,
+  "pos": "B-6",
+  "text": "E210000100 Pubblicazioni",
+  "n": "82774.38",
+  "n1": "48540.81"
+ },
+ {
+  "row": 279,
+  "pos": "B-6",
+  "text": "E210000200 Carta, cancelleria e stampati",
+  "n": "15876.07",
+  "n1": "11354.70"
+ },
+ {
+  "row": 280,
+  "pos": "B-6",
+  "text": "E210000300 Carburanti, combustibili e lubrificanti",
+  "n": "46478.96",
+  "n1": "47937.09"
+ },
+ {
+  "row": 281,
+  "pos": "B-6",
+  "text": "E210000500 Vestiario",
+  "n": "50924.26",
+  "n1": "26539.58"
+ },
+ {
+  "row": 282,
+  "pos": "B-6",
+  "text": "E210000800 Altri materiali tecnico-specialistici non sanitari",
+  "n": "203980.49",
+  "n1": "221391.41"
+ },
+ {
+  "row": 283,
+  "pos": "B-6",
+  "text": "E210001000 Beni per attività di rappresentanza",
+  "n": "4985.53",
+  "n1": "32650.25"
+ },
+ {
+  "row": 284,
+  "pos": "B-6",
+  "text": "E210001500 Stampati specialistici",
+  "n": "261.13",
+  "n1": "814.86"
+ },
+ {
+  "row": 285,
+  "pos": "B-6",
+  "text": "E210001600 Altri beni e materiali di consumo n.a.c.",
+  "n": "796361.16",
+  "n1": "814502.21"
+ },
+ {
+  "row": 286,
+  "pos": "B-6",
+  "text": "E210001610 Detergenti",
+  "n": "8528.09",
+  "n1": "1460.92"
+ },
+ {
+  "row": 287,
+  "pos": "B-6",
+  "text": "E210001620 Articoli per l'igene",
+  "n": "7498.18",
+  "n1": "6043.04"
+ },
+ {
+  "row": 288,
+  "pos": "B-6",
+  "text": "E210001640 Materiali di consumo sotto il valore di 516,46 Eur",
+  "n": "137540.00",
+  "n1": "191026.86"
+ },
+ {
+  "row": 289,
+  "pos": "B-6",
+  "text": "E210001800 Flora selvatica e non selvatica",
+  "n": "7421.98",
+  "n1": "7317.49"
+ },
+ {
+  "row": 290,
+  "pos": "B-6",
+  "text": "E210002600 Prodotti chimici",
+  "n": "276425.34",
+  "n1": "272742.65"
+ },
+ {
+  "row": 291,
+  "pos": "B-6",
+  "text": ">> Totale M.P. , sussid., di consumo, merci",
+  "n": "1660721.85",
+  "n1": "1698552.96"
+ },
+ {
+  "row": 292,
+  "pos": "B-7",
+  "text": "** Costi per Servizi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 293,
+  "pos": "B-7",
+  "text": "E210003200 Compensi agli organi istituzionali di revisione, d",
+  "n": "19666.40",
+  "n1": "19190.60"
+ },
+ {
+  "row": 294,
+  "pos": "B-7",
+  "text": "E210003300 Rimborso spese di viaggio e di trasloco",
+  "n": "12586.55",
+  "n1": "10646.31"
+ },
+ {
+  "row": 295,
+  "pos": "B-7",
+  "text": "E210003400 Indennità di missione e di trasferta",
+  "n": "135290.76",
+  "n1": "105467.44"
+ },
+ {
+  "row": 296,
+  "pos": "B-7",
+  "text": "E210003500 Servizi per attività di rappresentanza",
+  "n": "0",
+  "n1": "28060.00"
+ },
+ {
+  "row": 297,
+  "pos": "B-7",
+  "text": "E210003600 Pubblicità",
+  "n": "79258.73",
+  "n1": "47580.00"
+ },
+ {
+  "row": 298,
+  "pos": "B-7",
+  "text": "E210003800 Altre spese per relazioni pubbliche, convegni e mo",
+  "n": "69711.53",
+  "n1": "100164.64"
+ },
+ {
+  "row": 299,
+  "pos": "B-7",
+  "text": "E210004015 Formazione obbligatoria",
+  "n": "5036.18",
+  "n1": "384.00"
+ },
+ {
+  "row": 300,
+  "pos": "B-7",
+  "text": "E210004300 Altre spese per formazione e addestramento n.a.c.",
+  "n": "89231.47",
+  "n1": "71321.41"
+ },
+ {
+  "row": 301,
+  "pos": "B-7",
+  "text": "E210004400 Telefonia fissa",
+  "n": "5015.24",
+  "n1": "5550.34"
+ },
+ {
+  "row": 302,
+  "pos": "B-7",
+  "text": "E210004500 Telefonia mobile",
+  "n": "2418.40",
+  "n1": "2512.00"
+ },
+ {
+  "row": 303,
+  "pos": "B-7",
+  "text": "E210004600 Accesso a banche dati e a pubblicazioni on line",
+  "n": "39175.55",
+  "n1": "17930.00"
+ },
+ {
+  "row": 304,
+  "pos": "B-7",
+  "text": "E210004800 Acqua",
+  "n": "3280.19",
+  "n1": "0"
+ },
+ {
+  "row": 305,
+  "pos": "B-7",
+  "text": "E210004900 Gas",
+  "n": "62421.65",
+  "n1": "80621.08"
+ },
+ {
+  "row": 306,
+  "pos": "B-7",
+  "text": "E210005300 Altri Canoni e spese n.a.c.",
+  "n": "0",
+  "n1": "28.60"
+ },
+ {
+  "row": 307,
+  "pos": "B-7",
+  "text": "E210005400 Manuten. ord. e riparazioni di mezzi di trasporto",
+  "n": "48225.44",
+  "n1": "39587.54"
+ },
+ {
+  "row": 308,
+  "pos": "B-7",
+  "text": "E210005600 Manuten. ord. e riparazioni di mobili e arred.",
+  "n": "307.70",
+  "n1": "732.01"
+ },
+ {
+  "row": 309,
+  "pos": "B-7",
+  "text": "E210005700 Manut. ord. e riparazioni di impianti",
+  "n": "158478.51",
+  "n1": "108302.43"
+ },
+ {
+  "row": 310,
+  "pos": "B-7",
+  "text": "E210005800 Manutenzione ordinaria e riparazioni di attrezzatu",
+  "n": "343606.38",
+  "n1": "430358.35"
+ },
+ {
+  "row": 311,
+  "pos": "B-7",
+  "text": "E210005900 Manuten. ordi. e riparazioni di macchine",
+  "n": "42315.68",
+  "n1": "20077.71"
+ },
+ {
+  "row": 312,
+  "pos": "B-7",
+  "text": "E210006100 Manutenzione ordinaria e riparazioni di beni immob",
+  "n": "1952.37",
+  "n1": "2012.18"
+ },
+ {
+  "row": 313,
+  "pos": "B-7",
+  "text": "E210006300 Manutenzione ordinaria e riparazioni di oggetti di",
+  "n": "0",
+  "n1": "915.90"
+ },
+ {
+  "row": 314,
+  "pos": "B-7",
+  "text": "E210006400 Manutenzione ordinaria e riparazioni di altri beni",
+  "n": "6319.60",
+  "n1": "7320.00"
+ },
+ {
+  "row": 315,
+  "pos": "B-7",
+  "text": "E210006600 Incarichi libero professionali di studi, ricerca e",
+  "n": "63788.71",
+  "n1": "53533.98"
+ },
+ {
+  "row": 316,
+  "pos": "B-7",
+  "text": "E210006800 Interpretariato e traduzioni",
+  "n": "12540.05",
+  "n1": "9572.20"
+ },
+ {
+  "row": 317,
+  "pos": "B-7",
+  "text": "E210007105 COLLAUDI, TARATURE, CONTROLLI ANNUALI MACCHINARI E",
+  "n": "6405.00",
+  "n1": "0"
+ },
+ {
+  "row": 318,
+  "pos": "B-7",
+  "text": "E210007420 Prestazioni tecnico scientifiche a fini di ricerca",
+  "n": "42396.18",
+  "n1": "301633.67"
+ },
+ {
+  "row": 319,
+  "pos": "B-7",
+  "text": "E210007430 Deposito mantenimento tutela dei brevetti",
+  "n": "2891.00",
+  "n1": "0"
+ },
+ {
+  "row": 320,
+  "pos": "B-7",
+  "text": "E210007500 Altre prestazioni professionali e specialistiche n",
+  "n": "96744.73",
+  "n1": "119983.72"
+ },
+ {
+  "row": 321,
+  "pos": "B-7",
+  "text": "E210007800 Collaborazioni coordinate e a progetto",
+  "n": "128804.28",
+  "n1": "138402.18"
+ },
+ {
+  "row": 322,
+  "pos": "B-7",
+  "text": "E210008100 Servizi di pulizia e lavanderia",
+  "n": "211830.93",
+  "n1": "207743.28"
+ },
+ {
+  "row": 323,
+  "pos": "B-7",
+  "text": "E210008200 Trasporti, traslochi e facchinaggio",
+  "n": "26903.38",
+  "n1": "38181.76"
+ },
+ {
+  "row": 324,
+  "pos": "B-7",
+  "text": "E210008300 Stampa e rilegatura",
+  "n": "878.40",
+  "n1": "1928.82"
+ },
+ {
+  "row": 325,
+  "pos": "B-7",
+  "text": "E210008410 Rimozione e smaltimento di rifiuti tossico-nocivi",
+  "n": "18622.69",
+  "n1": "15013.06"
+ },
+ {
+  "row": 326,
+  "pos": "B-7",
+  "text": "E210008500 Altri servizi ausiliari n.a.c.",
+  "n": "154134.16",
+  "n1": "94532.34"
+ },
+ {
+  "row": 327,
+  "pos": "B-7",
+  "text": "E210008700 Servizio mense personale civile",
+  "n": "202716.76",
+  "n1": "179498.41"
+ },
+ {
+  "row": 328,
+  "pos": "B-7",
+  "text": "E210008900 Altri servizi di ristorazione",
+  "n": "45222.10",
+  "n1": "16222.80"
+ },
+ {
+  "row": 329,
+  "pos": "B-7",
+  "text": "E210010700 Spese postali",
+  "n": "420.38",
+  "n1": "492.09"
+ },
+ {
+  "row": 330,
+  "pos": "B-7",
+  "text": "E210011000 Altre spese per servizi amministrativi",
+  "n": "111332.15",
+  "n1": "87049.57"
+ },
+ {
+  "row": 331,
+  "pos": "B-7",
+  "text": "E210011100 Commissioni per servizi finanziari",
+  "n": "89.25",
+  "n1": "24.95"
+ },
+ {
+  "row": 332,
+  "pos": "B-7",
+  "text": "E210011300 Spese per servizi finanziari n.a.c.",
+  "n": "2995.00",
+  "n1": "1999.00"
+ },
+ {
+  "row": 333,
+  "pos": "B-7",
+  "text": "E210011900 Servizi di sicurezza",
+  "n": "34624.29",
+  "n1": "49372.69"
+ },
+ {
+  "row": 334,
+  "pos": "B-7",
+  "text": "E210012300 Servizi di consulenza e prestazioni profess. ITC",
+  "n": "41096.90",
+  "n1": "0"
+ },
+ {
+  "row": 335,
+  "pos": "B-7",
+  "text": "E210012700 Quote di associazioni",
+  "n": "24518.51",
+  "n1": "17228.20"
+ },
+ {
+  "row": 336,
+  "pos": "B-7",
+  "text": "E210013140 Servizi per attività di rappresentanza",
+  "n": "1100.00",
+  "n1": "0"
+ },
+ {
+  "row": 337,
+  "pos": "B-7",
+  "text": "E210013200 Altri servizi diversi n.a.c.",
+  "n": "88422.60",
+  "n1": "36091.69"
+ },
+ {
+  "row": 338,
+  "pos": "B-7",
+  "text": "E210013205 Provvigioni Agenti",
+  "n": "2760.67",
+  "n1": "5742.79"
+ },
+ {
+  "row": 339,
+  "pos": "B-7",
+  "text": "E210013210 Enasarco a carico azienda",
+  "n": "215.01",
+  "n1": "187.26"
+ },
+ {
+  "row": 340,
+  "pos": "B-7",
+  "text": "E210013300 Spese per accertamenti sanitari resi necessari dal",
+  "n": "19545.00",
+  "n1": "9060.00"
+ },
+ {
+  "row": 341,
+  "pos": "B-7",
+  "text": ">> Totale costi per servizi",
+  "n": "2465296.46",
+  "n1": "2482257.00"
+ },
+ {
+  "row": 342,
+  "pos": "B-8",
+  "text": "** Costi per godimento di beni di terzi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 343,
+  "pos": "B-8",
+  "text": "E210014900 Locazione di beni immobili",
+  "n": "65002.00",
+  "n1": "0"
+ },
+ {
+  "row": 344,
+  "pos": "B-8",
+  "text": "E210015000 Noleggi di mezzi di trasporto",
+  "n": "26177.18",
+  "n1": "17879.81"
+ },
+ {
+  "row": 345,
+  "pos": "B-8",
+  "text": "E210015200 Noleggi di hardware",
+  "n": "28411.50",
+  "n1": "5842.89"
+ },
+ {
+  "row": 346,
+  "pos": "B-8",
+  "text": "E210015300 Fitti di terreni e giacimenti",
+  "n": "1480502.79",
+  "n1": "1049933.64"
+ },
+ {
+  "row": 347,
+  "pos": "B-8",
+  "text": "E210015400 Noleggi di impianti e macchinari",
+  "n": "8428.16",
+  "n1": "44320.53"
+ },
+ {
+  "row": 348,
+  "pos": "B-8",
+  "text": "E210015500 Licenze d'uso per software",
+  "n": "95652.12",
+  "n1": "42004.14"
+ },
+ {
+  "row": 349,
+  "pos": "B-8",
+  "text": "E210015600 Altre licenze",
+  "n": "6657.00",
+  "n1": "7981.61"
+ },
+ {
+  "row": 350,
+  "pos": "B-8",
+  "text": "E210015800 Leasing operativo di mezzi di trasporto",
+  "n": "28672.54",
+  "n1": "28227.24"
+ },
+ {
+  "row": 351,
+  "pos": "B-8",
+  "text": "E210015810 Spese accessorie per leasing operativo di mezzi di",
+  "n": "2862.59",
+  "n1": "3206.53"
+ },
+ {
+  "row": 352,
+  "pos": "B-8",
+  "text": "E210016200 Altri costi sostenuti per utilizzo di beni di terz",
+  "n": "876746.39",
+  "n1": "551537.71"
+ },
+ {
+  "row": 353,
+  "pos": "B-8",
+  "text": ">> Totale costi per godimento di beni di te",
+  "n": "2619112.27",
+  "n1": "1750934.10"
+ },
+ {
+  "row": 354,
+  "pos": "B-9",
+  "text": "** Costi del personale",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 355,
+  "pos": "B-9A",
+  "text": "*** Salari e Stipendi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 356,
+  "pos": "B-9A",
+  "text": "E210016300 Voci stipendiali corrisposte al personale a tempo",
+  "n": "2705873.44",
+  "n1": "2389179.44"
+ },
+ {
+  "row": 357,
+  "pos": "B-9A",
+  "text": "E210016400 Indennità ed altri compensi, esclusi i rimborsi sp",
+  "n": "283674.57",
+  "n1": "244827.46"
+ },
+ {
+  "row": 358,
+  "pos": "B-9A",
+  "text": "E210016500 Voci stipendiali corrisposte al personale a tempo",
+  "n": "2901867.81",
+  "n1": "2387070.00"
+ },
+ {
+  "row": 359,
+  "pos": "B-9A",
+  "text": "E210016600 Indennità ed altri compensi, esclusi i rimborsi sp",
+  "n": "54509.86",
+  "n1": "50007.10"
+ },
+ {
+  "row": 360,
+  "pos": "B-9A",
+  "text": "E210016800 Straordinario per il personale a tempo indetermina",
+  "n": "16388.58",
+  "n1": "33285.75"
+ },
+ {
+  "row": 361,
+  "pos": "B-9A",
+  "text": "E210016900 Straordinario per il personale a tempo determinato",
+  "n": "51918.72",
+  "n1": "50310.91"
+ },
+ {
+  "row": 362,
+  "pos": "B-9A",
+  "text": ">>> Totale Salari e stipendi",
+  "n": "6014232.98",
+  "n1": "5154680.66"
+ },
+ {
+  "row": 363,
+  "pos": "B-9B",
+  "text": "*** Oneri sociali",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 364,
+  "pos": "B-9B",
+  "text": "E210017000 Contributi obbligatori per il personale",
+  "n": "2445570.88",
+  "n1": "2076046.84"
+ },
+ {
+  "row": 365,
+  "pos": "B-9B",
+  "text": "E210017100 Contributi previdenza complementare",
+  "n": "43205.15",
+  "n1": "30803.25"
+ },
+ {
+  "row": 366,
+  "pos": "B-9B",
+  "text": "E210017310 Contributi INAIL c/azienda",
+  "n": "1670.85",
+  "n1": "1783.83"
+ },
+ {
+  "row": 367,
+  "pos": "B-9B",
+  "text": "E210017330 CONTRIBUTI FONDO SANIPRO",
+  "n": "21792.80",
+  "n1": "15094.40"
+ },
+ {
+  "row": 368,
+  "pos": "B-9B",
+  "text": "E210017340 CONTRIBUTI AGRIFONDO",
+  "n": "12316.20",
+  "n1": "11433.09"
+ },
+ {
+  "row": 369,
+  "pos": "B-9B",
+  "text": ">>> Totale Oneri sociali",
+  "n": "2524555.88",
+  "n1": "2135161.41"
+ },
+ {
+  "row": 370,
+  "pos": "B-9C",
+  "text": "*** Trattamento di fine rapporto",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 371,
+  "pos": "B-9C",
+  "text": "E210017200 Contributi per indennità di fine rapporto",
+  "n": "18164.77",
+  "n1": "18158.15"
+ },
+ {
+  "row": 372,
+  "pos": "B-9C",
+  "text": ">>> Totale Trattamento di fine rapporto",
+  "n": "18164.77",
+  "n1": "18158.15"
+ },
+ {
+  "row": 373,
+  "pos": "B-9E",
+  "text": "*** Altri costi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 374,
+  "pos": "B-9E",
+  "text": "E210017800 Contributi per asili nido e strutture sportive, ri",
+  "n": "21169.76",
+  "n1": "26551.93"
+ },
+ {
+  "row": 375,
+  "pos": "B-9E",
+  "text": "E210018000 Altri costi del personale n.a.c.",
+  "n": "491025.76",
+  "n1": "515966.63"
+ },
+ {
+  "row": 376,
+  "pos": "B-9E",
+  "text": ">>> Totale Altri costi",
+  "n": "512195.52",
+  "n1": "542518.56"
+ },
+ {
+  "row": 377,
+  "pos": "B-9",
+  "text": ">> Totale costi del personale",
+  "n": "9069149.15",
+  "n1": "7850518.78"
+ },
+ {
+  "row": 378,
+  "pos": "B-10",
+  "text": "** Costi per ammortamenti e svalutazioni",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 379,
+  "pos": "B-10A",
+  "text": "E220004810 Ammortamento Software acquistato da terzi",
+  "n": "0.01",
+  "n1": "519.23"
+ },
+ {
+  "row": 380,
+  "pos": "B-10A",
+  "text": "E220005100 Ammortamento di altri beni immateriali diversi",
+  "n": "8450.28",
+  "n1": "8450.28"
+ },
+ {
+  "row": 381,
+  "pos": "B-10A",
+  "text": ">>> Totale costi per ammort. immob. immateria",
+  "n": "8450.29",
+  "n1": "8969.51"
+ },
+ {
+  "row": 382,
+  "pos": "B-10B",
+  "text": "E220000000 Ammortamento Mezzi di trasporto stradali",
+  "n": "23942.37",
+  "n1": "17871.12"
+ },
+ {
+  "row": 383,
+  "pos": "B-10B",
+  "text": "E220000300 Ammortamento di altri mezzi di trasporto ad uso ci",
+  "n": "16635.03",
+  "n1": "36730.05"
+ },
+ {
+  "row": 384,
+  "pos": "B-10B",
+  "text": "E220000800 Ammortamento Mobili e arredi per ufficio",
+  "n": "8244.73",
+  "n1": "5173.23"
+ },
+ {
+  "row": 385,
+  "pos": "B-10B",
+  "text": "E220000900 Ammortamento Mobili e arredi per alloggi e pertine",
+  "n": "118.95",
+  "n1": "118.95"
+ },
+ {
+  "row": 386,
+  "pos": "B-10B",
+  "text": "E220001000 Ammortamento di altri mobili e arredi n.a.c.",
+  "n": "24779.04",
+  "n1": "22937.45"
+ },
+ {
+  "row": 387,
+  "pos": "B-10B",
+  "text": "E220001100 Ammortamento Macchinari",
+  "n": "98492.47",
+  "n1": "87178.92"
+ },
+ {
+  "row": 388,
+  "pos": "B-10B",
+  "text": "E220001200 Ammortamento di impianti",
+  "n": "107868.26",
+  "n1": "70038.50"
+ },
+ {
+  "row": 389,
+  "pos": "B-10B",
+  "text": "E220001300 Ammortamento di attrezzature scientifiche",
+  "n": "340326.39",
+  "n1": "295222.47"
+ },
+ {
+  "row": 390,
+  "pos": "B-10B",
+  "text": "E220001500 Ammortamento di attrezzature n.a.c.",
+  "n": "63218.92",
+  "n1": "60306.18"
+ },
+ {
+  "row": 391,
+  "pos": "B-10B",
+  "text": "E220001600 Ammortamento Macchine per ufficio",
+  "n": "1657.30",
+  "n1": "1737.30"
+ },
+ {
+  "row": 392,
+  "pos": "B-10B",
+  "text": "E220001700 Ammortamento di server",
+  "n": "45.76",
+  "n1": "0"
+ },
+ {
+  "row": 393,
+  "pos": "B-10B",
+  "text": "E220001800 Ammortamento postazioni di lavoro",
+  "n": "119596.00",
+  "n1": "127267.51"
+ },
+ {
+  "row": 394,
+  "pos": "B-10B",
+  "text": "E220001900 Ammortamento periferiche",
+  "n": "3161.02",
+  "n1": "2525.98"
+ },
+ {
+  "row": 395,
+  "pos": "B-10B",
+  "text": "E220002010 Ammortamento di tablet e dispositivi di telefonia",
+  "n": "4016.89",
+  "n1": "6667.95"
+ },
+ {
+  "row": 396,
+  "pos": "B-10B",
+  "text": "E220002100 Ammortamento di hardware n.a.c.",
+  "n": "61608.02",
+  "n1": "57727.19"
+ },
+ {
+  "row": 397,
+  "pos": "B-10B",
+  "text": "E220004600 Ammortamento di altri beni materiali diversi",
+  "n": "22016.74",
+  "n1": "18519.10"
+ },
+ {
+  "row": 398,
+  "pos": "B-10B",
+  "text": ">>> Totale ammortamento delle immob. materia",
+  "n": "895727.89",
+  "n1": "810021.90"
+ },
+ {
+  "row": 399,
+  "pos": "B-10",
+  "text": ">> Totale costi per ammti e svalutaz.",
+  "n": "904178.18",
+  "n1": "818991.41"
+ },
+ {
+  "row": 400,
+  "pos": "B-11",
+  "text": "** Costi per var. rim. MP, sussid., consumo,",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 401,
+  "pos": "B-11",
+  "text": "E250000000 Variazioni nelle rimanenze di materie prime e/o be",
+  "n": "-146537.03",
+  "n1": "-161071.54"
+ },
+ {
+  "row": 402,
+  "pos": "B-11",
+  "text": ">> Totale costi var. rim MP, suss. consumo",
+  "n": "-146537.03",
+  "n1": "-161071.54"
+ },
+ {
+  "row": 403,
+  "pos": "B-12",
+  "text": "** Costi per accantonamneti su rischi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 404,
+  "pos": "B-12",
+  "text": "E240000200 Accantonamento a fondo svalutazione crediti per cr",
+  "n": "11386.46",
+  "n1": "6847.37"
+ },
+ {
+  "row": 405,
+  "pos": "B-12",
+  "text": ">> Totale costi per accantonamenti su rischi",
+  "n": "11386.46",
+  "n1": "6847.37"
+ },
+ {
+  "row": 406,
+  "pos": "B-14",
+  "text": "** Costi per oneri diversi di gestione",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 407,
+  "pos": "B-14A",
+  "text": "*** Costi per Trasferimenti e contributi",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 408,
+  "pos": "B-14A",
+  "text": "E230008400 Borse di studio",
+  "n": "330561.07",
+  "n1": "0"
+ },
+ {
+  "row": 409,
+  "pos": "B-14A",
+  "text": ">>> Totale costi per Trasferimenti e contrib.",
+  "n": "330561.07",
+  "n1": "0"
+ },
+ {
+  "row": 410,
+  "pos": "B-14B",
+  "text": "*** Costi per altri oneri di gestione",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 411,
+  "pos": "B-14B",
+  "text": "E210018200 Imposta di registro e di bollo",
+  "n": "32316.00",
+  "n1": "21661.00"
+ },
+ {
+  "row": 412,
+  "pos": "B-14B",
+  "text": "E210018600 Tassa e/o tariffa smaltimento rifiuti solidi urban",
+  "n": "11106.64",
+  "n1": "26400.00"
+ },
+ {
+  "row": 413,
+  "pos": "B-14B",
+  "text": "E210019100 Imposta comunale sugli immobili (ICI)",
+  "n": "19978.72",
+  "n1": "15891.18"
+ },
+ {
+  "row": 414,
+  "pos": "B-14B",
+  "text": "E210019500 Imposte, tasse e proventi assimilati a carico dell",
+  "n": "8413.71",
+  "n1": "8001.53"
+ },
+ {
+  "row": 415,
+  "pos": "B-14B",
+  "text": "E210019800 Costo per IVA indetraibile",
+  "n": "1648.36",
+  "n1": "230.44"
+ },
+ {
+  "row": 416,
+  "pos": "B-14B",
+  "text": "E210020300 Altri premi di assicurazione n.a.c.",
+  "n": "31920.82",
+  "n1": "27686.99"
+ },
+ {
+  "row": 417,
+  "pos": "B-14B",
+  "text": "E210020400 Costi per multe, ammende, sanzioni e oblazioni",
+  "n": "19.78",
+  "n1": "6680.38"
+ },
+ {
+  "row": 418,
+  "pos": "B-14B",
+  "text": "E210021700 Altri costi della gestione",
+  "n": "8636.63",
+  "n1": "9160.65"
+ },
+ {
+  "row": 419,
+  "pos": "B-14B",
+  "text": "E210021710 ARROTONDAMENTI PASSIVI",
+  "n": "9.34",
+  "n1": "10.53"
+ },
+ {
+  "row": 420,
+  "pos": "B-14B",
+  "text": "E230005600 Imposta di bollo",
+  "n": "84.00",
+  "n1": "2.00"
+ },
+ {
+  "row": 421,
+  "pos": "B-14B",
+  "text": "E230006500 Ritenute sugli interessi e su altri redditi da cap",
+  "n": "109936.13",
+  "n1": "51.65"
+ },
+ {
+  "row": 422,
+  "pos": "B-14B",
+  "text": ">>> Totale costi per altri oneri di g",
+  "n": "224070.13",
+  "n1": "115776.35"
+ },
+ {
+  "row": 423,
+  "pos": "B-14C",
+  "text": "*** Costi per oneri strordinari",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 424,
+  "pos": "B-14C",
+  "text": "E510000500 Altre sopravvenienze passive",
+  "n": "48211.68",
+  "n1": "168718.77"
+ },
+ {
+  "row": 425,
+  "pos": "B-14C",
+  "text": "E510000600 Insussistenze dell'attivo",
+  "n": "5596.21",
+  "n1": "921.40"
+ },
+ {
+  "row": 426,
+  "pos": "B-14C",
+  "text": ">>> Totale costi per oneri straordinari",
+  "n": "53807.89",
+  "n1": "169640.17"
+ },
+ {
+  "row": 427,
+  "pos": "B-14",
+  "text": ">> Totale Costi per oneri diversi di gestione",
+  "n": "608439.09",
+  "n1": "285416.52"
+ },
+ {
+  "row": 428,
+  "pos": "CE-B",
+  "text": "> TOTALE COSTI DELLA PRODUZIONE",
+  "n": "17191746.43",
+  "n1": "14732446.60"
+ },
+ {
+  "row": 429,
+  "pos": "CE-C",
+  "text": "* PROVENTI E ONERI FINANZIARI",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 430,
+  "pos": "C-16",
+  "text": "** Altri proventi finanziari",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 431,
+  "pos": "C-16",
+  "text": "E320003200 Interessi attivi da depositi bancari o postali",
+  "n": "-422831.25",
+  "n1": "-486861.13"
+ },
+ {
+  "row": 432,
+  "pos": "C-16",
+  "text": "E320004000 Interessi attivi di mora da altri soggetti",
+  "n": "-511.79",
+  "n1": "-20.14"
+ },
+ {
+  "row": 433,
+  "pos": "C-16",
+  "text": "E320004710 UTILI SU CAMBI",
+  "n": "0",
+  "n1": "-28.31"
+ },
+ {
+  "row": 434,
+  "pos": "C-16",
+  "text": ">> Totale Altri proventi finanziari",
+  "n": "-423343.04",
+  "n1": "-486909.58"
+ },
+ {
+  "row": 435,
+  "pos": "C-17",
+  "text": "** Interessi passivi e altri oneri finanziari",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 436,
+  "pos": "C-17",
+  "text": "E310003000 Altri interessi passivi a Amministrazioni Centrali",
+  "n": "0",
+  "n1": "0.01"
+ },
+ {
+  "row": 437,
+  "pos": "C-17",
+  "text": "E310004310 PERDITE SU CAMBI",
+  "n": "415.50",
+  "n1": "177.40"
+ },
+ {
+  "row": 438,
+  "pos": "C-17",
+  "text": ">> Totale Interessi passivi e altri oneri fin",
+  "n": "415.50",
+  "n1": "177.41"
+ },
+ {
+  "row": 439,
+  "pos": "CE-C",
+  "text": "> TOTALE PROVENTI E ONERI FINANZIARI",
+  "n": "-422927.54",
+  "n1": "-486732.17"
+ },
+ {
+  "row": 440,
+  "pos": "E-RPI",
+  "text": "RISULTATO PRIMA DELLE IMPOSTE (A-B+-C+-D)",
+  "n": "-1228718.32",
+  "n1": "-1027286.96"
+ },
+ {
+  "row": 441,
+  "pos": "20",
+  "text": "E210018100 Imposta regionale sulle attività produttive (IRAP)",
+  "n": "589420.71",
+  "n1": "456007.42"
+ },
+ {
+  "row": 442,
+  "pos": "20",
+  "text": "E210019000 Imposta sul reddito delle società (ex IRPEG)",
+  "n": "30547.00",
+  "n1": "19563.00"
+ },
+ {
+  "row": 443,
+  "pos": "20",
+  "text": ">>> Totale imposte sul reddito dell'esercizio",
+  "n": "619967.71",
+  "n1": "475570.42"
+ },
+ {
+  "row": 444,
+  "pos": "20",
+  "text": "correnti, differite e anticipate",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 445,
+  "pos": "CE",
+  "text": "RISULTATO DELL'ESERCIZIO",
+  "n": "-608750.61",
+  "n1": "-551716.54"
+ },
+ {
+  "row": 446,
+  "pos": "CE",
+  "text": "-----------------------------",
+  "n": "0",
+  "n1": "0"
+ },
+ {
+  "row": 447,
+  "pos": "2",
+  "text": "T099999990 Chiusura/Riapertura",
+  "n": "0",
+  "n1": "705359.00"
+ },
+ {
+  "row": 448,
+  "pos": "2",
+  "text": "",
+  "n": "0",
+  "n1": "705359.00"
+ },
+ {
+  "row": 449,
+  "pos": "3",
+  "text": "",
+  "n": "608750.61",
+  "n1": "551716.54"
+ },
+ {
+  "row": 450,
+  "pos": "4",
+  "text": "",
+  "n": "0",
+  "n1": "153642.46"
+ },
+ {
+  "row": 451,
+  "pos": "5",
+  "text": "",
+  "n": "-608750.61",
+  "n1": "0"
+ }
+]

@@ -1,0 +1,19 @@
+{
+  "note": "Placeholder RENDBIL – CE/SP/RF da completare con file BDAP Laimburg 2025 quando disponibile nel workspace",
+  "ente": "LAIM",
+  "anno": 2025,
+  "documento": "RENDBIL",
+  "acceptance": {
+    "E240000200_to_B10d": 11386.46,
+    "B10": 915564.64,
+    "B12": 0,
+    "rf_utilizzo_fondi_A": 17646.68,
+    "rf_investimenti_A": 3070326.62,
+    "rf_altri_ccn": -1256734.80,
+    "rf_imposte_pagate": 332185.41,
+    "rf_utile_riclassificato_no_cash": 551716.54,
+    "controllante_cliente": "1594",
+    "controllante_fornitore": "1594",
+    "D11_debiti_controllanti_2025_12_31": 0
+  }
+}

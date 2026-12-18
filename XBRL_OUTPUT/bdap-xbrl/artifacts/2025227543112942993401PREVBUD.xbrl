@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:itcc-ci="http://www.infocamere.it/itnn/fr/itcc/ci/2018-11-04" xmlns:linkbase="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <linkbase:schemaRef xlink:type="simple" xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="itcc-ci-ese-2018-11-04.xsd" />
+  <xbrli:context id="c2025_i">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.rgs.mef.gov.it/xbrl/idente/codicebdap">227543112942993401</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:instant>2025-12-31</xbrli:instant>
+    </xbrli:period>
+  </xbrli:context>
+  <xbrli:context id="c2024_i">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.rgs.mef.gov.it/xbrl/idente/codicebdap">227543112942993401</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:instant>2024-12-31</xbrli:instant>
+    </xbrli:period>
+  </xbrli:context>
+  <xbrli:context id="c2025_d">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.rgs.mef.gov.it/xbrl/idente/codicebdap">227543112942993401</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:startDate>2025-01-01</xbrli:startDate>
+      <xbrli:endDate>2025-12-31</xbrli:endDate>
+    </xbrli:period>
+  </xbrli:context>
+  <xbrli:context id="c2024_d">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.rgs.mef.gov.it/xbrl/idente/codicebdap">227543112942993401</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:startDate>2024-01-01</xbrli:startDate>
+      <xbrli:endDate>2024-12-31</xbrli:endDate>
+    </xbrli:period>
+  </xbrli:context>
+  <xbrli:unit id="EUR">
+    <xbrli:measure>iso4217:EUR</xbrli:measure>
+  </xbrli:unit>
+  <itcc-ci:ValoreProduzioneRicaviVenditePrestazioni decimals="2" unitRef="EUR" contextRef="c2025_d">2096716.25</itcc-ci:ValoreProduzioneRicaviVenditePrestazioni>
+  <itcc-ci:ValoreProduzioneAltriRicaviProventiContributiContoEsercizio decimals="2" unitRef="EUR" contextRef="c2025_d">11274681.03</itcc-ci:ValoreProduzioneAltriRicaviProventiContributiContoEsercizio>
+  <itcc-ci:ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi decimals="2" unitRef="EUR" contextRef="c2025_d">11274681.03</itcc-ci:ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi>
+  <itcc-ci:TotaleValoreProduzione decimals="2" unitRef="EUR" contextRef="c2025_d">13371397.28</itcc-ci:TotaleValoreProduzione>
+  <itcc-ci:CostiProduzioneMateriePrimeSussidiarieConsumoMerci decimals="2" unitRef="EUR" contextRef="c2025_d">1902859.61</itcc-ci:CostiProduzioneMateriePrimeSussidiarieConsumoMerci>
+  <itcc-ci:CostiProduzioneServizi decimals="2" unitRef="EUR" contextRef="c2025_d">3910575.62</itcc-ci:CostiProduzioneServizi>
+  <itcc-ci:CostiProduzioneGodimentoBeniTerzi decimals="2" unitRef="EUR" contextRef="c2025_d">142379.00</itcc-ci:CostiProduzioneGodimentoBeniTerzi>
+  <itcc-ci:CostiProduzionePersonaleAltriCosti decimals="2" unitRef="EUR" contextRef="c2025_d">6998852.39</itcc-ci:CostiProduzionePersonaleAltriCosti>
+  <itcc-ci:CostiProduzionePersonaleTotaleCostiPersonale decimals="2" unitRef="EUR" contextRef="c2025_d">6998852.39</itcc-ci:CostiProduzionePersonaleTotaleCostiPersonale>
+  <itcc-ci:CostiProduzioneAltriAccantonamenti decimals="2" unitRef="EUR" contextRef="c2025_d">318730.66</itcc-ci:CostiProduzioneAltriAccantonamenti>
+  <itcc-ci:CostiProduzioneOneriDiversiGestione decimals="2" unitRef="EUR" contextRef="c2025_d">98000.00</itcc-ci:CostiProduzioneOneriDiversiGestione>
+  <itcc-ci:TotaleCostiProduzione decimals="2" unitRef="EUR" contextRef="c2025_d">13371397.28</itcc-ci:TotaleCostiProduzione>
+  <itcc-ci:DifferenzaValoreCostiProduzione decimals="2" unitRef="EUR" contextRef="c2025_d">0.00</itcc-ci:DifferenzaValoreCostiProduzione>
+</xbrli:xbrl>

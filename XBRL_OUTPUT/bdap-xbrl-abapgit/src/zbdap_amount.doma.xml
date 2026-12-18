@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DOMA" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD01V>
+    <DOMNAME>ZBDAP_AMOUNT</DOMNAME>
+    <DDLANGUAGE>I</DDLANGUAGE>
+    <DATATYPE>CURR</DATATYPE>
+    <LENG>0023</LENG>
+    <OUTPUTLEN>0023</OUTPUTLEN>
+    <DECIMALS>0002</DECIMALS>
+    <DDTEXT>Importo</DDTEXT>
+   </DD01V>
+  </asx:values>
+ </asx:abap>
+</abapGit>

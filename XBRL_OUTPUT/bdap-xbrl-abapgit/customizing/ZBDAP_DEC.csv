@@ -1,0 +1,33 @@
+DEC_TYPE;DEC_KEY;DEC_VAL;DESCR
+SIGN;KEEP;SIGN_KEEP;Mantieni segno
+SIGN;NEGATE;SIGN_NEGATE;Inverti segno
+SIGN;ABS;SIGN_ABS;Valore assoluto
+FILTOPT;EQ;OPT_EQ;Uguale
+FILTOPT;LIKE;OPT_LIKE;Pattern
+FILTOPT;IN;OPT_IN;Lista
+VALSRC;RUN_BUKRS;SRC_BUKRS;Societa elaborazione
+VALSRC;RUN_GJAHR;SRC_GJAHR;Esercizio elaborazione
+VALSRC;RUN_CAT;SRC_CAT;Categorie elaborazione
+VALSRC;RUN_WBS;SRC_WBS;WBS elaborazione
+VALSRC;ENTE_LEDGER;SRC_LEDGER;Ledger ente
+VALSRC;CONST;SRC_CONST;Valore costante customizing
+PERIOD;D;PER_DUR;Duration
+PERIOD;I;PER_INST;Instant
+READER;S4;READ_S4;Reader S4
+READER;ECC;READ_ECC;Reader ECC
+RULE;CLOSURE;RULE_CLOSE;Chiusura risultato a patrimonio
+RULE;RECLASS;RULE_RECLASS;Riclassifica mapping
+RULE;RF_METHOD;RULE_RF;Metodo rendiconto
+CHK;UNMAPPED;CHK_UNMAPPED;Conti non mappati
+CHK;CALC;CHK_CALC;Calculation linkbase
+CHK;EQUAL;CHK_EQUAL;Uguaglianza due concetti
+CHK;ZERO;CHK_ZERO;Concetto a zero
+CHK;CASH;CHK_CASH;Quadratura liquidita
+CHK;NONZERO;CHK_NONZERO;Segnalazione valore non nullo
+CHK;ADJUST;CHK_ADJUST;Rettifiche presenti
+CHK;XML;CHK_XML;Controlli formali XML
+STMT;CE;STMT_CE;Conto economico
+STMT;SP;STMT_SP;Stato patrimoniale
+STMT;RFD;STMT_RFD;Rendiconto diretto
+STMT;RFI;STMT_RFI;Rendiconto indiretto
+ADJTYPE;LEAF;LEAF;Rettifica foglia

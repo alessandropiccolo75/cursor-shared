@@ -1,0 +1,122 @@
+<mvc:View
+  controllerName="bdap.xbrl.wizard.controller.Wizard"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:f="sap.ui.layout.form">
+
+  <Page id="wizardPage" title="{i18n>appTitle}" showNavButton="false">
+    <content>
+      <Wizard id="bdapWizard"
+              complete="{.onFinalize}"
+              navigationChange="{.onNavigationChange}">
+
+        <!-- Step 1: Selezione -->
+        <WizardStep id="stepSelection" title="{i18n>stepSelection}" validated="true">
+          <f:SimpleForm editable="true" layout="ColumnLayout" columnsM="2" columnsL="2">
+            <f:content>
+              <Label text="{i18n>bukrs}"/>
+              <Input value="{app>/selection/bukrs}"/>
+              <Label text="{i18n>gjahr}"/>
+              <Input value="{app>/selection/gjahr}" type="Number"/>
+              <Label text="{i18n>docType}"/>
+              <Select selectedKey="{app>/selection/docType}">
+                <core:Item key="PREVBUD" text="PREVBUD – Budget economico"/>
+                <core:Item key="RENDBIL" text="RENDBIL – Bilancio d'esercizio"/>
+              </Select>
+              <Label text="{i18n>resumeRunId}"/>
+              <Input value="{app>/selection/resumeRunId}" placeholder="{i18n>resumePlaceholder}"/>
+            </f:content>
+          </f:SimpleForm>
+          <HBox justifyContent="End" class="sapUiSmallMarginTop">
+            <Button text="{i18n>btnCreateRun}" type="Emphasized" press=".onCreateRun"/>
+          </HBox>
+        </WizardStep>
+
+        <!-- Step 2: Parametri -->
+        <WizardStep id="stepParams" title="{i18n>stepParams}" validated="true">
+          <f:SimpleForm editable="true" layout="ColumnLayout" columnsM="2" columnsL="2">
+            <f:content>
+              <Label text="{i18n>categories}"/>
+              <Input value="{app>/selection/categories}"/>
+              <Label text="{i18n>wbs}"/>
+              <Input value="{app>/selection/wbs}"/>
+              <Label text="{i18n>rfMethod}" visible="{= ${app>/selection/docType} === 'RENDBIL' }"/>
+              <Select selectedKey="{app>/selection/rfMethod}" visible="{= ${app>/selection/docType} === 'RENDBIL' }">
+                <core:Item key="A" text="{i18n>rfMethodA}"/>
+                <core:Item key="B" text="{i18n>rfMethodB}"/>
+              </Select>
+            </f:content>
+          </f:SimpleForm>
+          <HBox justifyContent="End" class="sapUiSmallMarginTop">
+            <Button text="{i18n>btnExtract}" type="Emphasized" press=".onExtract"/>
+          </HBox>
+        </WizardStep>
+
+        <!-- Step 3: Anteprima -->
+        <WizardStep id="stepPreview" title="{i18n>stepPreview}" validated="true">
+          <Table items="{app>/lines}" growing="true">
+            <columns>
+              <Column><Text text="{i18n>colVoce}"/></Column>
+              <Column hAlign="End"><Text text="{i18n>colSap}"/></Column>
+              <Column hAlign="End"><Text text="{i18n>colAdj}"/></Column>
+              <Column hAlign="End"><Text text="{i18n>colFinal}"/></Column>
+            </columns>
+            <items>
+              <ColumnListItem>
+                <cells>
+                  <Text text="{app>voce}"/>
+                  <ObjectNumber number="{app>amountSap}" unit="EUR"/>
+                  <ObjectNumber number="{app>amountAdj}" unit="EUR"/>
+                  <ObjectNumber number="{app>amountFinal}" unit="EUR"/>
+                </cells>
+              </ColumnListItem>
+            </items>
+          </Table>
+        </WizardStep>
+
+        <!-- Step 4: Rettifiche -->
+        <WizardStep id="stepAdjust" title="{i18n>stepAdjust}" validated="true">
+          <MessageStrip text="{i18n>adjustHint}" type="Information" showIcon="true" class="sapUiSmallMarginBottom"/>
+          <f:SimpleForm editable="true" layout="ColumnLayout">
+            <f:content>
+              <Label text="{i18n>adjVoce}"/>
+              <Input id="adjVoce"/>
+              <Label text="{i18n>adjAmount}"/>
+              <Input id="adjAmount" type="Number"/>
+              <Label text="{i18n>adjMotivation}"/>
+              <TextArea id="adjMotivation" rows="3" width="100%"/>
+            </f:content>
+          </f:SimpleForm>
+          <Button text="{i18n>btnAddAdjust}" press=".onAddAdjust" class="sapUiSmallMarginTop"/>
+        </WizardStep>
+
+        <!-- Step 5: Controlli -->
+        <WizardStep id="stepChecks" title="{i18n>stepChecks}" validated="true">
+          <List items="{app>/checks}">
+            <StandardListItem
+              title="{app>code}"
+              description="{app>message}"
+              info="{app>severity}"
+              infoState="{= ${app>blocking} ? 'Error' : 'Warning' }"/>
+          </List>
+          <Button text="{i18n>btnRunChecks}" type="Emphasized" press=".onRunChecks" class="sapUiSmallMarginTop"/>
+        </WizardStep>
+
+        <!-- Step 6: Finalizzazione -->
+        <WizardStep id="stepFinalize" title="{i18n>stepFinalize}" validated="true">
+          <VBox>
+            <Text text="{i18n>finalizeHint}"/>
+            <ObjectAttribute title="{i18n>runId}" text="{app>/runId}"/>
+            <ObjectAttribute title="{i18n>fileName}" text="{app>/lastFileName}"/>
+            <HBox class="sapUiSmallMarginTop">
+              <Button text="{i18n>btnFinalize}" type="Emphasized" press=".onFinalize" class="sapUiTinyMarginEnd"/>
+              <Button text="{i18n>btnDownload}" press=".onDownload" enabled="{= !!${app>/lastFileName} }"/>
+            </HBox>
+          </VBox>
+        </WizardStep>
+
+      </Wizard>
+    </content>
+  </Page>
+</mvc:View>

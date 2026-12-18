@@ -1,0 +1,4 @@
+BUKRS;RULE_ID;RULE_TYPE;PARAM_JSON;ACTIVE;VALID_FROM;VALID_TO
+LAIM;B10D;RECLASS;{"account":"E240000200","to":"B10d"};X;20000101;99991231
+LAIM;CLOSE;CLOSURE;{"source":"UtilePerditaEsercizio","target":"PatrimonioNettoUtilePerditaEsercizio","when_target_zero":"X"};X;20000101;99991231
+LAIM;RF_A;RF_METHOD;{"method":"A"};X;20000101;99991231

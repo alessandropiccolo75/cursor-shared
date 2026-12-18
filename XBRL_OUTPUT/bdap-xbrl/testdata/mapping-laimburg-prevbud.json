@@ -1,0 +1,64 @@
+{
+  "bukrs": "LAIM",
+  "codiceBdap": "227543112942993401",
+  "taxonomy": "itcc-ci-2018-11-04",
+  "entryPoint": "itcc-ci-ese-2018-11-04.xsd",
+  "namespace": "http://www.infocamere.it/itnn/fr/itcc/ci/2018-11-04",
+  "identifierScheme": "http://www.rgs.mef.gov.it/xbrl/idente/codicebdap",
+  "acdocp": {
+    "rldnr": "0L",
+    "categoryDefault": ["10"],
+    "wbsDefault": "LAIBD990001",
+    "amountField": "KSL"
+  },
+  "controllante": {
+    "cliente": "1594",
+    "fornitore": "1594"
+  },
+  "voceToConcept": {
+    "A1": "ValoreProduzioneRicaviVenditePrestazioni",
+    "A5": "ValoreProduzioneAltriRicaviProventiContributiContoEsercizio",
+    "A5_TOT": "ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi",
+    "A_TOT": "TotaleValoreProduzione",
+    "B6": "CostiProduzioneMateriePrimeSussidiarieConsumoMerci",
+    "B7": "CostiProduzioneServizi",
+    "B8": "CostiProduzioneGodimentoBeniTerzi",
+    "B9e": "CostiProduzionePersonaleAltriCosti",
+    "B9_TOT": "CostiProduzionePersonaleTotaleCostiPersonale",
+    "B13": "CostiProduzioneAltriAccantonamenti",
+    "B14": "CostiProduzioneOneriDiversiGestione",
+    "B_TOT": "TotaleCostiProduzione",
+    "DIFF": "DifferenzaValoreCostiProduzione"
+  },
+  "accountToVoce": {
+    "E120000000": "A1",
+    "E120004000": "A1",
+    "E120004300": "A1",
+    "E130000000": "A5",
+    "E130001510": "A5",
+    "E130003400": "A5",
+    "E130004800": "A5",
+    "E130005070": "A5",
+    "E130006710": "A5",
+    "E210001600": "B6",
+    "E210013200": "B7",
+    "E210016200": "B8",
+    "E210018000": "B9e",
+    "E210021700": "B14",
+    "E240000700": "B13",
+    "E240000200": "B10d"
+  },
+  "signPolicy": {
+    "revenueAccountsNegateForXbrl": true,
+    "comment": "In SAP i ricavi ACDOCP sono tipicamente negativi; in XBRL le foglie PREVBUD Laimburg risultano positive come da expected BDAP."
+  },
+  "exceptions": [
+    {
+      "account": "E240000200",
+      "hc21": "B-12",
+      "xbrl": "B10d",
+      "concept": "CostiProduzioneAmmortamentiSvalutazioniSvalutazioniCreditiCompresiAttivoCircolanteDisponibilitaLiquide",
+      "note": "Non modificare HC21; eccezione solo nel mapping conto→XBRL."
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+[
+ {
+  "from": "TotaleAttivo",
+  "to": "TotaleCreditiVersoSociVersamentiAncoraDovuti",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleAttivo",
+  "to": "TotaleImmobilizzazioni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleAttivo",
+  "to": "TotaleAttivoCircolante",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleAttivo",
+  "to": "AttivoRateiRisconti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotalePassivo",
+  "to": "TotalePatrimonioNetto",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotalePassivo",
+  "to": "TotaleFondiRischiOneri",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotalePassivo",
+  "to": "TrattamentoFineRapportoLavoroSubordinato",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotalePassivo",
+  "to": "TotaleDebiti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotalePassivo",
+  "to": "PassivoRateiRisconti",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleCreditiVersoSociVersamentiAncoraDovuti",
+  "to": "CreditiVersoSociVersamentiAncoraDovutiParteRichiamata",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleCreditiVersoSociVersamentiAncoraDovuti",
+  "to": "CreditiVersoSociVersamentiAncoraDovutiParteRichiamare",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioni",
+  "to": "TotaleImmobilizzazioniImmateriali",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioni",
+  "to": "TotaleImmobilizzazioniMateriali",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioni",
+  "to": "TotaleImmobilizzazioniFinanziarie",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleAttivoCircolante",
+  "to": "TotaleRimanenze",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleAttivoCircolante",
+  "to": "ImmobilizzazioniMaterialiDestinateAllaVendita",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleAttivoCircolante",
+  "to": "TotaleCrediti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleAttivoCircolante",
+  "to": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleAttivoCircolante",
+  "to": "TotaleDisponibilitaLiquide",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoCapitale",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoRiservaSoprapprezzoAzioni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoRiserveRivalutazione",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoRiservaLegale",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoRiserveStatutarie",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoRiservaOperazioniCoperturaFlussiFinanziariAttesi",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoUtiliPerditePortatiNuovo",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoUtilePerditaEsercizio",
+  "weight": "1",
+  "order": "9.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoPerditaRipianataEsercizio",
+  "weight": "1",
+  "order": "10.0"
+ },
+ {
+  "from": "TotalePatrimonioNetto",
+  "to": "PatrimonioNettoRiservaNegativaAzioniPropriePortafoglio",
+  "weight": "1",
+  "order": "11.0"
+ },
+ {
+  "from": "TotaleFondiRischiOneri",
+  "to": "FondiRischiOneriTrattamentoQuiescenzaObblighiSimili",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleFondiRischiOneri",
+  "to": "FondiRischiOneriImposteAncheDifferite",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleFondiRischiOneri",
+  "to": "FondiRischiOneriStrumentiFinanziariDerivatiPassivi",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleFondiRischiOneri",
+  "to": "FondiRischiOneriAltri",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiObbligazioniTotaleObbligazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiObbligazioniConvertibiliTotaleObbligazioniConvertibili",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoSociFinanziamentiTotaleDebitiVersoSociFinanziamenti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoBancheTotaleDebitiVersoBanche",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoAltriFinanziatoriTotaleDebitiVersoAltriFinanziatori",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiAccontiTotaleAcconti",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoFornitoriTotaleDebitiVersoFornitori",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiRappresentatiTitoliCreditoTotaleDebitiRappresentatiTitoliCredito",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoImpreseControllateTotaleDebitiVersoImpreseControllate",
+  "weight": "1",
+  "order": "9.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoImpreseCollegateTotaleDebitiVersoImpreseCollegate",
+  "weight": "1",
+  "order": "10.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoControllantiTotaleDebitiVersoControllanti",
+  "weight": "1",
+  "order": "11.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoImpreseSottoposteControlloControllantiTotaleDebitiVersoImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "12.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiTributariTotaleDebitiTributari",
+  "weight": "1",
+  "order": "13.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeTotaleDebitiVersoIstitutiPrevidenzaSicurezzaSociale",
+  "weight": "1",
+  "order": "14.0"
+ },
+ {
+  "from": "TotaleDebiti",
+  "to": "DebitiAltriDebitiTotaleAltriDebiti",
+  "weight": "1",
+  "order": "15.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniImmateriali",
+  "to": "ImmobilizzazioniImmaterialiCostiImpiantoAmpliamento",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniImmateriali",
+  "to": "ImmobilizzazioniImmaterialiCostiSviluppo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniImmateriali",
+  "to": "ImmobilizzazioniImmaterialiDirittiBrevettoIndustrialeDirittiUtilizzazioneOpereIngegno",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniImmateriali",
+  "to": "ImmobilizzazioniImmaterialiConcessioniLicenzeMarchiDirittiSimili",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniImmateriali",
+  "to": "ImmobilizzazioniImmaterialiAvviamento",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniImmateriali",
+  "to": "ImmobilizzazioniImmaterialiImmobilizzazioniCorsoAcconti",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniImmateriali",
+  "to": "ImmobilizzazioniImmaterialiAltre",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniMateriali",
+  "to": "ImmobilizzazioniMaterialiTerreniFabbricati",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniMateriali",
+  "to": "ImmobilizzazioniMaterialiImpiantiMacchinario",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniMateriali",
+  "to": "ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniMateriali",
+  "to": "ImmobilizzazioniMaterialiAltriBeni",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniMateriali",
+  "to": "ImmobilizzazioniMaterialiImmobilizzazioniCorsoAcconti",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniFinanziarie",
+  "to": "ImmobilizzazioniFinanziariePartecipazioniTotalePartecipazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniFinanziarie",
+  "to": "ImmobilizzazioniFinanziarieCreditiTotaleCrediti",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniFinanziarie",
+  "to": "ImmobilizzazioniFinanziarieAltriTitoli",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleImmobilizzazioniFinanziarie",
+  "to": "ImmobilizzazioniFinanziarieStrumentiFinanziariDerivatiAttivi",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziariePartecipazioniTotalePartecipazioni",
+  "to": "ImmobilizzazioniFinanziariePartecipazioniImpreseControllate",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziariePartecipazioniTotalePartecipazioni",
+  "to": "ImmobilizzazioniFinanziariePartecipazioniImpreseCollegate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziariePartecipazioniTotalePartecipazioni",
+  "to": "ImmobilizzazioniFinanziariePartecipazioniImpreseControllanti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziariePartecipazioniTotalePartecipazioni",
+  "to": "ImmobilizzazioniFinanziariePartecipazioniImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziariePartecipazioniTotalePartecipazioni",
+  "to": "ImmobilizzazioniFinanziariePartecipazioniAltreImprese",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiTotaleCrediti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiTotaleCrediti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiTotaleCrediti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoControllantiTotaleCreditiVersoControllanti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiTotaleCrediti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiTotaleCrediti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoAltriTotaleCreditiVersoAltri",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoControllantiTotaleCreditiVersoControllanti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoControllantiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoControllantiTotaleCreditiVersoControllanti",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoControllantiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoAltriTotaleCreditiVersoAltri",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoAltriEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImmobilizzazioniFinanziarieCreditiVersoAltriTotaleCreditiVersoAltri",
+  "to": "ImmobilizzazioniFinanziarieCreditiVersoAltriEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleRimanenze",
+  "to": "RimanenzeMateriePrimeSussidiarieConsumo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleRimanenze",
+  "to": "RimanenzeProdottiCorsoLavorazioneSemilavorati",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleRimanenze",
+  "to": "RimanenzeLavoriCorsoOrdinazione",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleRimanenze",
+  "to": "RimanenzeProdottiFinitiMerci",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleRimanenze",
+  "to": "RimanenzeAcconti",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiVersoClientiTotaleCreditiVersoClienti",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiVersoControllantiTotaleCreditiVersoControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiCreditiTributariTotaleCreditiTributari",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiImposteAnticipateTotaleImposteAnticipate",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "TotaleCrediti",
+  "to": "CreditiVersoAltriTotaleCreditiVersoAltri",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "CreditiVersoClientiTotaleCreditiVersoClienti",
+  "to": "CreditiVersoClientiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CreditiVersoClientiTotaleCreditiVersoClienti",
+  "to": "CreditiVersoClientiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate",
+  "to": "CreditiVersoImpreseControllateEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate",
+  "to": "CreditiVersoImpreseControllateEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate",
+  "to": "CreditiVersoImpreseCollegateEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate",
+  "to": "CreditiVersoImpreseCollegateEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CreditiVersoControllantiTotaleCreditiVersoControllanti",
+  "to": "CreditiVersoControllantiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CreditiVersoControllantiTotaleCreditiVersoControllanti",
+  "to": "CreditiVersoControllantiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti",
+  "to": "CreditiVersoImpreseSottoposteControlloControllantiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti",
+  "to": "CreditiVersoImpreseSottoposteControlloControllantiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CreditiCreditiTributariTotaleCreditiTributari",
+  "to": "CreditiCreditiTributariEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CreditiCreditiTributariTotaleCreditiTributari",
+  "to": "CreditiCreditiTributariEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CreditiVersoAltriTotaleCreditiVersoAltri",
+  "to": "CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CreditiVersoAltriTotaleCreditiVersoAltri",
+  "to": "CreditiVersoAltriEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseControllate",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseCollegate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseControllanti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniAltrePartecipazioni",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniStrumentiFinanziariDerivatiAttivi",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniAltriTitoli",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni",
+  "to": "AttivitaFinanziarieNonCostituisconoImmobilizzazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "TotaleDisponibilitaLiquide",
+  "to": "DisponibilitaLiquideDepositiBancariPostali",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleDisponibilitaLiquide",
+  "to": "DisponibilitaLiquideAssegni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleDisponibilitaLiquide",
+  "to": "DisponibilitaLiquideDanaroValoriCassa",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaStraordinaria",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaDerogheExArticolo2423CodiceCivile",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaAzioniQuoteSocietaControllante",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaRivalutazionePartecipazioni",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiContoAumentoCapitale",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiContoFuturoAumentoCapitale",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiContoCapitale",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiCoperturaPerdite",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaRiduzioneCapitaleSociale",
+  "weight": "1",
+  "order": "9.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaAvanzoFusione",
+  "weight": "1",
+  "order": "10.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaUtiliCambiNonRealizzati",
+  "weight": "1",
+  "order": "11.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaConguaglioUtiliCorso",
+  "weight": "1",
+  "order": "12.0"
+ },
+ {
+  "from": "PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve",
+  "to": "PatrimonioNettoAltreRiserveDistintamenteIndicateVarieAltreRiserve",
+  "weight": "1",
+  "order": "13.0"
+ },
+ {
+  "from": "DebitiObbligazioniTotaleObbligazioni",
+  "to": "DebitiObbligazioniEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiObbligazioniTotaleObbligazioni",
+  "to": "DebitiObbligazioniEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiObbligazioniConvertibiliTotaleObbligazioniConvertibili",
+  "to": "DebitiObbligazioniConvertibiliEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiObbligazioniConvertibiliTotaleObbligazioniConvertibili",
+  "to": "DebitiObbligazioniConvertibiliEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoSociFinanziamentiTotaleDebitiVersoSociFinanziamenti",
+  "to": "DebitiDebitiVersoSociFinanziamentiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoSociFinanziamentiTotaleDebitiVersoSociFinanziamenti",
+  "to": "DebitiDebitiVersoSociFinanziamentiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoBancheTotaleDebitiVersoBanche",
+  "to": "DebitiDebitiVersoBancheEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoBancheTotaleDebitiVersoBanche",
+  "to": "DebitiDebitiVersoBancheEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoAltriFinanziatoriTotaleDebitiVersoAltriFinanziatori",
+  "to": "DebitiDebitiVersoAltriFinanziatoriEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoAltriFinanziatoriTotaleDebitiVersoAltriFinanziatori",
+  "to": "DebitiDebitiVersoAltriFinanziatoriEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiAccontiTotaleAcconti",
+  "to": "DebitiAccontiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiAccontiTotaleAcconti",
+  "to": "DebitiAccontiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoFornitoriTotaleDebitiVersoFornitori",
+  "to": "DebitiDebitiVersoFornitoriEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoFornitoriTotaleDebitiVersoFornitori",
+  "to": "DebitiDebitiVersoFornitoriEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiRappresentatiTitoliCreditoTotaleDebitiRappresentatiTitoliCredito",
+  "to": "DebitiDebitiRappresentatiTitoliCreditoEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiRappresentatiTitoliCreditoTotaleDebitiRappresentatiTitoliCredito",
+  "to": "DebitiDebitiRappresentatiTitoliCreditoEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoImpreseControllateTotaleDebitiVersoImpreseControllate",
+  "to": "DebitiDebitiVersoImpreseControllateEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoImpreseControllateTotaleDebitiVersoImpreseControllate",
+  "to": "DebitiDebitiVersoImpreseControllateEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoImpreseCollegateTotaleDebitiVersoImpreseCollegate",
+  "to": "DebitiDebitiVersoImpreseCollegateEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoImpreseCollegateTotaleDebitiVersoImpreseCollegate",
+  "to": "DebitiDebitiVersoImpreseCollegateEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoControllantiTotaleDebitiVersoControllanti",
+  "to": "DebitiDebitiVersoControllantiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoControllantiTotaleDebitiVersoControllanti",
+  "to": "DebitiDebitiVersoControllantiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoImpreseSottoposteControlloControllantiTotaleDebitiVersoImpreseSottoposteControlloControllanti",
+  "to": "DebitiDebitiVersoImpreseSottoposteControlloControllantiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoImpreseSottoposteControlloControllantiTotaleDebitiVersoImpreseSottoposteControlloControllanti",
+  "to": "DebitiDebitiVersoImpreseSottoposteControlloControllantiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiTributariTotaleDebitiTributari",
+  "to": "DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiTributariTotaleDebitiTributari",
+  "to": "DebitiDebitiTributariEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeTotaleDebitiVersoIstitutiPrevidenzaSicurezzaSociale",
+  "to": "DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeTotaleDebitiVersoIstitutiPrevidenzaSicurezzaSociale",
+  "to": "DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DebitiAltriDebitiTotaleAltriDebiti",
+  "to": "DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DebitiAltriDebitiTotaleAltriDebiti",
+  "to": "DebitiAltriDebitiEsigibiliOltreEsercizioSuccessivo",
+  "weight": "1",
+  "order": "2.0"
+ }
+]

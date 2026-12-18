@@ -1,0 +1,538 @@
+TAXONOMY_ID;DOC_TYPE;SHEET_ID;SEQNR;PARENT_SEQ;NODE_LEVEL;XBRL_CONCEPT;LABEL_IT;LABEL_DE;STATEMENT;PERIOD_TYPE;IS_LEAF;IS_TOTAL
+itcc-ci-2018-11-04;PREVBUD;1;0001;;1;;Tassonomia budget economico (conto economico del bilancio civilistico ordinario);Tassonomia budget economico (conto economico del bilancio civilistico ordinario);CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0002;;1;;Conto economico a valore e costo della produzione (schema civilistico);Conto economico a valore e costo della produzione (schema civilistico);CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0003;;1;;Conto economico;Conto economico;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0004;0003;2;;A) Valore della produzione;A) Valore della produzione;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0005;0004;3;ValoreProduzioneRicaviVenditePrestazioni;1) ricavi delle vendite e delle prestazioni;1) ricavi delle vendite e delle prestazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0006;0004;3;ValoreProduzioneVariazioniRimanenzeProdottiCorsoLavorazioneSemilavoratiFiniti;2) variazioni delle rimanenze di prodotti in corso di lavorazione, semilavorati e finiti;2) variazioni delle rimanenze di prodotti in corso di lavorazione, semilavorati e finiti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0007;0004;3;ValoreProduzioneVariazioniLavoriCorsoOrdinazione;3) variazioni dei lavori in corso su ordinazione;3) variazioni dei lavori in corso su ordinazione;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0008;0004;3;ValoreProduzioneIncrementiImmobilizzazioniLavoriInterni;4) incrementi di immobilizzazioni per lavori interni;4) incrementi di immobilizzazioni per lavori interni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0009;0004;3;;5) altri ricavi e proventi;5) altri ricavi e proventi;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0010;0009;4;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;contributi in conto esercizio;contributi in conto esercizio;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0011;0009;4;ValoreProduzioneAltriRicaviProventiAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0012;0009;4;ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi;Totale altri ricavi e proventi;Totale altri ricavi e proventi;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0013;0004;3;TotaleValoreProduzione;Totale valore della produzione;Totale valore della produzione;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0014;0003;2;;B) Costi della produzione;B) Costi della produzione;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0015;0014;3;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;6) per materie prime, sussidiarie, di consumo e di merci;6) per materie prime, sussidiarie, di consumo e di merci;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0016;0014;3;CostiProduzioneServizi;7) per servizi;7) per servizi;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0017;0014;3;CostiProduzioneGodimentoBeniTerzi;8) per godimento di beni di terzi;8) per godimento di beni di terzi;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0018;0014;3;;9) per il personale;9) per il personale;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0019;0018;4;CostiProduzionePersonaleSalariStipendi;a) salari e stipendi;a) salari e stipendi;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0020;0018;4;CostiProduzionePersonaleOneriSociali;b) oneri sociali;b) oneri sociali;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0021;0018;4;CostiProduzionePersonaleTrattamentoFineRapporto;c) trattamento di fine rapporto;c) trattamento di fine rapporto;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0022;0018;4;CostiProduzionePersonaleTrattamentoQuiescenzaSimili;d) trattamento di quiescenza e simili;d) trattamento di quiescenza e simili;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0023;0018;4;CostiProduzionePersonaleAltriCosti;e) altri costi;e) altri costi;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0024;0018;4;CostiProduzionePersonaleTotaleCostiPersonale;Totale costi per il personale;Totale costi per il personale;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0025;0014;3;;10) ammortamenti e svalutazioni;10) ammortamenti e svalutazioni;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0026;0025;4;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniImmateriali;a) ammortamento delle immobilizzazioni immateriali;a) ammortamento delle immobilizzazioni immateriali;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0027;0025;4;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;b) ammortamento delle immobilizzazioni materiali;b) ammortamento delle immobilizzazioni materiali;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0028;0025;4;CostiProduzioneAmmortamentiSvalutazioniAltreSvalutazioniImmobilizzazioni;c) altre svalutazioni delle immobilizzazioni;c) altre svalutazioni delle immobilizzazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0029;0025;4;CostiProduzioneAmmortamentiSvalutazioniSvalutazioniCreditiCompresiAttivoCircolanteDisponibilitaLiquide;d) svalutazioni dei crediti compresi nell'attivo circolante e delle disponibilità liquide;d) svalutazioni dei crediti compresi nell'attivo circolante e delle disponibilità liquide;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0030;0025;4;CostiProduzioneAmmortamentiSvalutazioniTotaleAmmortamentiSvalutazioni;Totale ammortamenti e svalutazioni;Totale ammortamenti e svalutazioni;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0031;0014;3;CostiProduzioneVariazioniRimanenzeMateriePrimeSussidiarieConsumoMerci;11) variazioni delle rimanenze di materie prime, sussidiarie, di consumo e merci;11) variazioni delle rimanenze di materie prime, sussidiarie, di consumo e merci;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0032;0014;3;CostiProduzioneAccantonamentiRischi;12) accantonamenti per rischi;12) accantonamenti per rischi;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0033;0014;3;CostiProduzioneAltriAccantonamenti;13) altri accantonamenti;13) altri accantonamenti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0034;0014;3;CostiProduzioneOneriDiversiGestione;14) oneri diversi di gestione;14) oneri diversi di gestione;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0035;0014;3;TotaleCostiProduzione;Totale costi della produzione;Totale costi della produzione;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0036;0003;2;DifferenzaValoreCostiProduzione;Differenza tra valore e costi della produzione (A - B);Differenza tra valore e costi della produzione (A - B);CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0037;0003;2;;C) Proventi e oneri finanziari;C) Proventi e oneri finanziari;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0038;0037;3;;15) proventi da partecipazioni;15) proventi da partecipazioni;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0039;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseControllate;da imprese controllate;da imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0040;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseCollegate;da imprese collegate;da imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0041;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseControllanti;da imprese controllanti;da imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0042;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseSottoposteControlloControllanti;da imprese sottoposte al controllo delle controllanti;da imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0043;0038;4;ProventiOneriFinanziariProventiPartecipazioniAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0044;0038;4;ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni;Totale proventi da partecipazioni;Totale proventi da partecipazioni;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0045;0037;3;;16) altri proventi finanziari;16) altri proventi finanziari;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0046;0045;4;;a) da crediti iscritti nelle immobilizzazioni;a) da crediti iscritti nelle immobilizzazioni;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0047;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseControllate;da imprese controllate;da imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0048;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseCollegate;da imprese collegate;da imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0049;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseControllanti;da imprese controllanti;da imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0050;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseSottoposteControlloControllanti;da imprese sottoposte al controllo delle controllanti;da imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0051;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0052;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni;Totale proventi finanziari da crediti iscritti nelle immobilizzazioni;Totale proventi finanziari da crediti iscritti nelle immobilizzazioni;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0053;0045;4;ProventiOneriFinanziariAltriProventiFinanziariTitoliIscrittiImmobilizzazioniNonCostituisconoPartecipazioni;b) da titoli iscritti nelle immobilizzazioni che non costituiscono partecipazioni;b) da titoli iscritti nelle immobilizzazioni che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0054;0045;4;ProventiOneriFinanziariAltriProventiFinanziariTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni;c) da titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;c) da titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0055;0045;4;;d) proventi diversi dai precedenti;d) proventi diversi dai precedenti;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0056;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseControllate;da imprese controllate;da imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0057;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseCollegate;da imprese collegate;da imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0058;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseControllanti;da imprese controllanti;da imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0059;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseSottoposteControlloControllanti;da imprese sottoposte al controllo delle controllanti;da imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0060;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0061;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti;Totale proventi diversi dai precedenti;Totale proventi diversi dai precedenti;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0062;0045;4;ProventiOneriFinanziariAltriProventiFinanziariTotaleAltriProventiFinanziari;Totale altri proventi finanziari;Totale altri proventi finanziari;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0063;0037;3;;17) interessi e altri oneri finanziari;17) interessi e altri oneri finanziari;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0064;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseControllate;verso imprese controllate;verso imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0065;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseCollegate;verso imprese collegate;verso imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0066;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseControllanti;verso imprese controllanti;verso imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0067;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseSottoposteControlloControllanti;verso imprese sottoposte al controllo delle controllanti;verso imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0068;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0069;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari;Totale interessi e altri oneri finanziari;Totale interessi e altri oneri finanziari;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0070;0037;3;ProventiOneriFinanziariUtiliPerditeCambi;17-bis) utili e perdite su cambi;17-bis) utili e perdite su cambi;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0071;0037;3;TotaleProventiOneriFinanziari;Totale proventi e oneri finanziari (15 + 16 - 17 + - 17-bis);Totale proventi e oneri finanziari (15 + 16 - 17 + - 17-bis);CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0072;0003;2;;D) Rettifiche di valore di attività e passività finanziarie;D) Rettifiche di valore di attività e passività finanziarie;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0073;0072;3;;18) rivalutazioni;18) rivalutazioni;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0074;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniPartecipazioni;a) di partecipazioni;a) di partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0075;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniImmobilizzazioniFinanziarieNonCostituisconoPartecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0076;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni;c) di titoli iscritti all'attivo circolante che non costituiscono partecipazioni;c) di titoli iscritti all'attivo circolante che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0077;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniStrumentiFinanziariDerivati;d) di strumenti finanziari derivati;d) di strumenti finanziari derivati;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0078;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria;di attività finanziarie per la gestione accentrata della tesoreria;di attività finanziarie per la gestione accentrata della tesoreria;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0079;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni;Totale rivalutazioni;Totale rivalutazioni;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0080;0072;3;;19) svalutazioni;19) svalutazioni;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0081;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniPartecipazioni;a) di partecipazioni;a) di partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0082;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniImmobilizzazioniFinanziarieNonCostituisconoPartecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0083;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni;c) di titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;c) di titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0084;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniStrumentiFinanziariDerivati;d) di strumenti finanziari derivati;d) di strumenti finanziari derivati;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0085;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria;di attività finanziarie per la gestione accentrata della tesoreria;di attività finanziarie per la gestione accentrata della tesoreria;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0086;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni;Totale svalutazioni;Totale svalutazioni;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0087;0072;3;TotaleRettificheValoreAttivitaPassivitaFinanziarie;Totale delle rettifiche di valore di attività e passività finanziarie (18 - 19);Totale delle rettifiche di valore di attività e passività finanziarie (18 - 19);CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0088;0003;2;RisultatoPrimaImposte;Risultato prima delle imposte (A - B + - C + - D);Risultato prima delle imposte (A - B + - C + - D);CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0089;0003;2;;20) Imposte sul reddito dell'esercizio, correnti, differite e anticipate;20) Imposte sul reddito dell'esercizio, correnti, differite e anticipate;CE;D;;
+itcc-ci-2018-11-04;PREVBUD;1;0090;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteCorrenti;imposte correnti;imposte correnti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0091;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteRelativeEserciziPrecedenti;imposte relative a esercizi precedenti;imposte relative a esercizi precedenti;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0092;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteDifferiteAnticipate;imposte differite e anticipate;imposte differite e anticipate;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0093;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateProventiOneriAdesioneRegimeConsolidatoFiscaleTrasparenzaFiscale;proventi (oneri) da adesione al regime di consolidato fiscale / trasparenza fiscale;proventi (oneri) da adesione al regime di consolidato fiscale / trasparenza fiscale;CE;D;X;
+itcc-ci-2018-11-04;PREVBUD;1;0094;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate;Totale delle imposte sul reddito dell'esercizio, correnti, differite e anticipate;Totale delle imposte sul reddito dell'esercizio, correnti, differite e anticipate;CE;D;;X
+itcc-ci-2018-11-04;PREVBUD;1;0095;0003;2;UtilePerditaEsercizio;21) Utile (perdita) dell'esercizio;21) Utile (perdita) dell'esercizio;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0001;;1;;Tassonomia bilancio esercizio;Tassonomia bilancio esercizio;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0002;;1;;Conto economico a valore e costo della produzione (schema civilistico);Conto economico a valore e costo della produzione (schema civilistico);CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0003;;1;;Conto economico;Conto economico;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0004;0003;2;;A) Valore della produzione;A) Valore della produzione;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0005;0004;3;ValoreProduzioneRicaviVenditePrestazioni;1) ricavi delle vendite e delle prestazioni;1) ricavi delle vendite e delle prestazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0006;0004;3;ValoreProduzioneVariazioniRimanenzeProdottiCorsoLavorazioneSemilavoratiFiniti;2) variazioni delle rimanenze di prodotti in corso di lavorazione, semilavorati e finiti;2) variazioni delle rimanenze di prodotti in corso di lavorazione, semilavorati e finiti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0007;0004;3;ValoreProduzioneVariazioniLavoriCorsoOrdinazione;3) variazioni dei lavori in corso su ordinazione;3) variazioni dei lavori in corso su ordinazione;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0008;0004;3;ValoreProduzioneIncrementiImmobilizzazioniLavoriInterni;4) incrementi di immobilizzazioni per lavori interni;4) incrementi di immobilizzazioni per lavori interni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0009;0004;3;;5) altri ricavi e proventi;5) altri ricavi e proventi;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0010;0009;4;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;contributi in conto esercizio;contributi in conto esercizio;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0011;0009;4;ValoreProduzioneAltriRicaviProventiAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0012;0009;4;ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi;Totale altri ricavi e proventi;Totale altri ricavi e proventi;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0013;0004;3;TotaleValoreProduzione;Totale valore della produzione;Totale valore della produzione;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0014;0003;2;;B) Costi della produzione;B) Costi della produzione;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0015;0014;3;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;6) per materie prime, sussidiarie, di consumo e di merci;6) per materie prime, sussidiarie, di consumo e di merci;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0016;0014;3;CostiProduzioneServizi;7) per servizi;7) per servizi;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0017;0014;3;CostiProduzioneGodimentoBeniTerzi;8) per godimento di beni di terzi;8) per godimento di beni di terzi;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0018;0014;3;;9) per il personale;9) per il personale;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0019;0018;4;CostiProduzionePersonaleSalariStipendi;a) salari e stipendi;a) salari e stipendi;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0020;0018;4;CostiProduzionePersonaleOneriSociali;b) oneri sociali;b) oneri sociali;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0021;0018;4;CostiProduzionePersonaleTrattamentoFineRapporto;c) trattamento di fine rapporto;c) trattamento di fine rapporto;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0022;0018;4;CostiProduzionePersonaleTrattamentoQuiescenzaSimili;d) trattamento di quiescenza e simili;d) trattamento di quiescenza e simili;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0023;0018;4;CostiProduzionePersonaleAltriCosti;e) altri costi;e) altri costi;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0024;0018;4;CostiProduzionePersonaleTotaleCostiPersonale;Totale costi per il personale;Totale costi per il personale;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0025;0014;3;;10) ammortamenti e svalutazioni;10) ammortamenti e svalutazioni;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0026;0025;4;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniImmateriali;a) ammortamento delle immobilizzazioni immateriali;a) ammortamento delle immobilizzazioni immateriali;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0027;0025;4;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;b) ammortamento delle immobilizzazioni materiali;b) ammortamento delle immobilizzazioni materiali;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0028;0025;4;CostiProduzioneAmmortamentiSvalutazioniAltreSvalutazioniImmobilizzazioni;c) altre svalutazioni delle immobilizzazioni;c) altre svalutazioni delle immobilizzazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0029;0025;4;CostiProduzioneAmmortamentiSvalutazioniSvalutazioniCreditiCompresiAttivoCircolanteDisponibilitaLiquide;d) svalutazioni dei crediti compresi nell'attivo circolante e delle disponibilità liquide;d) svalutazioni dei crediti compresi nell'attivo circolante e delle disponibilità liquide;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0030;0025;4;CostiProduzioneAmmortamentiSvalutazioniTotaleAmmortamentiSvalutazioni;Totale ammortamenti e svalutazioni;Totale ammortamenti e svalutazioni;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0031;0014;3;CostiProduzioneVariazioniRimanenzeMateriePrimeSussidiarieConsumoMerci;11) variazioni delle rimanenze di materie prime, sussidiarie, di consumo e merci;11) variazioni delle rimanenze di materie prime, sussidiarie, di consumo e merci;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0032;0014;3;CostiProduzioneAccantonamentiRischi;12) accantonamenti per rischi;12) accantonamenti per rischi;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0033;0014;3;CostiProduzioneAltriAccantonamenti;13) altri accantonamenti;13) altri accantonamenti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0034;0014;3;CostiProduzioneOneriDiversiGestione;14) oneri diversi di gestione;14) oneri diversi di gestione;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0035;0014;3;TotaleCostiProduzione;Totale costi della produzione;Totale costi della produzione;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0036;0003;2;DifferenzaValoreCostiProduzione;Differenza tra valore e costi della produzione (A - B);Differenza tra valore e costi della produzione (A - B);CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0037;0003;2;;C) Proventi e oneri finanziari;C) Proventi e oneri finanziari;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0038;0037;3;;15) proventi da partecipazioni;15) proventi da partecipazioni;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0039;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseControllate;da imprese controllate;da imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0040;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseCollegate;da imprese collegate;da imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0041;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseControllanti;da imprese controllanti;da imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0042;0038;4;ProventiOneriFinanziariProventiPartecipazioniImpreseSottoposteControlloControllanti;da imprese sottoposte al controllo delle controllanti;da imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0043;0038;4;ProventiOneriFinanziariProventiPartecipazioniAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0044;0038;4;ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni;Totale proventi da partecipazioni;Totale proventi da partecipazioni;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0045;0037;3;;16) altri proventi finanziari;16) altri proventi finanziari;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0046;0045;4;;a) da crediti iscritti nelle immobilizzazioni;a) da crediti iscritti nelle immobilizzazioni;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0047;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseControllate;da imprese controllate;da imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0048;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseCollegate;da imprese collegate;da imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0049;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseControllanti;da imprese controllanti;da imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0050;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseSottoposteControlloControllanti;da imprese sottoposte al controllo delle controllanti;da imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0051;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0052;0046;5;ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni;Totale proventi finanziari da crediti iscritti nelle immobilizzazioni;Totale proventi finanziari da crediti iscritti nelle immobilizzazioni;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0053;0045;4;ProventiOneriFinanziariAltriProventiFinanziariTitoliIscrittiImmobilizzazioniNonCostituisconoPartecipazioni;b) da titoli iscritti nelle immobilizzazioni che non costituiscono partecipazioni;b) da titoli iscritti nelle immobilizzazioni che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0054;0045;4;ProventiOneriFinanziariAltriProventiFinanziariTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni;c) da titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;c) da titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0055;0045;4;;d) proventi diversi dai precedenti;d) proventi diversi dai precedenti;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0056;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseControllate;da imprese controllate;da imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0057;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseCollegate;da imprese collegate;da imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0058;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseControllanti;da imprese controllanti;da imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0059;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseSottoposteControlloControllanti;da imprese sottoposte al controllo delle controllanti;da imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0060;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0061;0055;5;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti;Totale proventi diversi dai precedenti;Totale proventi diversi dai precedenti;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0062;0045;4;ProventiOneriFinanziariAltriProventiFinanziariTotaleAltriProventiFinanziari;Totale altri proventi finanziari;Totale altri proventi finanziari;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0063;0037;3;;17) interessi e altri oneri finanziari;17) interessi e altri oneri finanziari;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0064;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseControllate;verso imprese controllate;verso imprese controllate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0065;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseCollegate;verso imprese collegate;verso imprese collegate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0066;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseControllanti;verso imprese controllanti;verso imprese controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0067;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseSottoposteControlloControllanti;verso imprese sottoposte al controllo delle controllanti;verso imprese sottoposte al controllo delle controllanti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0068;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariAltri;altri;altri;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0069;0063;4;ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari;Totale interessi e altri oneri finanziari;Totale interessi e altri oneri finanziari;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0070;0037;3;ProventiOneriFinanziariUtiliPerditeCambi;17-bis) utili e perdite su cambi;17-bis) utili e perdite su cambi;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0071;0037;3;TotaleProventiOneriFinanziari;Totale proventi e oneri finanziari (15 + 16 - 17 + - 17-bis);Totale proventi e oneri finanziari (15 + 16 - 17 + - 17-bis);CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0072;0003;2;;D) Rettifiche di valore di attività e passività finanziarie;D) Rettifiche di valore di attività e passività finanziarie;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0073;0072;3;;18) rivalutazioni;18) rivalutazioni;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0074;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniPartecipazioni;a) di partecipazioni;a) di partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0075;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniImmobilizzazioniFinanziarieNonCostituisconoPartecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0076;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni;c) di titoli iscritti all'attivo circolante che non costituiscono partecipazioni;c) di titoli iscritti all'attivo circolante che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0077;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniStrumentiFinanziariDerivati;d) di strumenti finanziari derivati;d) di strumenti finanziari derivati;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0078;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria;di attività finanziarie per la gestione accentrata della tesoreria;di attività finanziarie per la gestione accentrata della tesoreria;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0079;0073;4;RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni;Totale rivalutazioni;Totale rivalutazioni;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0080;0072;3;;19) svalutazioni;19) svalutazioni;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0081;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniPartecipazioni;a) di partecipazioni;a) di partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0082;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniImmobilizzazioniFinanziarieNonCostituisconoPartecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;b) di immobilizzazioni finanziarie che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0083;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni;c) di titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;c) di titoli iscritti nell'attivo circolante che non costituiscono partecipazioni;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0084;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniStrumentiFinanziariDerivati;d) di strumenti finanziari derivati;d) di strumenti finanziari derivati;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0085;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria;di attività finanziarie per la gestione accentrata della tesoreria;di attività finanziarie per la gestione accentrata della tesoreria;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0086;0080;4;RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni;Totale svalutazioni;Totale svalutazioni;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0087;0072;3;TotaleRettificheValoreAttivitaPassivitaFinanziarie;Totale delle rettifiche di valore di attività e passività finanziarie (18 - 19);Totale delle rettifiche di valore di attività e passività finanziarie (18 - 19);CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0088;0003;2;RisultatoPrimaImposte;Risultato prima delle imposte (A - B + - C + - D);Risultato prima delle imposte (A - B + - C + - D);CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0089;0003;2;;20) Imposte sul reddito dell'esercizio, correnti, differite e anticipate;20) Imposte sul reddito dell'esercizio, correnti, differite e anticipate;CE;D;;
+itcc-ci-2018-11-04;RENDBIL;1;0090;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteCorrenti;imposte correnti;imposte correnti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0091;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteRelativeEserciziPrecedenti;imposte relative a esercizi precedenti;imposte relative a esercizi precedenti;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0092;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteDifferiteAnticipate;imposte differite e anticipate;imposte differite e anticipate;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0093;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateProventiOneriAdesioneRegimeConsolidatoFiscaleTrasparenzaFiscale;proventi (oneri) da adesione al regime di consolidato fiscale / trasparenza fiscale;proventi (oneri) da adesione al regime di consolidato fiscale / trasparenza fiscale;CE;D;X;
+itcc-ci-2018-11-04;RENDBIL;1;0094;0089;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate;Totale delle imposte sul reddito dell'esercizio, correnti, differite e anticipate;Totale delle imposte sul reddito dell'esercizio, correnti, differite e anticipate;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;1;0095;0003;2;UtilePerditaEsercizio;21) Utile (perdita) dell'esercizio;21) Utile (perdita) dell'esercizio;CE;D;;X
+itcc-ci-2018-11-04;RENDBIL;2;0001;;1;;Tassonomia bilancio esercizio;Tassonomia bilancio esercizio;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0002;;1;;Stato patrimoniale (schema civilistico);Stato patrimoniale (schema civilistico);SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0003;;1;;Stato patrimoniale;Stato patrimoniale;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0004;0003;2;;Attivo;Attivo;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0005;0004;3;;A) Crediti verso soci per versamenti ancora dovuti;A) Crediti verso soci per versamenti ancora dovuti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0006;0005;4;CreditiVersoSociVersamentiAncoraDovutiParteRichiamata;Parte richiamata;Parte richiamata;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0007;0005;4;CreditiVersoSociVersamentiAncoraDovutiParteRichiamare;Parte da richiamare;Parte da richiamare;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0008;0005;4;TotaleCreditiVersoSociVersamentiAncoraDovuti;Totale crediti verso soci per versamenti ancora dovuti (A);Totale crediti verso soci per versamenti ancora dovuti (A);SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0009;0004;3;;B) Immobilizzazioni;B) Immobilizzazioni;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0010;0009;4;;I - Immobilizzazioni immateriali;I - Immobilizzazioni immateriali;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0011;0010;5;ImmobilizzazioniImmaterialiCostiImpiantoAmpliamento;1) costi di impianto e di ampliamento;1) costi di impianto e di ampliamento;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0012;0010;5;ImmobilizzazioniImmaterialiCostiSviluppo;2) costi di sviluppo;2) costi di sviluppo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0013;0010;5;ImmobilizzazioniImmaterialiDirittiBrevettoIndustrialeDirittiUtilizzazioneOpereIngegno;3) diritti di brevetto industriale e diritti di utilizzazione delle opere dell'ingegno;3) diritti di brevetto industriale e diritti di utilizzazione delle opere dell'ingegno;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0014;0010;5;ImmobilizzazioniImmaterialiConcessioniLicenzeMarchiDirittiSimili;4) concessioni, licenze, marchi e diritti simili;4) concessioni, licenze, marchi e diritti simili;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0015;0010;5;ImmobilizzazioniImmaterialiAvviamento;5) avviamento;5) avviamento;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0016;0010;5;ImmobilizzazioniImmaterialiImmobilizzazioniCorsoAcconti;6) immobilizzazioni in corso e acconti;6) immobilizzazioni in corso e acconti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0017;0010;5;ImmobilizzazioniImmaterialiAltre;7) altre;7) altre;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0018;0010;5;TotaleImmobilizzazioniImmateriali;Totale immobilizzazioni immateriali;Totale immobilizzazioni immateriali;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0019;0009;4;;II - Immobilizzazioni materiali;II - Immobilizzazioni materiali;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0020;0019;5;ImmobilizzazioniMaterialiTerreniFabbricati;1) terreni e fabbricati;1) terreni e fabbricati;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0021;0019;5;ImmobilizzazioniMaterialiImpiantiMacchinario;2) impianti e macchinario;2) impianti e macchinario;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0022;0019;5;ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali;3) attrezzature industriali e commerciali;3) attrezzature industriali e commerciali;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0023;0019;5;ImmobilizzazioniMaterialiAltriBeni;4) altri beni;4) altri beni;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0024;0019;5;ImmobilizzazioniMaterialiImmobilizzazioniCorsoAcconti;5) immobilizzazioni in corso e acconti;5) immobilizzazioni in corso e acconti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0025;0019;5;TotaleImmobilizzazioniMateriali;Totale immobilizzazioni materiali;Totale immobilizzazioni materiali;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0026;0009;4;;III - Immobilizzazioni finanziarie;III - Immobilizzazioni finanziarie;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0027;0026;5;;1) partecipazioni in;1) partecipazioni in;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0028;0027;6;ImmobilizzazioniFinanziariePartecipazioniImpreseControllate;a) imprese controllate;a) imprese controllate;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0029;0027;6;ImmobilizzazioniFinanziariePartecipazioniImpreseCollegate;b) imprese collegate;b) imprese collegate;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0030;0027;6;ImmobilizzazioniFinanziariePartecipazioniImpreseControllanti;c) imprese controllanti;c) imprese controllanti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0031;0027;6;ImmobilizzazioniFinanziariePartecipazioniImpreseSottoposteControlloControllanti;d) imprese sottoposte al controllo delle controllanti;d) imprese sottoposte al controllo delle controllanti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0032;0027;6;ImmobilizzazioniFinanziariePartecipazioniAltreImprese;d-bis) altre imprese;d-bis) altre imprese;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0033;0027;6;ImmobilizzazioniFinanziariePartecipazioniTotalePartecipazioni;Totale partecipazioni;Totale partecipazioni;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0034;0026;5;;2) crediti;2) crediti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0035;0034;6;;a) verso imprese controllate;a) verso imprese controllate;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0036;0035;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0037;0035;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0038;0035;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate;Totale crediti verso imprese controllate;Totale crediti verso imprese controllate;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0039;0034;6;;b) verso imprese collegate;b) verso imprese collegate;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0040;0039;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0041;0039;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0042;0039;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate;Totale crediti verso imprese collegate;Totale crediti verso imprese collegate;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0043;0034;6;;c) verso controllanti;c) verso controllanti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0044;0043;7;ImmobilizzazioniFinanziarieCreditiVersoControllantiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0045;0043;7;ImmobilizzazioniFinanziarieCreditiVersoControllantiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0046;0043;7;ImmobilizzazioniFinanziarieCreditiVersoControllantiTotaleCreditiVersoControllanti;Totale crediti verso controllanti;Totale crediti verso controllanti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0047;0034;6;;d) verso imprese sottoposte al controllo delle controllanti;d) verso imprese sottoposte al controllo delle controllanti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0048;0047;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0049;0047;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0050;0047;7;ImmobilizzazioniFinanziarieCreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti;Totale crediti verso imprese sottoposte al controllo delle controllanti;Totale crediti verso imprese sottoposte al controllo delle controllanti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0051;0034;6;;d-bis) verso altri;d-bis) verso altri;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0052;0051;7;ImmobilizzazioniFinanziarieCreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0053;0051;7;ImmobilizzazioniFinanziarieCreditiVersoAltriEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0054;0051;7;ImmobilizzazioniFinanziarieCreditiVersoAltriTotaleCreditiVersoAltri;Totale crediti immobilizzati verso altri;Totale crediti immobilizzati verso altri;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0055;0034;6;ImmobilizzazioniFinanziarieCreditiTotaleCrediti;Totale crediti;Totale crediti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0056;0026;5;ImmobilizzazioniFinanziarieAltriTitoli;3) altri titoli;3) altri titoli;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0057;0026;5;ImmobilizzazioniFinanziarieStrumentiFinanziariDerivatiAttivi;4) strumenti finanziari derivati attivi;4) strumenti finanziari derivati attivi;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0058;0026;5;TotaleImmobilizzazioniFinanziarie;Totale immobilizzazioni finanziarie;Totale immobilizzazioni finanziarie;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0059;0009;4;TotaleImmobilizzazioni;Totale immobilizzazioni (B);Totale immobilizzazioni (B);SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0060;0004;3;;C) Attivo circolante;C) Attivo circolante;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0061;0060;4;;I - Rimanenze;I - Rimanenze;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0062;0061;5;RimanenzeMateriePrimeSussidiarieConsumo;1) materie prime, sussidiarie e di consumo;1) materie prime, sussidiarie e di consumo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0063;0061;5;RimanenzeProdottiCorsoLavorazioneSemilavorati;2) prodotti in corso di lavorazione e semilavorati;2) prodotti in corso di lavorazione e semilavorati;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0064;0061;5;RimanenzeLavoriCorsoOrdinazione;3) lavori in corso su ordinazione;3) lavori in corso su ordinazione;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0065;0061;5;RimanenzeProdottiFinitiMerci;4) prodotti finiti e merci;4) prodotti finiti e merci;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0066;0061;5;RimanenzeAcconti;5) acconti;5) acconti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0067;0061;5;TotaleRimanenze;Totale rimanenze;Totale rimanenze;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0068;0060;4;ImmobilizzazioniMaterialiDestinateAllaVendita;Immobilizzazioni materiali destinate alla vendita;Immobilizzazioni materiali destinate alla vendita;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0069;0060;4;;II - Crediti;II - Crediti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0070;0069;5;;1) verso clienti;1) verso clienti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0071;0070;6;CreditiVersoClientiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0072;0070;6;CreditiVersoClientiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0073;0070;6;CreditiVersoClientiTotaleCreditiVersoClienti;Totale crediti verso clienti;Totale crediti verso clienti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0074;0069;5;;2) verso imprese controllate;2) verso imprese controllate;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0075;0074;6;CreditiVersoImpreseControllateEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0076;0074;6;CreditiVersoImpreseControllateEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0077;0074;6;CreditiVersoImpreseControllateTotaleCreditiVersoImpreseControllate;Totale crediti verso imprese controllate;Totale crediti verso imprese controllate;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0078;0069;5;;3) verso imprese collegate;3) verso imprese collegate;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0079;0078;6;CreditiVersoImpreseCollegateEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0080;0078;6;CreditiVersoImpreseCollegateEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0081;0078;6;CreditiVersoImpreseCollegateTotaleCreditiVersoImpreseCollegate;Totale crediti verso imprese collegate;Totale crediti verso imprese collegate;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0082;0069;5;;4) verso controllanti;4) verso controllanti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0083;0082;6;CreditiVersoControllantiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0084;0082;6;CreditiVersoControllantiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0085;0082;6;CreditiVersoControllantiTotaleCreditiVersoControllanti;Totale crediti verso controllanti;Totale crediti verso controllanti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0086;0069;5;;5) verso imprese sottoposte al controllo delle controllanti;5) verso imprese sottoposte al controllo delle controllanti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0087;0086;6;CreditiVersoImpreseSottoposteControlloControllantiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0088;0086;6;CreditiVersoImpreseSottoposteControlloControllantiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0089;0086;6;CreditiVersoImpreseSottoposteControlloControllantiTotaleCreditiVersoImpreseSottoposteControlloControllanti;Totale crediti verso imprese sottoposte al controllo delle controllanti;Totale crediti verso imprese sottoposte al controllo delle controllanti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0090;0069;5;;5-bis) crediti tributari;5-bis) crediti tributari;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0091;0090;6;CreditiCreditiTributariEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0092;0090;6;CreditiCreditiTributariEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0093;0090;6;CreditiCreditiTributariTotaleCreditiTributari;Totale crediti tributari;Totale crediti tributari;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0094;0069;5;CreditiImposteAnticipateTotaleImposteAnticipate;5-ter) imposte anticipate;5-ter) imposte anticipate;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0095;0069;5;;5-quater) verso altri;5-quater) verso altri;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0096;0095;6;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0097;0095;6;CreditiVersoAltriEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0098;0095;6;CreditiVersoAltriTotaleCreditiVersoAltri;Totale crediti verso altri;Totale crediti verso altri;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0099;0069;5;TotaleCrediti;Totale crediti;Totale crediti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0100;0060;4;;III - Attività finanziarie che non costituiscono immobilizzazioni;III - Attività finanziarie che non costituiscono immobilizzazioni;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0101;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseControllate;1) partecipazioni in imprese controllate;1) partecipazioni in imprese controllate;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0102;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseCollegate;2) partecipazioni in imprese collegate;2) partecipazioni in imprese collegate;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0103;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseControllanti;3) partecipazioni in imprese controllanti;3) partecipazioni in imprese controllanti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0104;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniPartecipazioniImpreseSottoposteControlloControllanti;3-bis) partecipazioni in imprese sottoposte al controllo delle controllanti;3-bis) partecipazioni in imprese sottoposte al controllo delle controllanti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0105;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniAltrePartecipazioni;4) altre partecipazioni;4) altre partecipazioni;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0106;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniStrumentiFinanziariDerivatiAttivi;5) strumenti finanziari derivati attivi;5) strumenti finanziari derivati attivi;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0107;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniAltriTitoli;6) altri titoli;6) altri titoli;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0108;0100;5;AttivitaFinanziarieNonCostituisconoImmobilizzazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria;attività finanziarie per la gestione accentrata della tesoreria;attività finanziarie per la gestione accentrata della tesoreria;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0109;0100;5;TotaleAttivitaFinanziarieNonCostituisconoImmobilizzazioni;Totale attività finanziarie che non costituiscono immobilizzazioni;Totale attività finanziarie che non costituiscono immobilizzazioni;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0110;0060;4;;IV - Disponibilità liquide;IV - Disponibilità liquide;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0111;0110;5;DisponibilitaLiquideDepositiBancariPostali;1) depositi bancari e postali;1) depositi bancari e postali;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0112;0110;5;DisponibilitaLiquideAssegni;2) assegni;2) assegni;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0113;0110;5;DisponibilitaLiquideDanaroValoriCassa;3) danaro e valori in cassa;3) danaro e valori in cassa;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0114;0110;5;TotaleDisponibilitaLiquide;Totale disponibilità liquide;Totale disponibilità liquide;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0115;0060;4;TotaleAttivoCircolante;Totale attivo circolante (C);Totale attivo circolante (C);SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0116;0004;3;AttivoRateiRisconti;D) Ratei e risconti;D) Ratei e risconti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0117;0004;3;TotaleAttivo;Totale attivo;Totale attivo;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0118;0003;2;;Passivo;Passivo;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0119;0118;3;;A) Patrimonio netto;A) Patrimonio netto;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0120;0119;4;PatrimonioNettoCapitale;I - Capitale;I - Capitale;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0121;0119;4;PatrimonioNettoRiservaSoprapprezzoAzioni;II - Riserva da soprapprezzo delle azioni;II - Riserva da soprapprezzo delle azioni;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0122;0119;4;PatrimonioNettoRiserveRivalutazione;III - Riserve di rivalutazione;III - Riserve di rivalutazione;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0123;0119;4;PatrimonioNettoRiservaLegale;IV - Riserva legale;IV - Riserva legale;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0124;0119;4;PatrimonioNettoRiserveStatutarie;V - Riserve statutarie;V - Riserve statutarie;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0125;0119;4;;VI - Altre riserve, distintamente indicate;VI - Altre riserve, distintamente indicate;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0126;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaStraordinaria;Riserva straordinaria;Riserva straordinaria;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0127;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaDerogheExArticolo2423CodiceCivile;Riserva da deroghe ex articolo 2423 codice civile;Riserva da deroghe ex articolo 2423 codice civile;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0128;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaAzioniQuoteSocietaControllante;Riserva azioni (quote) della società controllante;Riserva azioni (quote) della società controllante;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0129;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaRivalutazionePartecipazioni;Riserva da rivalutazione delle partecipazioni;Riserva da rivalutazione delle partecipazioni;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0130;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiContoAumentoCapitale;Versamenti in conto aumento di capitale;Versamenti in conto aumento di capitale;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0131;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiContoFuturoAumentoCapitale;Versamenti in conto futuro aumento di capitale;Versamenti in conto futuro aumento di capitale;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0132;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiContoCapitale;Versamenti in conto capitale;Versamenti in conto capitale;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0133;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateVersamentiCoperturaPerdite;Versamenti a copertura perdite;Versamenti a copertura perdite;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0134;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaRiduzioneCapitaleSociale;Riserva da riduzione capitale sociale;Riserva da riduzione capitale sociale;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0135;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaAvanzoFusione;Riserva avanzo di fusione;Riserva avanzo di fusione;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0136;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaUtiliCambiNonRealizzati;Riserva per utili su cambi non realizzati;Riserva per utili su cambi non realizzati;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0137;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateRiservaConguaglioUtiliCorso;Riserva da conguaglio utili in corso;Riserva da conguaglio utili in corso;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0138;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateVarieAltreRiserve;Totale, varie altre riserve;Totale, varie altre riserve;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0139;0125;5;PatrimonioNettoAltreRiserveDistintamenteIndicateTotaleAltreRiserve;Totale altre riserve;Totale altre riserve;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0140;0119;4;PatrimonioNettoRiservaOperazioniCoperturaFlussiFinanziariAttesi;VII - Riserva per operazioni di copertura dei flussi finanziari attesi;VII - Riserva per operazioni di copertura dei flussi finanziari attesi;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0141;0119;4;PatrimonioNettoUtiliPerditePortatiNuovo;VIII - Utili (perdite) portati a nuovo;VIII - Utili (perdite) portati a nuovo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0142;0119;4;PatrimonioNettoUtilePerditaEsercizio;IX - Utile (perdita) dell'esercizio;IX - Utile (perdita) dell'esercizio;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0143;0119;4;PatrimonioNettoPerditaRipianataEsercizio;Perdita ripianata nell'esercizio;Perdita ripianata nell'esercizio;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0144;0119;4;PatrimonioNettoRiservaNegativaAzioniPropriePortafoglio;X - Riserva negativa per azioni proprie in portafoglio;X - Riserva negativa per azioni proprie in portafoglio;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0145;0119;4;TotalePatrimonioNetto;Totale patrimonio netto;Totale patrimonio netto;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0146;0118;3;;B) Fondi per rischi e oneri;B) Fondi per rischi e oneri;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0147;0146;4;FondiRischiOneriTrattamentoQuiescenzaObblighiSimili;1) per trattamento di quiescenza e obblighi simili;1) per trattamento di quiescenza e obblighi simili;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0148;0146;4;FondiRischiOneriImposteAncheDifferite;2) per imposte, anche differite;2) per imposte, anche differite;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0149;0146;4;FondiRischiOneriStrumentiFinanziariDerivatiPassivi;3) strumenti finanziari derivati passivi;3) strumenti finanziari derivati passivi;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0150;0146;4;FondiRischiOneriAltri;4) altri;4) altri;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0151;0146;4;TotaleFondiRischiOneri;Totale fondi per rischi ed oneri;Totale fondi per rischi ed oneri;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0152;0118;3;TrattamentoFineRapportoLavoroSubordinato;C) Trattamento di fine rapporto di lavoro subordinato;C) Trattamento di fine rapporto di lavoro subordinato;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0153;0118;3;;D) Debiti;D) Debiti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0154;0153;4;;1) obbligazioni;1) obbligazioni;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0155;0154;5;DebitiObbligazioniEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0156;0154;5;DebitiObbligazioniEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0157;0154;5;DebitiObbligazioniTotaleObbligazioni;Totale obbligazioni;Totale obbligazioni;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0158;0153;4;;2) obbligazioni convertibili;2) obbligazioni convertibili;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0159;0158;5;DebitiObbligazioniConvertibiliEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0160;0158;5;DebitiObbligazioniConvertibiliEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0161;0158;5;DebitiObbligazioniConvertibiliTotaleObbligazioniConvertibili;Totale obbligazioni convertibili;Totale obbligazioni convertibili;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0162;0153;4;;3) debiti verso soci per finanziamenti;3) debiti verso soci per finanziamenti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0163;0162;5;DebitiDebitiVersoSociFinanziamentiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0164;0162;5;DebitiDebitiVersoSociFinanziamentiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0165;0162;5;DebitiDebitiVersoSociFinanziamentiTotaleDebitiVersoSociFinanziamenti;Totale debiti verso soci per finanziamenti;Totale debiti verso soci per finanziamenti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0166;0153;4;;4) debiti verso banche;4) debiti verso banche;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0167;0166;5;DebitiDebitiVersoBancheEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0168;0166;5;DebitiDebitiVersoBancheEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0169;0166;5;DebitiDebitiVersoBancheTotaleDebitiVersoBanche;Totale debiti verso banche;Totale debiti verso banche;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0170;0153;4;;5) debiti verso altri finanziatori;5) debiti verso altri finanziatori;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0171;0170;5;DebitiDebitiVersoAltriFinanziatoriEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0172;0170;5;DebitiDebitiVersoAltriFinanziatoriEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0173;0170;5;DebitiDebitiVersoAltriFinanziatoriTotaleDebitiVersoAltriFinanziatori;Totale debiti verso altri finanziatori;Totale debiti verso altri finanziatori;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0174;0153;4;;6) acconti;6) acconti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0175;0174;5;DebitiAccontiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0176;0174;5;DebitiAccontiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0177;0174;5;DebitiAccontiTotaleAcconti;Totale acconti;Totale acconti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0178;0153;4;;7) debiti verso fornitori;7) debiti verso fornitori;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0179;0178;5;DebitiDebitiVersoFornitoriEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0180;0178;5;DebitiDebitiVersoFornitoriEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0181;0178;5;DebitiDebitiVersoFornitoriTotaleDebitiVersoFornitori;Totale debiti verso fornitori;Totale debiti verso fornitori;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0182;0153;4;;8) debiti rappresentati da titoli di credito;8) debiti rappresentati da titoli di credito;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0183;0182;5;DebitiDebitiRappresentatiTitoliCreditoEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0184;0182;5;DebitiDebitiRappresentatiTitoliCreditoEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0185;0182;5;DebitiDebitiRappresentatiTitoliCreditoTotaleDebitiRappresentatiTitoliCredito;Totale debiti rappresentati da titoli di credito;Totale debiti rappresentati da titoli di credito;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0186;0153;4;;9) debiti verso imprese controllate;9) debiti verso imprese controllate;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0187;0186;5;DebitiDebitiVersoImpreseControllateEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0188;0186;5;DebitiDebitiVersoImpreseControllateEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0189;0186;5;DebitiDebitiVersoImpreseControllateTotaleDebitiVersoImpreseControllate;Totale debiti verso imprese controllate;Totale debiti verso imprese controllate;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0190;0153;4;;10) debiti verso imprese collegate;10) debiti verso imprese collegate;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0191;0190;5;DebitiDebitiVersoImpreseCollegateEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0192;0190;5;DebitiDebitiVersoImpreseCollegateEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0193;0190;5;DebitiDebitiVersoImpreseCollegateTotaleDebitiVersoImpreseCollegate;Totale debiti verso imprese collegate;Totale debiti verso imprese collegate;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0194;0153;4;;11) debiti verso controllanti;11) debiti verso controllanti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0195;0194;5;DebitiDebitiVersoControllantiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0196;0194;5;DebitiDebitiVersoControllantiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0197;0194;5;DebitiDebitiVersoControllantiTotaleDebitiVersoControllanti;Totale debiti verso controllanti;Totale debiti verso controllanti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0198;0153;4;;11-bis) debiti verso imprese sottoposte al controllo delle controllanti;11-bis) debiti verso imprese sottoposte al controllo delle controllanti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0199;0198;5;DebitiDebitiVersoImpreseSottoposteControlloControllantiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0200;0198;5;DebitiDebitiVersoImpreseSottoposteControlloControllantiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0201;0198;5;DebitiDebitiVersoImpreseSottoposteControlloControllantiTotaleDebitiVersoImpreseSottoposteControlloControllanti;Totale debiti verso imprese sottoposte al controllo delle controllanti;Totale debiti verso imprese sottoposte al controllo delle controllanti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0202;0153;4;;12) debiti tributari;12) debiti tributari;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0203;0202;5;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0204;0202;5;DebitiDebitiTributariEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0205;0202;5;DebitiDebitiTributariTotaleDebitiTributari;Totale debiti tributari;Totale debiti tributari;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0206;0153;4;;13) debiti verso istituti di previdenza e di sicurezza sociale;13) debiti verso istituti di previdenza e di sicurezza sociale;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0207;0206;5;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0208;0206;5;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0209;0206;5;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeTotaleDebitiVersoIstitutiPrevidenzaSicurezzaSociale;Totale debiti verso istituti di previdenza e di sicurezza sociale;Totale debiti verso istituti di previdenza e di sicurezza sociale;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0210;0153;4;;14) altri debiti;14) altri debiti;SP;I;;
+itcc-ci-2018-11-04;RENDBIL;2;0211;0210;5;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;esigibili entro l'esercizio successivo;esigibili entro l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0212;0210;5;DebitiAltriDebitiEsigibiliOltreEsercizioSuccessivo;esigibili oltre l'esercizio successivo;esigibili oltre l'esercizio successivo;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0213;0210;5;DebitiAltriDebitiTotaleAltriDebiti;Totale altri debiti;Totale altri debiti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0214;0153;4;TotaleDebiti;Totale debiti;Totale debiti;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;2;0215;0118;3;PassivoRateiRisconti;E) Ratei e risconti;E) Ratei e risconti;SP;I;X;
+itcc-ci-2018-11-04;RENDBIL;2;0216;0118;3;TotalePassivo;Totale passivo;Totale passivo;SP;I;;X
+itcc-ci-2018-11-04;RENDBIL;3;0001;;1;;Tassonomia bilancio esercizio;Tassonomia bilancio esercizio;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0002;;1;;Rendiconto finanziario in forma diretta;Rendiconto finanziario in forma diretta;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0003;;1;;Rendiconto finanziario, metodo diretto;Rendiconto finanziario, metodo diretto;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0004;0003;2;;A) Flussi finanziari derivanti dall'atività operativa (metodo diretto);A) Flussi finanziari derivanti dall'atività operativa (metodo diretto);RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0005;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoIncassiClienti;Incassi da clienti;Incassi da clienti;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0006;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoAltriIncassi;Altri incassi;Altri incassi;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0007;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoPagamentiFornitoriAcquisti;(Pagamenti a fornitori per acquisti);(Pagamenti a fornitori per acquisti);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0008;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoPagamentiFornitoriServizi;(Pagamenti a fornitori per servizi);(Pagamenti a fornitori per servizi);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0009;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoPagamentiPersonale;(Pagamenti al personale);(Pagamenti al personale);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0010;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoAltriPagamenti;(Altri pagamenti);(Altri pagamenti);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0011;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoImpostePagateReddito;(Imposte pagate sul reddito);(Imposte pagate sul reddito);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0012;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoInteressiIncassatipagati;Interessi incassati/(pagati);Interessi incassati/(pagati);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0013;0004;3;FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoDividendiIncassati;Dividendi incassati;Dividendi incassati;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0014;0004;3;FlussoFinanziarioAttivitaOperativa;Flusso finanziario dell'attività operativa (A);Flusso finanziario dell'attività operativa (A);RFD;D;;X
+itcc-ci-2018-11-04;RENDBIL;3;0015;0003;2;;B) Flussi finanziari derivanti dall'attività d'investimento;B) Flussi finanziari derivanti dall'attività d'investimento;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0016;0015;3;;Immobilizzazioni materiali;Immobilizzazioni materiali;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0017;0016;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniMaterialiInvestimenti;(Investimenti);(Investimenti);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0018;0016;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniMaterialiDisinvestimenti;Disinvestimenti;Disinvestimenti;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0019;0015;3;;Immobilizzazioni immateriali;Immobilizzazioni immateriali;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0020;0019;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniImmaterialiInvestimenti;(Investimenti);(Investimenti);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0021;0019;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniImmaterialiDisinvestimenti;Disinvestimenti;Disinvestimenti;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0022;0015;3;;Immobilizzazioni finanziarie;Immobilizzazioni finanziarie;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0023;0022;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniFinanziarieInvestimenti;(Investimenti);(Investimenti);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0024;0022;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniFinanziarieDisinvestimenti;Disinvestimenti;Disinvestimenti;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0025;0015;3;;Attività finanziarie non immobilizzate;Attività finanziarie non immobilizzate;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0026;0025;4;FlussiFinanziariDerivantiAttivitaInvestimentoAttivitaFinanziarieNonImmobilizzateInvestimenti;(Investimenti);(Investimenti);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0027;0025;4;FlussiFinanziariDerivantiAttivitaInvestimentoAttivitaFinanziarieNonImmobilizzateDisinvestimenti;Disinvestimenti;Disinvestimenti;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0028;0015;3;AcquisizioneRamiAziendaNettoDisponibilitaLiquide;(Acquisizione di rami d'azienda al netto delle disponibilità liquide);(Acquisizione di rami d'azienda al netto delle disponibilità liquide);RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0029;0015;3;CessioneRamiAziendaNettoDisponibilitaLiquide;Cessione di rami d'azienda al netto delle disponibilità liquide;Cessione di rami d'azienda al netto delle disponibilità liquide;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0030;0015;3;FlussoFinanziarioAttivitaInvestimento;Flusso finanziario dell'attività di investimento (B);Flusso finanziario dell'attività di investimento (B);RFD;D;;X
+itcc-ci-2018-11-04;RENDBIL;3;0031;0003;2;;C) Flussi finanziari derivanti dall'attività di finanziamento;C) Flussi finanziari derivanti dall'attività di finanziamento;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0032;0031;3;;Mezzi di terzi;Mezzi di terzi;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0033;0032;4;IncrementoDecrementoDebitiBreveVersoBanche;Incremento/(Decremento) debiti a breve verso banche;Incremento/(Decremento) debiti a breve verso banche;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0034;0032;4;AccensioneFinanziamenti;Accensione finanziamenti;Accensione finanziamenti;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0035;0032;4;RimborsoFinanziamenti;(Rimborso finanziamenti);(Rimborso finanziamenti);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0036;0031;3;;Mezzi propri;Mezzi propri;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0037;0036;4;AumentoCapitalePagamento;Aumento di capitale a pagamento;Aumento di capitale a pagamento;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0038;0036;4;RimborsoCapitale;(Rimborso di capitale);(Rimborso di capitale);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0039;0036;4;CessioneAcquistoAzioniProprie;Cessione/(Acquisto) di azioni proprie;Cessione/(Acquisto) di azioni proprie;RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0040;0036;4;DividendiAccontiDividendiPagati;(Dividendi e acconti su dividendi pagati);(Dividendi e acconti su dividendi pagati);RFD;D;X;
+itcc-ci-2018-11-04;RENDBIL;3;0041;0031;3;FlussoFinanziarioAttivitaFinanziamento;Flusso finanziario dell'attività di finanziamento (C);Flusso finanziario dell'attività di finanziamento (C);RFD;D;;X
+itcc-ci-2018-11-04;RENDBIL;3;0042;0003;2;IncrementoDecrementoDisponibilitaLiquide;Incremento (decremento) delle disponibilità liquide (A ± B ± C);Incremento (decremento) delle disponibilità liquide (A ± B ± C);RFD;I;;X
+itcc-ci-2018-11-04;RENDBIL;3;0043;0003;2;EffettoCambiDisponibilitaLiquide;Effetto cambi sulle disponibilità liquide;Effetto cambi sulle disponibilità liquide;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0044;0003;2;;Disponibilità liquide a inizio esercizio;Disponibilità liquide a inizio esercizio;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0045;0044;3;DisponibilitaLiquideInizioEsercizioDepositiBancariPostali;Depositi bancari e postali;Depositi bancari e postali;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0046;0044;3;DisponibilitaLiquideInizioEsercizioAssegni;Assegni;Assegni;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0047;0044;3;DisponibilitaLiquideInizioEsercizioDanaroValoriCassa;Danaro e valori in cassa;Danaro e valori in cassa;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0048;0044;3;DisponibilitaLiquideInizioEsercizioTotaleDisponibilitaLiquideInizioEsercizio;Totale disponibilità liquide a inizio esercizio;Totale disponibilità liquide a inizio esercizio;RFD;I;;X
+itcc-ci-2018-11-04;RENDBIL;3;0049;0044;3;DisponibilitaLiquideInizioEsercizioNonLiberamenteUtilizzabili;Di cui non liberamente utilizzabili;Di cui non liberamente utilizzabili;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0050;0003;2;;Disponibilità liquide a fine esercizio;Disponibilità liquide a fine esercizio;RFD;D;;
+itcc-ci-2018-11-04;RENDBIL;3;0051;0050;3;DisponibilitaLiquideDepositiBancariPostali;1) depositi bancari e postali;1) depositi bancari e postali;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0052;0050;3;DisponibilitaLiquideAssegni;2) assegni;2) assegni;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0053;0050;3;DisponibilitaLiquideDanaroValoriCassa;3) danaro e valori in cassa;3) danaro e valori in cassa;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;3;0054;0050;3;TotaleDisponibilitaLiquide;Totale disponibilità liquide;Totale disponibilità liquide;RFD;I;;X
+itcc-ci-2018-11-04;RENDBIL;3;0055;0050;3;DisponibilitaLiquideFineEsercizioNonLiberamenteUtilizzabili;Di cui non liberamente utilizzabili;Di cui non liberamente utilizzabili;RFD;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0001;;1;;Tassonomia bilancio esercizio;Tassonomia bilancio esercizio;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0002;;1;;Rendiconto finanziario in forma indiretta;Rendiconto finanziario in forma indiretta;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0003;;1;;Rendiconto finanziario, metodo indiretto;Rendiconto finanziario, metodo indiretto;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0004;0003;2;;A) Flussi finanziari derivanti dall'attività operativa (metodo indiretto);A) Flussi finanziari derivanti dall'attività operativa (metodo indiretto);RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0005;0004;3;UtilePerditaEsercizio;21) Utile (perdita) dell'esercizio;21) Utile (perdita) dell'esercizio;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0006;0004;3;ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate;Totale delle imposte sul reddito dell'esercizio, correnti, differite e anticipate;Totale delle imposte sul reddito dell'esercizio, correnti, differite e anticipate;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0007;0004;3;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoInteressiPassiviattivi;Interessi passivi/(attivi);Interessi passivi/(attivi);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0008;0004;3;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoDividendi;(Dividendi);(Dividendi);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0009;0004;3;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoPlusvalenzeminusvalenzeDerivantiCessioneAttivita;(Plusvalenze)/Minusvalenze derivanti dalla cessione di attività;(Plusvalenze)/Minusvalenze derivanti dalla cessione di attività;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0010;0004;3;UtilePerditaEsercizioPrimaImposteRedditoInteressiDividendiPlusminusvalenzeCessione;1) Utile (perdita) dell'esercizio prima d'imposte sul reddito, interessi, dividendi e plus/minusvalenze da cessione;1) Utile (perdita) dell'esercizio prima d'imposte sul reddito, interessi, dividendi e plus/minusvalenze da cessione;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0011;0004;3;;Rettifiche per elementi non monetari che non hanno avuto contropartita nel capitale circolante netto;Rettifiche per elementi non monetari che non hanno avuto contropartita nel capitale circolante netto;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0012;0011;4;RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoAccantonamentiFondi;Accantonamenti ai fondi;Accantonamenti ai fondi;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0013;0011;4;RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoAmmortamentiImmobilizzazioni;Ammortamenti delle immobilizzazioni;Ammortamenti delle immobilizzazioni;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0014;0011;4;RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoSvalutazioniPerditeDurevoliValore;Svalutazioni per perdite durevoli di valore;Svalutazioni per perdite durevoli di valore;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0015;0011;4;RettificheValoreAttivitaPassivitaFinanziarieStrumentiFinanziariDerivatiNonComportanoMovimentazioneMonetarie;Rettifiche di valore di attività e passività finanziarie di strumenti finanziari derivati che non comportano movimentazione monetarie;Rettifiche di valore di attività e passività finanziarie di strumenti finanziari derivati che non comportano movimentazione monetarie;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0016;0011;4;RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoAltreRettificheAumentoinDiminuzioneElementiNonMonetari;Altre rettifiche in aumento/(in diminuzione) per elementi non monetari;Altre rettifiche in aumento/(in diminuzione) per elementi non monetari;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0017;0011;4;TotaleRettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNetto;Totale rettifiche per elementi non monetari che non hanno avuto contropartita nel capitale circolante netto;Totale rettifiche per elementi non monetari che non hanno avuto contropartita nel capitale circolante netto;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0018;0004;3;FlussoFinanziarioPrimaVariazioniCapitaleCircolanteNetto;2) Flusso finanziario prima delle variazioni del capitale circolante netto;2) Flusso finanziario prima delle variazioni del capitale circolante netto;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0019;0004;3;;Variazioni del capitale circolante netto;Variazioni del capitale circolante netto;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0020;0019;4;VariazioniCapitaleCircolanteNettoDecrementoincrementoRimanenze;Decremento/(Incremento) delle rimanenze;Decremento/(Incremento) delle rimanenze;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0021;0019;4;VariazioniCapitaleCircolanteNettoDecrementoincrementoCreditiVersoClienti;Decremento/(Incremento) dei crediti verso clienti;Decremento/(Incremento) dei crediti verso clienti;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0022;0019;4;VariazioniCapitaleCircolanteNettoIncrementodecrementoDebitiVersoFornitori;Incremento/(Decremento) dei debiti verso fornitori;Incremento/(Decremento) dei debiti verso fornitori;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0023;0019;4;VariazioniCapitaleCircolanteNettoDecrementoincrementoRateiRiscontiAttivi;Decremento/(Incremento) dei ratei e risconti attivi;Decremento/(Incremento) dei ratei e risconti attivi;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0024;0019;4;VariazioniCapitaleCircolanteNettoIncrementodecrementoRateiRiscontiPassivi;Incremento/(Decremento) dei ratei e risconti passivi;Incremento/(Decremento) dei ratei e risconti passivi;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0025;0019;4;VariazioniCapitaleCircolanteNettoAltriDecrementialtriIncrementiCapitaleCircolanteNetto;Altri decrementi/(Altri Incrementi) del capitale circolante netto;Altri decrementi/(Altri Incrementi) del capitale circolante netto;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0026;0019;4;TotaleVariazioniCapitaleCircolanteNetto;Totale variazioni del capitale circolante netto;Totale variazioni del capitale circolante netto;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0027;0004;3;FlussoFinanziarioDopoVariazioniCapitaleCircolanteNetto;3) Flusso finanziario dopo le variazioni del capitale circolante netto;3) Flusso finanziario dopo le variazioni del capitale circolante netto;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0028;0004;3;;Altre rettifiche;Altre rettifiche;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0029;0028;4;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheInteressiIncassatipagati;Interessi incassati/(pagati);Interessi incassati/(pagati);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0030;0028;4;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheImposteRedditoPagate;(Imposte sul reddito pagate);(Imposte sul reddito pagate);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0031;0028;4;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheDividendiIncassati;Dividendi incassati;Dividendi incassati;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0032;0028;4;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheUtilizzoFondi;(Utilizzo dei fondi);(Utilizzo dei fondi);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0033;0028;4;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheAltriIncassipagamenti;Altri incassi/(pagamenti);Altri incassi/(pagamenti);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0034;0028;4;FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheTotaleAltreRettifiche;Totale altre rettifiche;Totale altre rettifiche;RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0035;0004;3;FlussoFinanziarioAttivitaOperativa;Flusso finanziario dell'attività operativa (A);Flusso finanziario dell'attività operativa (A);RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0036;0003;2;;B) Flussi finanziari derivanti dall'attività d'investimento;B) Flussi finanziari derivanti dall'attività d'investimento;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0037;0036;3;;Immobilizzazioni materiali;Immobilizzazioni materiali;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0038;0037;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniMaterialiInvestimenti;(Investimenti);(Investimenti);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0039;0037;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniMaterialiDisinvestimenti;Disinvestimenti;Disinvestimenti;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0040;0036;3;;Immobilizzazioni immateriali;Immobilizzazioni immateriali;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0041;0040;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniImmaterialiInvestimenti;(Investimenti);(Investimenti);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0042;0040;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniImmaterialiDisinvestimenti;Disinvestimenti;Disinvestimenti;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0043;0036;3;;Immobilizzazioni finanziarie;Immobilizzazioni finanziarie;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0044;0043;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniFinanziarieInvestimenti;(Investimenti);(Investimenti);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0045;0043;4;FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniFinanziarieDisinvestimenti;Disinvestimenti;Disinvestimenti;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0046;0036;3;;Attività finanziarie non immobilizzate;Attività finanziarie non immobilizzate;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0047;0046;4;FlussiFinanziariDerivantiAttivitaInvestimentoAttivitaFinanziarieNonImmobilizzateInvestimenti;(Investimenti);(Investimenti);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0048;0046;4;FlussiFinanziariDerivantiAttivitaInvestimentoAttivitaFinanziarieNonImmobilizzateDisinvestimenti;Disinvestimenti;Disinvestimenti;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0049;0036;3;AcquisizioneRamiAziendaNettoDisponibilitaLiquide;(Acquisizione di rami d'azienda al netto delle disponibilità liquide);(Acquisizione di rami d'azienda al netto delle disponibilità liquide);RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0050;0036;3;CessioneRamiAziendaNettoDisponibilitaLiquide;Cessione di rami d'azienda al netto delle disponibilità liquide;Cessione di rami d'azienda al netto delle disponibilità liquide;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0051;0036;3;FlussoFinanziarioAttivitaInvestimento;Flusso finanziario dell'attività di investimento (B);Flusso finanziario dell'attività di investimento (B);RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0052;0003;2;;C) Flussi finanziari derivanti dall'attività di finanziamento;C) Flussi finanziari derivanti dall'attività di finanziamento;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0053;0052;3;;Mezzi di terzi;Mezzi di terzi;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0054;0053;4;IncrementoDecrementoDebitiBreveVersoBanche;Incremento/(Decremento) debiti a breve verso banche;Incremento/(Decremento) debiti a breve verso banche;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0055;0053;4;AccensioneFinanziamenti;Accensione finanziamenti;Accensione finanziamenti;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0056;0053;4;RimborsoFinanziamenti;(Rimborso finanziamenti);(Rimborso finanziamenti);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0057;0052;3;;Mezzi propri;Mezzi propri;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0058;0057;4;AumentoCapitalePagamento;Aumento di capitale a pagamento;Aumento di capitale a pagamento;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0059;0057;4;RimborsoCapitale;(Rimborso di capitale);(Rimborso di capitale);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0060;0057;4;CessioneAcquistoAzioniProprie;Cessione/(Acquisto) di azioni proprie;Cessione/(Acquisto) di azioni proprie;RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0061;0057;4;DividendiAccontiDividendiPagati;(Dividendi e acconti su dividendi pagati);(Dividendi e acconti su dividendi pagati);RFI;D;X;
+itcc-ci-2018-11-04;RENDBIL;4;0062;0052;3;FlussoFinanziarioAttivitaFinanziamento;Flusso finanziario dell'attività di finanziamento (C);Flusso finanziario dell'attività di finanziamento (C);RFI;D;;X
+itcc-ci-2018-11-04;RENDBIL;4;0063;0003;2;IncrementoDecrementoDisponibilitaLiquide;Incremento (decremento) delle disponibilità liquide (A ± B ± C);Incremento (decremento) delle disponibilità liquide (A ± B ± C);RFI;I;;X
+itcc-ci-2018-11-04;RENDBIL;4;0064;0003;2;EffettoCambiDisponibilitaLiquide;Effetto cambi sulle disponibilità liquide;Effetto cambi sulle disponibilità liquide;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0065;0003;2;;Disponibilità liquide a inizio esercizio;Disponibilità liquide a inizio esercizio;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0066;0065;3;DisponibilitaLiquideInizioEsercizioDepositiBancariPostali;Depositi bancari e postali;Depositi bancari e postali;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0067;0065;3;DisponibilitaLiquideInizioEsercizioAssegni;Assegni;Assegni;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0068;0065;3;DisponibilitaLiquideInizioEsercizioDanaroValoriCassa;Danaro e valori in cassa;Danaro e valori in cassa;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0069;0065;3;DisponibilitaLiquideInizioEsercizioTotaleDisponibilitaLiquideInizioEsercizio;Totale disponibilità liquide a inizio esercizio;Totale disponibilità liquide a inizio esercizio;RFI;I;;X
+itcc-ci-2018-11-04;RENDBIL;4;0070;0065;3;DisponibilitaLiquideInizioEsercizioNonLiberamenteUtilizzabili;Di cui non liberamente utilizzabili;Di cui non liberamente utilizzabili;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0071;0003;2;;Disponibilità liquide a fine esercizio;Disponibilità liquide a fine esercizio;RFI;D;;
+itcc-ci-2018-11-04;RENDBIL;4;0072;0071;3;DisponibilitaLiquideDepositiBancariPostali;1) depositi bancari e postali;1) depositi bancari e postali;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0073;0071;3;DisponibilitaLiquideAssegni;2) assegni;2) assegni;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0074;0071;3;DisponibilitaLiquideDanaroValoriCassa;3) danaro e valori in cassa;3) danaro e valori in cassa;RFI;I;X;
+itcc-ci-2018-11-04;RENDBIL;4;0075;0071;3;TotaleDisponibilitaLiquide;Totale disponibilità liquide;Totale disponibilità liquide;RFI;I;;X
+itcc-ci-2018-11-04;RENDBIL;4;0076;0071;3;DisponibilitaLiquideFineEsercizioNonLiberamenteUtilizzabili;Di cui non liberamente utilizzabili;Di cui non liberamente utilizzabili;RFI;I;X;

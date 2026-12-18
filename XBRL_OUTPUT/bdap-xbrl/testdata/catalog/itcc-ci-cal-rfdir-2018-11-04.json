@@ -1,0 +1,56 @@
+[
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoIncassiClienti",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoAltriIncassi",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoPagamentiFornitoriAcquisti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoPagamentiFornitoriServizi",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoPagamentiPersonale",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoAltriPagamenti",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoImpostePagateReddito",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoInteressiIncassatipagati",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAtivitaOperativaMetodoDirettoDividendiIncassati",
+  "weight": "1",
+  "order": "9.0"
+ }
+]

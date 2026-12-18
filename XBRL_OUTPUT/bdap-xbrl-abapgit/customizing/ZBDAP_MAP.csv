@@ -1,0 +1,269 @@
+MAP_ID;BUKRS;RACCT_FROM;RACCT_TO;HC21_NODE;XBRL_VOCE;XBRL_CONCEPT;SIGN_RULE;PERIOD_TYPE;PRIORITY;VALID_FROM;VALID_TO;EXCEPTION_FLAG;EXCEPTION_NOTE
+00000001;LAIM;P120000850;;BI-3;BI-3;ImmobilizzazioniImmaterialiDirittiBrevettoIndustrialeDirittiUtilizzazioneOpereIngegno;KEEP;I;10;20000101;99991231;;
+00000002;LAIM;P220004400;;BI-3;BI-3;ImmobilizzazioniImmaterialiDirittiBrevettoIndustrialeDirittiUtilizzazioneOpereIngegno;KEEP;I;10;20000101;99991231;;
+00000003;LAIM;P120001500;;BI-7;BI-7;ImmobilizzazioniImmaterialiAltre;KEEP;I;10;20000101;99991231;;
+00000004;LAIM;P220004700;;BI-7;BI-7;ImmobilizzazioniImmaterialiAltre;KEEP;I;10;20000101;99991231;;
+00000005;LAIM;P120002600;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000006;LAIM;P120002700;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000007;LAIM;P120002800;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000008;LAIM;P120002900;;BII-3;BII-3;ImmobilizzazioniMaterialiImpiantiMacchinario;KEEP;I;1;20000101;99991231;X;Riclassifica BII impianti
+00000009;LAIM;P120003000;;BII-3;BII-3;ImmobilizzazioniMaterialiImpiantiMacchinario;KEEP;I;1;20000101;99991231;X;Riclassifica BII impianti
+00000010;LAIM;P120003100;;BII-3;BII-3;ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali;KEEP;I;1;20000101;99991231;X;Riclassifica BII attrezzature
+00000011;LAIM;P120003200;;BII-3;BII-3;ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali;KEEP;I;1;20000101;99991231;X;Riclassifica BII attrezzature
+00000012;LAIM;P120003300;;BII-3;BII-3;ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali;KEEP;I;1;20000101;99991231;X;Riclassifica BII attrezzature
+00000013;LAIM;P120003400;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000014;LAIM;P120003500;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000015;LAIM;P120003600;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000016;LAIM;P120003700;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000017;LAIM;P120003800;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000018;LAIM;P120003810;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000019;LAIM;P120003900;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000020;LAIM;P220000600;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000021;LAIM;P220000700;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000022;LAIM;P220000800;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000023;LAIM;P220000810;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000024;LAIM;P220000900;;BII-3;BII-3;ImmobilizzazioniMaterialiImpiantiMacchinario;KEEP;I;1;20000101;99991231;X;Riclassifica BII impianti
+00000025;LAIM;P220001000;;BII-3;BII-3;ImmobilizzazioniMaterialiImpiantiMacchinario;KEEP;I;1;20000101;99991231;X;Riclassifica BII impianti
+00000026;LAIM;P220001100;;BII-3;BII-3;ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali;KEEP;I;1;20000101;99991231;X;Riclassifica BII attrezzature
+00000027;LAIM;P220001200;;BII-3;BII-3;ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali;KEEP;I;1;20000101;99991231;X;Riclassifica BII attrezzature
+00000028;LAIM;P220001300;;BII-3;BII-3;ImmobilizzazioniMaterialiAttrezzatureIndustrialiCommerciali;KEEP;I;1;20000101;99991231;X;Riclassifica BII attrezzature
+00000029;LAIM;P220001400;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000030;LAIM;P220001500;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000031;LAIM;P220001600;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000032;LAIM;P220001700;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000033;LAIM;P220001800;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000034;LAIM;P220001900;;BII-3;BII-3;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000035;LAIM;P120002200;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000036;LAIM;P120002500;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000037;LAIM;P120004100;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000038;LAIM;P120006700;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000039;LAIM;P120007000;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000040;LAIM;P220000200;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000041;LAIM;P220000500;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000042;LAIM;P220002100;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000043;LAIM;P220004200;;BII-4;BII-4;ImmobilizzazioniMaterialiAltriBeni;KEEP;I;1;20000101;99991231;X;Riclassifica BII altri beni
+00000044;LAIM;P120013100;;BIII-1DBIS;BIII-1DBIS;ImmobilizzazioniFinanziariePartecipazioniAltreImprese;KEEP;I;10;20000101;99991231;;
+00000045;LAIM;P130000000;;CI-1;CI-1;RimanenzeMateriePrimeSussidiarieConsumo;KEEP;I;10;20000101;99991231;;
+00000046;LAIM;P130000100;;CI-2;CI-2;RimanenzeProdottiCorsoLavorazioneSemilavorati;KEEP;I;10;20000101;99991231;;
+00000047;LAIM;P130000200;;CI-3;CI-3;RimanenzeLavoriCorsoOrdinazione;KEEP;I;10;20000101;99991231;;
+00000048;LAIM;P130000300;;CI-4;CI-4;RimanenzeProdottiFinitiMerci;KEEP;I;10;20000101;99991231;;
+00000049;LAIM;P130009700;;CII-1;CII-1;CreditiVersoClientiEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000050;LAIM;P130060900;;CII-1;CII-1;CreditiVersoClientiEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000051;LAIM;P130060950;;CII-1;CII-1;CreditiVersoClientiEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000052;LAIM;P220004800;;CII-1;CII-1;CreditiVersoClientiEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000053;LAIM;P130007100;;CII-5BIS;CII-5BIS;CreditiCreditiTributariEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000054;LAIM;P130022300;;CII-5QUAT;CII-5QUAT;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000055;LAIM;P130017600;;CII-6;CII-6;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000056;LAIM;P130019105;;CII-6;CII-6;CreditiVersoControllantiEsigibiliEntroEsercizioSuccessivo;KEEP;I;1;20000101;99991231;X;Crediti verso Provincia/controllante
+00000057;LAIM;P130019800;;CII-6;CII-6;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000058;LAIM;P130020900;;CII-6;CII-6;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000059;LAIM;P130060000;;CII-7;CII-7;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000060;LAIM;P130060210;;CII-7;CII-7;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000061;LAIM;P130060299;;CII-7;CII-7;CreditiVersoAltriEsigibiliEntroEsercizioSuccessivo;KEEP;I;10;20000101;99991231;;
+00000062;LAIM;P130061300;;CIV-1;CIV-1;DisponibilitaLiquideDepositiBancariPostali;KEEP;I;10;20000101;99991231;;
+00000063;LAIM;P130061700;;CIV-1;CIV-1;DisponibilitaLiquideDepositiBancariPostali;KEEP;I;10;20000101;99991231;;
+00000064;LAIM;P130062000;;CIV-3;CIV-3;DisponibilitaLiquideDepositiBancariPostali;KEEP;I;1;20000101;99991231;X;Denaro in cassa esposto nei depositi
+00000065;LAIM;P130062010;;CIV-3;CIV-3;DisponibilitaLiquideDanaroValoriCassa;KEEP;I;1;20000101;99991231;X;Marche da bollo
+00000066;LAIM;P140000100;;AA-D;AA-D;AttivoRateiRisconti;KEEP;I;10;20000101;99991231;;
+00000067;LAIM;P210000100;;A-I;A-I;PatrimonioNettoCapitale;NEGATE;I;10;20000101;99991231;;
+00000068;LAIM;P210002000;;A-VII;A-VII;PatrimonioNettoUtiliPerditePortatiNuovo;NEGATE;I;10;20000101;99991231;;
+00000069;LAIM;P210001600;;A-IX;A-IX;PatrimonioNettoUtilePerditaEsercizio;NEGATE;I;10;20000101;99991231;;
+00000070;LAIM;P220000000;;B-1;B-1;FondiRischiOneriTrattamentoQuiescenzaObblighiSimili;NEGATE;I;10;20000101;99991231;;
+00000071;LAIM;P230000000;;PP-C;PP-C;TrattamentoFineRapportoLavoroSubordinato;NEGATE;I;10;20000101;99991231;;
+00000072;LAIM;P240058000;;D-6;D-6;DebitiAccontiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000073;LAIM;P240021700;;D-7;D-7;DebitiDebitiVersoFornitoriEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000074;LAIM;P240067000;;D-7;D-7;DebitiDebitiVersoFornitoriEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000075;LAIM;P240067010;;D-7;D-7;DebitiDebitiVersoFornitoriEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000076;LAIM;P240023000;;D-12;D-12;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000077;LAIM;P240023800;;D-12;D-12;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000078;LAIM;P240058100;;D-12;D-12;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000079;LAIM;P240059000;;D-12;D-12;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000080;LAIM;P240060300;;D-12;D-12;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000081;LAIM;P240060400;;D-12;D-12;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000082;LAIM;P240060900;;D-12;D-12;DebitiDebitiTributariEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000083;LAIM;P240061000;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000084;LAIM;P240061010;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000085;LAIM;P240061020;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000086;LAIM;P240061030;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000087;LAIM;P240061040;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000088;LAIM;P240061050;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000089;LAIM;P240061060;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000090;LAIM;P240061100;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000091;LAIM;P240061300;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000092;LAIM;P240061310;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000093;LAIM;P240061330;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000094;LAIM;P240061340;;D-13;D-13;DebitiDebitiVersoIstitutiPrevidenzaSicurezzaSocialeEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000095;LAIM;P240061900;;D-14C;D-14C;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000096;LAIM;P240062300;;D-14C;D-14C;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000097;LAIM;P240063400;;D-14C;D-14C;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000098;LAIM;P240064900;;D-14D;D-14D;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000099;LAIM;P240066400;;D-14D;D-14D;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000100;LAIM;P240066900;;D-14D;D-14D;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000101;LAIM;P240066950;;D-14D;D-14D;DebitiAltriDebitiEsigibiliEntroEsercizioSuccessivo;NEGATE;I;10;20000101;99991231;;
+00000102;LAIM;P250000200;;E-1;E-1;PassivoRateiRisconti;NEGATE;I;10;20000101;99991231;;
+00000103;LAIM;P250000400;;E-2;E-2;PassivoRateiRisconti;NEGATE;I;10;20000101;99991231;;
+00000104;LAIM;P250000500;;E-2;E-2;PassivoRateiRisconti;NEGATE;I;10;20000101;99991231;;
+00000105;LAIM;P250002000;;E-3;E-3;PassivoRateiRisconti;NEGATE;I;10;20000101;99991231;;
+00000106;LAIM;P250002010;;E-3;E-3;PassivoRateiRisconti;NEGATE;I;10;20000101;99991231;;
+00000107;LAIM;P250002040;;E-3;E-3;PassivoRateiRisconti;NEGATE;I;10;20000101;99991231;;
+00000108;LAIM;P250004900;;E-3;E-3;PassivoRateiRisconti;NEGATE;I;10;20000101;99991231;;
+00000109;LAIM;E120000000;;A-1A;A-1A;ValoreProduzioneRicaviVenditePrestazioni;NEGATE;D;10;20000101;99991231;;
+00000110;LAIM;E120001200;;A-1B;A-1B;ValoreProduzioneRicaviVenditePrestazioni;NEGATE;D;10;20000101;99991231;;
+00000111;LAIM;E120003100;;A-1B;A-1B;ValoreProduzioneRicaviVenditePrestazioni;NEGATE;D;10;20000101;99991231;;
+00000112;LAIM;E120004000;;A-1B;A-1B;ValoreProduzioneRicaviVenditePrestazioni;NEGATE;D;10;20000101;99991231;;
+00000113;LAIM;E120004500;;A-1D;A-1D;ValoreProduzioneRicaviVenditePrestazioni;NEGATE;D;10;20000101;99991231;;
+00000114;LAIM;E160000000;;A-3;A-3;ValoreProduzioneVariazioniLavoriCorsoOrdinazione;NEGATE;D;10;20000101;99991231;;
+00000115;LAIM;E110010700;;A-5A;A-5A;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000116;LAIM;E130000000;;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;10;20000101;99991231;;
+00000117;LAIM;E130001510;;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;10;20000101;99991231;;
+00000118;LAIM;E130002200;;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;10;20000101;99991231;;
+00000119;LAIM;E130003400;;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;10;20000101;99991231;;
+00000120;LAIM;E130005070;;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;10;20000101;99991231;;
+00000121;LAIM;E130006600;;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;10;20000101;99991231;;
+00000122;LAIM;E130015700;;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;10;20000101;99991231;;
+00000123;LAIM;E140002300;;A-5C;A-5C;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000124;LAIM;E140002700;;A-5C;A-5C;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000125;LAIM;E140002720;;A-5C;A-5C;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000126;LAIM;E520017300;;A-5D;A-5D;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000127;LAIM;E520017400;;A-5D;A-5D;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000128;LAIM;E520018100;;A-5D;A-5D;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000129;LAIM;E520018300;;A-5D;A-5D;ValoreProduzioneAltriRicaviProventiAltri;NEGATE;D;10;20000101;99991231;;
+00000130;LAIM;E210000000;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000131;LAIM;E210000100;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000132;LAIM;E210000200;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000133;LAIM;E210000300;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000134;LAIM;E210000500;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000135;LAIM;E210000800;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000136;LAIM;E210001000;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000137;LAIM;E210001500;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000138;LAIM;E210001600;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000139;LAIM;E210001610;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000140;LAIM;E210001620;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000141;LAIM;E210001640;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000142;LAIM;E210001800;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000143;LAIM;E210002600;;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000144;LAIM;E210003200;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000145;LAIM;E210003300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000146;LAIM;E210003400;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000147;LAIM;E210003500;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000148;LAIM;E210003600;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000149;LAIM;E210003800;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000150;LAIM;E210004015;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000151;LAIM;E210004300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000152;LAIM;E210004400;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000153;LAIM;E210004500;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000154;LAIM;E210004600;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000155;LAIM;E210004800;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000156;LAIM;E210004900;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000157;LAIM;E210005300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000158;LAIM;E210005400;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000159;LAIM;E210005600;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000160;LAIM;E210005700;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000161;LAIM;E210005800;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000162;LAIM;E210005900;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000163;LAIM;E210006100;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000164;LAIM;E210006300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000165;LAIM;E210006400;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000166;LAIM;E210006600;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000167;LAIM;E210006800;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000168;LAIM;E210007105;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000169;LAIM;E210007420;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000170;LAIM;E210007430;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000171;LAIM;E210007500;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000172;LAIM;E210007800;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000173;LAIM;E210008100;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000174;LAIM;E210008200;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000175;LAIM;E210008300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000176;LAIM;E210008410;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000177;LAIM;E210008500;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000178;LAIM;E210008700;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000179;LAIM;E210008900;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000180;LAIM;E210010700;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000181;LAIM;E210011000;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000182;LAIM;E210011100;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000183;LAIM;E210011300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000184;LAIM;E210011900;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000185;LAIM;E210012300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000186;LAIM;E210012700;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000187;LAIM;E210013140;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000188;LAIM;E210013200;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000189;LAIM;E210013205;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000190;LAIM;E210013210;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000191;LAIM;E210013300;;B-7;B-7;CostiProduzioneServizi;KEEP;D;10;20000101;99991231;;
+00000192;LAIM;E210014900;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000193;LAIM;E210015000;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000194;LAIM;E210015200;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000195;LAIM;E210015300;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000196;LAIM;E210015400;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000197;LAIM;E210015500;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000198;LAIM;E210015600;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000199;LAIM;E210015800;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000200;LAIM;E210015810;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000201;LAIM;E210016200;;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;10;20000101;99991231;;
+00000202;LAIM;E210016300;;B-9A;B-9A;CostiProduzionePersonaleSalariStipendi;KEEP;D;10;20000101;99991231;;
+00000203;LAIM;E210016400;;B-9A;B-9A;CostiProduzionePersonaleSalariStipendi;KEEP;D;10;20000101;99991231;;
+00000204;LAIM;E210016500;;B-9A;B-9A;CostiProduzionePersonaleSalariStipendi;KEEP;D;10;20000101;99991231;;
+00000205;LAIM;E210016600;;B-9A;B-9A;CostiProduzionePersonaleSalariStipendi;KEEP;D;10;20000101;99991231;;
+00000206;LAIM;E210016800;;B-9A;B-9A;CostiProduzionePersonaleSalariStipendi;KEEP;D;10;20000101;99991231;;
+00000207;LAIM;E210016900;;B-9A;B-9A;CostiProduzionePersonaleSalariStipendi;KEEP;D;10;20000101;99991231;;
+00000208;LAIM;E210017000;;B-9B;B-9B;CostiProduzionePersonaleOneriSociali;KEEP;D;10;20000101;99991231;;
+00000209;LAIM;E210017100;;B-9B;B-9B;CostiProduzionePersonaleOneriSociali;KEEP;D;10;20000101;99991231;;
+00000210;LAIM;E210017310;;B-9B;B-9B;CostiProduzionePersonaleOneriSociali;KEEP;D;10;20000101;99991231;;
+00000211;LAIM;E210017330;;B-9B;B-9B;CostiProduzionePersonaleOneriSociali;KEEP;D;10;20000101;99991231;;
+00000212;LAIM;E210017340;;B-9B;B-9B;CostiProduzionePersonaleOneriSociali;KEEP;D;10;20000101;99991231;;
+00000213;LAIM;E210017200;;B-9C;B-9C;CostiProduzionePersonaleTrattamentoFineRapporto;KEEP;D;10;20000101;99991231;;
+00000214;LAIM;E210017800;;B-9E;B-9E;CostiProduzionePersonaleAltriCosti;KEEP;D;10;20000101;99991231;;
+00000215;LAIM;E210018000;;B-9E;B-9E;CostiProduzionePersonaleAltriCosti;KEEP;D;10;20000101;99991231;;
+00000216;LAIM;E220004810;;B-10A;B-10A;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniImmateriali;KEEP;D;10;20000101;99991231;;
+00000217;LAIM;E220005100;;B-10A;B-10A;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniImmateriali;KEEP;D;10;20000101;99991231;;
+00000218;LAIM;E220000000;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000219;LAIM;E220000300;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000220;LAIM;E220000800;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000221;LAIM;E220000900;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000222;LAIM;E220001000;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000223;LAIM;E220001100;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000224;LAIM;E220001200;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000225;LAIM;E220001300;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000226;LAIM;E220001500;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000227;LAIM;E220001600;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000228;LAIM;E220001700;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000229;LAIM;E220001800;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000230;LAIM;E220001900;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000231;LAIM;E220002010;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000232;LAIM;E220002100;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000233;LAIM;E220004600;;B-10B;B-10B;CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali;KEEP;D;10;20000101;99991231;;
+00000234;LAIM;E250000000;;B-11;B-11;CostiProduzioneVariazioniRimanenzeMateriePrimeSussidiarieConsumoMerci;KEEP;D;10;20000101;99991231;;
+00000235;LAIM;E240000200;;B-12;B-12;CostiProduzioneAmmortamentiSvalutazioniSvalutazioniCreditiCompresiAttivoCircolanteDisponibilitaLiquide;KEEP;D;1;20000101;99991231;X;HC21 B-12 riclassificato in B.10.d
+00000236;LAIM;E230008400;;B-14A;B-14A;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000237;LAIM;E210018200;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000238;LAIM;E210018600;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000239;LAIM;E210019100;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000240;LAIM;E210019500;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000241;LAIM;E210019800;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000242;LAIM;E210020300;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000243;LAIM;E210020400;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000244;LAIM;E210021700;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000245;LAIM;E210021710;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000246;LAIM;E230005600;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000247;LAIM;E230006500;;B-14B;B-14B;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000248;LAIM;E510000500;;B-14C;B-14C;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000249;LAIM;E510000600;;B-14C;B-14C;CostiProduzioneOneriDiversiGestione;KEEP;D;10;20000101;99991231;;
+00000250;LAIM;E320003200;;C-16;C-16;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiAltri;NEGATE;D;10;20000101;99991231;;
+00000251;LAIM;E320004000;;C-16;C-16;ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiAltri;NEGATE;D;10;20000101;99991231;;
+00000252;LAIM;E320004710;;C-16;C-16;ProventiOneriFinanziariUtiliPerditeCambi;NEGATE;D;1;20000101;99991231;X;Utili su cambi in 17-bis
+00000253;LAIM;E310003000;;C-17;C-17;ProventiOneriFinanziariInteressiAltriOneriFinanziariAltri;KEEP;D;10;20000101;99991231;;
+00000254;LAIM;E310004310;;C-17;C-17;ProventiOneriFinanziariUtiliPerditeCambi;NEGATE;D;1;20000101;99991231;X;Perdite su cambi in 17-bis
+00000255;LAIM;E210018100;;20;20;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteCorrenti;KEEP;D;10;20000101;99991231;;
+00000256;LAIM;E210019000;;20;20;ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteCorrenti;KEEP;D;10;20000101;99991231;;
+00000257;;E120000000;E120004300;A-1;A-1;ValoreProduzioneRicaviVenditePrestazioni;NEGATE;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000258;;E130000000;E130019300;A-5B;A-5B;ValoreProduzioneAltriRicaviProventiContributiContoEsercizio;NEGATE;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000259;;E210000000;E210002699;B-6;B-6;CostiProduzioneMateriePrimeSussidiarieConsumoMerci;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000260;;E210003200;E210013299;B-7;B-7;CostiProduzioneServizi;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000261;;E210014900;E210016299;B-8;B-8;CostiProduzioneGodimentoBeniTerzi;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000262;;E210016300;E210016999;B-9A;B-9A;CostiProduzionePersonaleSalariStipendi;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000263;;E210017000;E210017199;B-9B;B-9B;CostiProduzionePersonaleOneriSociali;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000264;;E210017200;E210017299;B-9C;B-9C;CostiProduzionePersonaleTrattamentoFineRapporto;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000265;;E210017800;E210018099;B-9E;B-9E;CostiProduzionePersonaleAltriCosti;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000266;;E210018000;;B-9E budget;B-9E budget;CostiProduzionePersonaleAltriCosti;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000267;;E210021700;E210021799;B-14;B-14;CostiProduzioneOneriDiversiGestione;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE
+00000268;;E240000700;E240000799;B-13;B-13;CostiProduzioneAltriAccantonamenti;KEEP;D;50;20000101;99991231;;Intervallo comune PREVBUD/CE

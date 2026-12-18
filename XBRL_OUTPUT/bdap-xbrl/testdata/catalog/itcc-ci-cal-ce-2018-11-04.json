@@ -1,0 +1,458 @@
+[
+ {
+  "from": "UtilePerditaEsercizio",
+  "to": "RisultatoPrimaImposte",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "UtilePerditaEsercizio",
+  "to": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate",
+  "weight": "-1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate",
+  "to": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteCorrenti",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate",
+  "to": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteDifferiteAnticipate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate",
+  "to": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateImposteRelativeEserciziPrecedenti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate",
+  "to": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateProventiOneriAdesioneRegimeConsolidatoFiscaleTrasparenzaFiscale",
+  "weight": "-1",
+  "order": "4.0"
+ },
+ {
+  "from": "RisultatoPrimaImposte",
+  "to": "DifferenzaValoreCostiProduzione",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "RisultatoPrimaImposte",
+  "to": "TotaleProventiOneriFinanziari",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "RisultatoPrimaImposte",
+  "to": "TotaleRettificheValoreAttivitaPassivitaFinanziarie",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "DifferenzaValoreCostiProduzione",
+  "to": "TotaleValoreProduzione",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DifferenzaValoreCostiProduzione",
+  "to": "TotaleCostiProduzione",
+  "weight": "-1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleValoreProduzione",
+  "to": "ValoreProduzioneRicaviVenditePrestazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleValoreProduzione",
+  "to": "ValoreProduzioneVariazioniRimanenzeProdottiCorsoLavorazioneSemilavoratiFiniti",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleValoreProduzione",
+  "to": "ValoreProduzioneVariazioniLavoriCorsoOrdinazione",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleValoreProduzione",
+  "to": "ValoreProduzioneIncrementiImmobilizzazioniLavoriInterni",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleValoreProduzione",
+  "to": "ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneMateriePrimeSussidiarieConsumoMerci",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneServizi",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneGodimentoBeniTerzi",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzionePersonaleTotaleCostiPersonale",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneAmmortamentiSvalutazioniTotaleAmmortamentiSvalutazioni",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneVariazioniRimanenzeMateriePrimeSussidiarieConsumoMerci",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneAccantonamentiRischi",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneAltriAccantonamenti",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "TotaleCostiProduzione",
+  "to": "CostiProduzioneOneriDiversiGestione",
+  "weight": "1",
+  "order": "9.0"
+ },
+ {
+  "from": "TotaleProventiOneriFinanziari",
+  "to": "ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleProventiOneriFinanziari",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariTotaleAltriProventiFinanziari",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleProventiOneriFinanziari",
+  "to": "ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari",
+  "weight": "-1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleProventiOneriFinanziari",
+  "to": "ProventiOneriFinanziariUtiliPerditeCambi",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleRettificheValoreAttivitaPassivitaFinanziarie",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleRettificheValoreAttivitaPassivitaFinanziarie",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni",
+  "weight": "-1",
+  "order": "2.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniPartecipazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniImmobilizzazioniFinanziarieNonCostituisconoPartecipazioni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniStrumentiFinanziariDerivati",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniTotaleRivalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieRivalutazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniPartecipazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniImmobilizzazioniFinanziarieNonCostituisconoPartecipazioni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniStrumentiFinanziariDerivati",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniTotaleSvalutazioni",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieSvalutazioniAttivitaFinanziarieLaGestioneAccentrataTesoreria",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi",
+  "to": "ValoreProduzioneAltriRicaviProventiContributiContoEsercizio",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ValoreProduzioneAltriRicaviProventiTotaleAltriRicaviProventi",
+  "to": "ValoreProduzioneAltriRicaviProventiAltri",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CostiProduzionePersonaleTotaleCostiPersonale",
+  "to": "CostiProduzionePersonaleSalariStipendi",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CostiProduzionePersonaleTotaleCostiPersonale",
+  "to": "CostiProduzionePersonaleOneriSociali",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CostiProduzionePersonaleTotaleCostiPersonale",
+  "to": "CostiProduzionePersonaleTrattamentoFineRapporto",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "CostiProduzionePersonaleTotaleCostiPersonale",
+  "to": "CostiProduzionePersonaleTrattamentoQuiescenzaSimili",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "CostiProduzionePersonaleTotaleCostiPersonale",
+  "to": "CostiProduzionePersonaleAltriCosti",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "CostiProduzioneAmmortamentiSvalutazioniTotaleAmmortamentiSvalutazioni",
+  "to": "CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniImmateriali",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "CostiProduzioneAmmortamentiSvalutazioniTotaleAmmortamentiSvalutazioni",
+  "to": "CostiProduzioneAmmortamentiSvalutazioniAmmortamentoImmobilizzazioniMateriali",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "CostiProduzioneAmmortamentiSvalutazioniTotaleAmmortamentiSvalutazioni",
+  "to": "CostiProduzioneAmmortamentiSvalutazioniAltreSvalutazioniImmobilizzazioni",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "CostiProduzioneAmmortamentiSvalutazioniTotaleAmmortamentiSvalutazioni",
+  "to": "CostiProduzioneAmmortamentiSvalutazioniSvalutazioniCreditiCompresiAttivoCircolanteDisponibilitaLiquide",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni",
+  "to": "ProventiOneriFinanziariProventiPartecipazioniImpreseControllate",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni",
+  "to": "ProventiOneriFinanziariProventiPartecipazioniImpreseCollegate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni",
+  "to": "ProventiOneriFinanziariProventiPartecipazioniImpreseControllanti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni",
+  "to": "ProventiOneriFinanziariProventiPartecipazioniImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariProventiPartecipazioniTotaleProventiPartecipazioni",
+  "to": "ProventiOneriFinanziariProventiPartecipazioniAltri",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariTotaleAltriProventiFinanziari",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariTotaleAltriProventiFinanziari",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariTitoliIscrittiImmobilizzazioniNonCostituisconoPartecipazioni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariTotaleAltriProventiFinanziari",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariTitoliIscrittiAttivoCircolanteNonCostituisconoPartecipazioni",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariTotaleAltriProventiFinanziari",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari",
+  "to": "ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseControllate",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari",
+  "to": "ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseCollegate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari",
+  "to": "ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseControllanti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari",
+  "to": "ProventiOneriFinanziariInteressiAltriOneriFinanziariVersoImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariInteressiAltriOneriFinanziariTotaleInteressiAltriOneriFinanziari",
+  "to": "ProventiOneriFinanziariInteressiAltriOneriFinanziariAltri",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseControllate",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseCollegate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseControllanti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniTotaleProventiFinanziariCreditiIscrittiImmobilizzazioni",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariCreditiIscrittiImmobilizzazioniAltri",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseControllate",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseCollegate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseControllanti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiImpreseSottoposteControlloControllanti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiTotaleProventiDiversiPrecedenti",
+  "to": "ProventiOneriFinanziariAltriProventiFinanziariProventiDiversiPrecedentiAltri",
+  "weight": "1",
+  "order": "5.0"
+ }
+]

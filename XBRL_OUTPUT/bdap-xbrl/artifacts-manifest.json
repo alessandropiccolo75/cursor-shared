@@ -1,0 +1,55 @@
+{
+  "project": "BDAP/XBRL",
+  "wbs": "P.2609.002.01.10",
+  "generatedAt": "2026-12-14",
+  "environment": {
+    "adtMcp": false,
+    "sapCompile": false,
+    "sapActivate": false,
+    "offlinePrevbudTests": true
+  },
+  "objects": {
+    "ddic": [
+      "ZBDAP_ENTE",
+      "ZBDAP_MAP",
+      "ZBDAP_RULE",
+      "ZBDAP_ADJUST",
+      "ZBDAP_RUN",
+      "ZBDAP_VALUE",
+      "ZBDAP_LOG"
+    ],
+    "classes": [
+      "ZIF_BDAP_XBRL_READER",
+      "ZCL_BDAP_XBRL_READER_S4",
+      "ZCL_BDAP_XBRL_READER_ECC",
+      "ZCL_BDAP_XBRL_MAPPING",
+      "ZCL_BDAP_XBRL",
+      "ZCL_BDAP_XBRL_XML",
+      "ZCL_BDAP_XBRL_CHECK",
+      "ZCL_BDAP_XBRL_STORE",
+      "ZCL_BDAP_XBRL_ADJUST",
+      "ZCL_BDAP_XBRL_RF",
+      "ZCX_BDAP_XBRL"
+    ],
+    "reports": ["ZBDAP_XBRL_GUI"],
+    "services": ["ZBDAP_XBRL_SRV (contract only)"],
+    "ui5": ["bdap.xbrl.wizard"],
+    "textpool": [
+      "zbdap_xbrl_gui_textpool.tsv",
+      "zbdap_xbrl_messages.tsv"
+    ]
+  },
+  "tests": {
+    "offlinePrevbud": {
+      "command": "cd testdata/engine && npm test",
+      "status": "PASSED",
+      "cases": ["Laimburg 2025 = 13371397.28", "Laimburg 2026 = 15894644.97"]
+    },
+    "abapUnitOnSystem": "NOT_EXECUTABLE"
+  },
+  "artifactsGenerated": [
+    "artifacts/2025227543112942993401PREVBUD.xbrl",
+    "artifacts/2026227543112942993401PREVBUD.xbrl"
+  ],
+  "verificationGaps": "docs/verification-gaps.md"
+}

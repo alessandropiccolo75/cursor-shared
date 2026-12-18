@@ -1,0 +1,302 @@
+[
+ {
+  "from": "UtilePerditaEsercizioPrimaImposteRedditoInteressiDividendiPlusminusvalenzeCessione",
+  "to": "UtilePerditaEsercizio",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "UtilePerditaEsercizioPrimaImposteRedditoInteressiDividendiPlusminusvalenzeCessione",
+  "to": "ImposteRedditoEsercizioCorrentiDifferiteAnticipateTotaleImposteRedditoEsercizioCorrentiDifferiteAnticipate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "UtilePerditaEsercizioPrimaImposteRedditoInteressiDividendiPlusminusvalenzeCessione",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoInteressiPassiviattivi",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "UtilePerditaEsercizioPrimaImposteRedditoInteressiDividendiPlusminusvalenzeCessione",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoDividendi",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "UtilePerditaEsercizioPrimaImposteRedditoInteressiDividendiPlusminusvalenzeCessione",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoPlusvalenzeminusvalenzeDerivantiCessioneAttivita",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleRettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNetto",
+  "to": "RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoAccantonamentiFondi",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleRettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNetto",
+  "to": "RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoAmmortamentiImmobilizzazioni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleRettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNetto",
+  "to": "RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoSvalutazioniPerditeDurevoliValore",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleRettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNetto",
+  "to": "RettificheValoreAttivitaPassivitaFinanziarieStrumentiFinanziariDerivatiNonComportanoMovimentazioneMonetarie",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleRettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNetto",
+  "to": "RettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNettoAltreRettificheAumentoinDiminuzioneElementiNonMonetari",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "FlussoFinanziarioPrimaVariazioniCapitaleCircolanteNetto",
+  "to": "UtilePerditaEsercizioPrimaImposteRedditoInteressiDividendiPlusminusvalenzeCessione",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "FlussoFinanziarioPrimaVariazioniCapitaleCircolanteNetto",
+  "to": "TotaleRettificheElementiNonMonetariNonHannoAvutoContropartitaCapitaleCircolanteNetto",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleVariazioniCapitaleCircolanteNetto",
+  "to": "VariazioniCapitaleCircolanteNettoDecrementoincrementoRimanenze",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "TotaleVariazioniCapitaleCircolanteNetto",
+  "to": "VariazioniCapitaleCircolanteNettoDecrementoincrementoCreditiVersoClienti",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "TotaleVariazioniCapitaleCircolanteNetto",
+  "to": "VariazioniCapitaleCircolanteNettoIncrementodecrementoDebitiVersoFornitori",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "TotaleVariazioniCapitaleCircolanteNetto",
+  "to": "VariazioniCapitaleCircolanteNettoDecrementoincrementoRateiRiscontiAttivi",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "TotaleVariazioniCapitaleCircolanteNetto",
+  "to": "VariazioniCapitaleCircolanteNettoIncrementodecrementoRateiRiscontiPassivi",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "TotaleVariazioniCapitaleCircolanteNetto",
+  "to": "VariazioniCapitaleCircolanteNettoAltriDecrementialtriIncrementiCapitaleCircolanteNetto",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "FlussoFinanziarioDopoVariazioniCapitaleCircolanteNetto",
+  "to": "FlussoFinanziarioPrimaVariazioniCapitaleCircolanteNetto",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "FlussoFinanziarioDopoVariazioniCapitaleCircolanteNetto",
+  "to": "TotaleVariazioniCapitaleCircolanteNetto",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheTotaleAltreRettifiche",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheInteressiIncassatipagati",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheTotaleAltreRettifiche",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheImposteRedditoPagate",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheTotaleAltreRettifiche",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheDividendiIncassati",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheTotaleAltreRettifiche",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheUtilizzoFondi",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheTotaleAltreRettifiche",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheAltriIncassipagamenti",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussoFinanziarioDopoVariazioniCapitaleCircolanteNetto",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaOperativa",
+  "to": "FlussiFinanziariDerivantiAttivitaOperativaMetodoIndirettoAltreRettificheTotaleAltreRettifiche",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniMaterialiInvestimenti",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniMaterialiDisinvestimenti",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniImmaterialiInvestimenti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniImmaterialiDisinvestimenti",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniFinanziarieInvestimenti",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoImmobilizzazioniFinanziarieDisinvestimenti",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoAttivitaFinanziarieNonImmobilizzateInvestimenti",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "FlussiFinanziariDerivantiAttivitaInvestimentoAttivitaFinanziarieNonImmobilizzateDisinvestimenti",
+  "weight": "1",
+  "order": "8.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "AcquisizioneRamiAziendaNettoDisponibilitaLiquide",
+  "weight": "1",
+  "order": "9.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaInvestimento",
+  "to": "CessioneRamiAziendaNettoDisponibilitaLiquide",
+  "weight": "1",
+  "order": "10.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaFinanziamento",
+  "to": "IncrementoDecrementoDebitiBreveVersoBanche",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaFinanziamento",
+  "to": "AccensioneFinanziamenti",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaFinanziamento",
+  "to": "RimborsoFinanziamenti",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaFinanziamento",
+  "to": "AumentoCapitalePagamento",
+  "weight": "1",
+  "order": "4.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaFinanziamento",
+  "to": "RimborsoCapitale",
+  "weight": "1",
+  "order": "5.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaFinanziamento",
+  "to": "CessioneAcquistoAzioniProprie",
+  "weight": "1",
+  "order": "6.0"
+ },
+ {
+  "from": "FlussoFinanziarioAttivitaFinanziamento",
+  "to": "DividendiAccontiDividendiPagati",
+  "weight": "1",
+  "order": "7.0"
+ },
+ {
+  "from": "IncrementoDecrementoDisponibilitaLiquide",
+  "to": "FlussoFinanziarioAttivitaOperativa",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "IncrementoDecrementoDisponibilitaLiquide",
+  "to": "FlussoFinanziarioAttivitaInvestimento",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "IncrementoDecrementoDisponibilitaLiquide",
+  "to": "FlussoFinanziarioAttivitaFinanziamento",
+  "weight": "1",
+  "order": "3.0"
+ },
+ {
+  "from": "DisponibilitaLiquideInizioEsercizioTotaleDisponibilitaLiquideInizioEsercizio",
+  "to": "DisponibilitaLiquideInizioEsercizioDepositiBancariPostali",
+  "weight": "1",
+  "order": "1.0"
+ },
+ {
+  "from": "DisponibilitaLiquideInizioEsercizioTotaleDisponibilitaLiquideInizioEsercizio",
+  "to": "DisponibilitaLiquideInizioEsercizioAssegni",
+  "weight": "1",
+  "order": "2.0"
+ },
+ {
+  "from": "DisponibilitaLiquideInizioEsercizioTotaleDisponibilitaLiquideInizioEsercizio",
+  "to": "DisponibilitaLiquideInizioEsercizioDanaroValoriCassa",
+  "weight": "1",
+  "order": "3.0"
+ }
+]
